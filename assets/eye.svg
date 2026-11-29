@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <rect width="1000" height="1000" fill="#000"/>
-  <path d="M90 500 C215 350 355 285 500 285 C645 285 785 350 910 500 C785 650 645 715 500 715 C355 715 215 650 90 500Z"
-        fill="none" stroke="#fff" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="500" cy="500" r="180" fill="#fff"/>
-  <circle cx="500" cy="500" r="58" fill="#000"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="title">
+  <title id="title">Science of Origin</title>
+  <rect width="280" height="280" fill="#000"/>
+  <path d="M29 130 C57 91 96 72 140 72 C184 72 223 91 251 130 C223 169 184 188 140 188 C96 188 57 169 29 130Z"
+        fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="140" cy="130" r="56" fill="#000" stroke="#fff" stroke-width="9"/>
+  <circle cx="140" cy="130" r="24" fill="#fff"/>
 </svg>

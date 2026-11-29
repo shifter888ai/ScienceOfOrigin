@@ -54,6 +54,18 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   const outputPath = path.join(outputDir, fileName);
   let html = await readFile(sourcePath, 'utf8');
 
+  // Ensure the shared favicon is present on every generated page.
+  const faviconLinks = [...html.matchAll(/<link\b[^>]*>/gi)]
+    .filter(match => /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]));
+  if (faviconLinks.length === 0) {
+    if (!/<\/head>/i.test(html)) {
+      throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
+    }
+    html = html.replace(/<\/head>/i, '  <link rel="icon" type="image/svg+xml" href="assets/eye.svg?v=20261129-1">\n</head>');
+  } else if (faviconLinks.length > 1) {
+    throw new Error(fileName + ': expected at most one favicon link; found ' + faviconLinks.length);
+  }
+
   const headers = [...html.matchAll(/<header\b[^>]*>[\s\S]*?<\/header>/gi)];
   const footers = [...html.matchAll(/<footer\b[^>]*>([\s\S]*?)<\/footer>/gi)];
   if (headers.length !== 1) {
@@ -97,6 +109,13 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   if ((html.match(/<header\b/gi) ?? []).length !== 1 ||
       (html.match(/<footer\b/gi) ?? []).length !== 1) {
     throw new Error(fileName + ': generated page must contain exactly one header and footer');
+  }
+
+  const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
+    /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
+    /\bhref=["']assets\/eye\.svg(?:\?[^"']*)?["']/i.test(match[0]));
+  if (generatedFavicons.length !== 1) {
+    throw new Error(fileName + ': generated page must contain exactly one shared eye favicon link');
   }
 
   const generatedHeader = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0] ?? '';
