@@ -61,9 +61,11 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     if (!/<\/head>/i.test(html)) {
       throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
     }
-    html = html.replace(/<\/head>/i, '  <link rel="icon" type="image/svg+xml" href="assets/eye.svg?v=20261129-1">\n</head>');
+    html = html.replace(/<\/head>/i, '  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261129-1">\n</head>');
   } else if (faviconLinks.length > 1) {
     throw new Error(fileName + ': expected at most one favicon link; found ' + faviconLinks.length);
+  } else {
+    html = html.replace(faviconLinks[0][0], faviconLinks[0][0].replace('assets/eye.svg', 'assets/favicon.svg').replace(/\?[^"' ]*/, '?v=20261129-1'));
   }
 
   const headers = [...html.matchAll(/<header\b[^>]*>[\s\S]*?<\/header>/gi)];
@@ -115,7 +117,7 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
     /\bhref=["']assets\/eye\.svg(?:\?[^"']*)?["']/i.test(match[0]));
   if (generatedFavicons.length !== 1) {
-    throw new Error(fileName + ': generated page must contain exactly one shared eye favicon link');
+    throw new Error(fileName + ': generated page must contain exactly one simplified favicon link');
   }
 
   const generatedHeader = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0] ?? '';
