@@ -1,0 +1,41 @@
+name: Daily AI ASK search index refresh
+
+on:
+  schedule:
+    # 03:17 JST daily (GitHub Actions cron uses UTC).
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ai-ask-search-index
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the production branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Regenerate and validate the page index
+        run: node scripts/generate-search-index.mjs
+
+      - name: Commit changed index
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add search-index.json
+          if git diff --cached --quiet; then
+            echo "AI ASK index is already current; no commit or deployment is needed."
+            exit 0
+          fi
+          git commit -m "Refresh AI ASK search index"
+          git push origin HEAD:main
