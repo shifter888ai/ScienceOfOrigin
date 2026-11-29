@@ -18,7 +18,8 @@ a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset:
 a:hover { text-decoration-thickness: 2px; }
 header, main, footer { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
 header { padding: 26px 0 18px; border-bottom: 1px solid var(--line); }
-.brand { color: var(--text); text-decoration: none; font-size: 1.12rem; font-weight: 700; letter-spacing: .03em; }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font-size: 1.12rem; font-weight: 700; letter-spacing: .03em; }
+.brand-mark { display: block; width: 48px; height: 48px; flex: 0 0 48px; }
 .brand small { display: block; color: var(--muted); font-size: .78rem; font-weight: 400; letter-spacing: .04em; }
 nav { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 18px; }
 nav a { color: var(--muted); text-decoration: none; font-size: .94rem; }
