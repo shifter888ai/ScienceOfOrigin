@@ -1,13 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <rect width="32" height="32" fill="#000"/>
+  <!-- Distinct pointed almond silhouette: tapered at both horizontal ends. -->
   <g fill="#fff">
-    <circle cx="5" cy="13" r="1.35"/><circle cx="9" cy="9" r="1.5"/>
-    <circle cx="13" cy="7" r="1.6"/><circle cx="19" cy="7" r="1.6"/>
-    <circle cx="23" cy="9" r="1.5"/><circle cx="27" cy="13" r="1.35"/>
-    <circle cx="5" cy="19" r="1.35"/><circle cx="9" cy="23" r="1.5"/>
-    <circle cx="13" cy="25" r="1.6"/><circle cx="19" cy="25" r="1.6"/>
-    <circle cx="23" cy="23" r="1.5"/><circle cx="27" cy="19" r="1.35"/>
+    <circle cx="3" cy="16" r="0.65"/>
+    <circle cx="5.2" cy="14.1" r="0.9"/>
+    <circle cx="8.1" cy="12.2" r="1.0"/>
+    <circle cx="11.8" cy="10.7" r="1.05"/>
+    <circle cx="16" cy="10.1" r="1.1"/>
+    <circle cx="20.2" cy="10.7" r="1.05"/>
+    <circle cx="23.9" cy="12.2" r="1.0"/>
+    <circle cx="26.8" cy="14.1" r="0.9"/>
+    <circle cx="29" cy="16" r="0.65"/>
+    <circle cx="26.8" cy="17.9" r="0.9"/>
+    <circle cx="23.9" cy="19.8" r="1.0"/>
+    <circle cx="20.2" cy="21.3" r="1.05"/>
+    <circle cx="16" cy="21.9" r="1.1"/>
+    <circle cx="11.8" cy="21.3" r="1.05"/>
+    <circle cx="8.1" cy="19.8" r="1.0"/>
+    <circle cx="5.2" cy="17.9" r="0.9"/>
   </g>
   <circle cx="16" cy="16" r="7.1" fill="none" stroke="#fff" stroke-width="2.8"/>
-  <circle cx="16" cy="16" r="3.4" fill="#fff"/>
+  <circle cx="16" cy="16" r="3.7" fill="#fff"/>
 </svg>
