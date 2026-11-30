@@ -58,8 +58,8 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   const faviconLinks = [...html.matchAll(/<link\b[^>]*>/gi)]
     .filter(match => /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]));
   const faviconMarkup = [
-    '<link rel="icon" type="image/svg+xml" sizes="16x16 32x32" href="assets/favicon.svg?v=20261130-6">',
-    '<link rel="icon" type="image/svg+xml" sizes="48x48 96x96" href="assets/favicon-large.svg?v=20261130-6">'
+    '<link rel="icon" type="image/svg+xml" sizes="16x16" href="assets/favicon.svg?v=20261130-7">',
+    '<link rel="icon" type="image/svg+xml" sizes="32x32 48x48 96x96" href="assets/favicon-large.svg?v=20261130-7">'
   ].join('\n  ');
   if (faviconLinks.length === 0) {
     if (!/<\/head>/i.test(html)) {
