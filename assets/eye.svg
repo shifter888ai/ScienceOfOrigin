@@ -1,8 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="title">
-  <title id="title">Science of Origin</title>
-  <rect width="280" height="280" fill="#000"/>
-  <path d="M29 130 C57 91 96 72 140 72 C184 72 223 91 251 130 C223 169 184 188 140 188 C96 188 57 169 29 130Z"
-        fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="140" cy="130" r="56" fill="#000" stroke="#fff" stroke-width="9"/>
-  <circle cx="140" cy="130" r="24" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512">
+<g fill="#FFFFFF">
+<circle cx="383.78" cy="125.20" r="9.87"/>
+<circle cx="351.37" cy="129.24" r="8.85"/>
+<circle cx="416.39" cy="129.26" r="8.84"/>
+<circle cx="321.90" cy="137.45" r="7.95"/>
+<circle cx="445.77" cy="137.51" r="7.97"/>
+<circle cx="295.82" cy="148.17" r="7.07"/>
+<circle cx="471.80" cy="148.17" r="7.09"/>
+<circle cx="272.82" cy="160.34" r="6.46"/>
+<circle cx="494.76" cy="160.40" r="6.44"/>
+<circle cx="252.32" cy="173.45" r="5.81"/>
+<circle cx="515.14" cy="173.48" r="5.80"/>
+<circle cx="233.93" cy="186.77" r="5.14"/>
+<circle cx="533.34" cy="186.80" r="5.17"/>
+<circle cx="549.60" cy="200.64" r="4.44"/>
+<circle cx="217.72" cy="200.66" r="4.44"/>
+<circle cx="203.72" cy="214.14" r="3.60"/>
+<circle cx="563.47" cy="214.21" r="3.60"/>
+<circle cx="563.00" cy="288.64" r="3.43"/>
+<circle cx="204.50" cy="288.70" r="3.44"/>
+<circle cx="217.97" cy="300.95" r="4.31"/>
+<circle cx="549.53" cy="301.00" r="4.32"/>
+<circle cx="533.41" cy="313.88" r="5.15"/>
+<circle cx="234.02" cy="313.98" r="5.16"/>
+<circle cx="515.14" cy="326.67" r="5.84"/>
+<circle cx="252.32" cy="326.75" r="5.87"/>
+<circle cx="494.79" cy="339.41" r="6.40"/>
+<circle cx="272.84" cy="339.50" r="6.41"/>
+<circle cx="471.82" cy="351.26" r="7.11"/>
+<circle cx="295.86" cy="351.44" r="7.16"/>
+<circle cx="445.75" cy="361.88" r="8.01"/>
+<circle cx="321.88" cy="362.03" r="8.06"/>
+<circle cx="416.32" cy="370.09" r="8.84"/>
+<circle cx="351.34" cy="370.10" r="8.86"/>
+<circle cx="383.74" cy="374.41" r="9.87"/>
+</g>
+<circle cx="382.85" cy="250.35" r="97.4" fill="none" stroke="#FFFFFF" stroke-width="14.5"/>
+<circle cx="383.60" cy="250.25" r="45.5" fill="#FFFFFF"/>
 </svg>
