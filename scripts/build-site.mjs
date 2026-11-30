@@ -54,18 +54,23 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   const outputPath = path.join(outputDir, fileName);
   let html = await readFile(sourcePath, 'utf8');
 
-  // Ensure the shared favicon is present on every generated page.
+  // Provide size-specific optical favicon artwork.
   const faviconLinks = [...html.matchAll(/<link\b[^>]*>/gi)]
     .filter(match => /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]));
+  const faviconMarkup = [
+    '<link rel="icon" type="image/svg+xml" sizes="16x16 32x32" href="assets/favicon.svg?v=20261130-6">',
+    '<link rel="icon" type="image/svg+xml" sizes="48x48 96x96" href="assets/favicon-large.svg?v=20261130-6">'
+  ].join('\n  ');
   if (faviconLinks.length === 0) {
     if (!/<\/head>/i.test(html)) {
       throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
     }
-    html = html.replace(/<\/head>/i, '  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261130-5">\n</head>');
-  } else if (faviconLinks.length > 1) {
-    throw new Error(fileName + ': expected at most one favicon link; found ' + faviconLinks.length);
+    html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
   } else {
-    html = html.replace(faviconLinks[0][0], faviconLinks[0][0].replace('assets/eye.svg', 'assets/favicon.svg').replace(/\?[^"' ]*/, '?v=20261130-3'));
+    if (faviconLinks.length > 2) {
+      throw new Error(fileName + ': expected at most two size-specific favicon links; found ' + faviconLinks.length);
+    }
+    html = html.replace(faviconLinks.map(match => match[0]).join(''), faviconMarkup);
   }
 
   const headers = [...html.matchAll(/<header\b[^>]*>[\s\S]*?<\/header>/gi)];
