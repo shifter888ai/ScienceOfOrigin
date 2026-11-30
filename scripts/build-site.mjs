@@ -69,8 +69,8 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     }
     html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
   } else {
-    if (faviconLinks.length > 2) {
-      throw new Error(fileName + ': expected at most two size-specific favicon links; found ' + faviconLinks.length);
+    if (faviconLinks.length > 4) {
+      throw new Error(fileName + ': expected at most four size-specific favicon links; found ' + faviconLinks.length);
     }
     html = html.replace(faviconLinks.map(match => match[0]).join(''), faviconMarkup);
   }
