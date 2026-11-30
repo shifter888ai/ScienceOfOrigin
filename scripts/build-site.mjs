@@ -61,7 +61,7 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     if (!/<\/head>/i.test(html)) {
       throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
     }
-    html = html.replace(/<\/head>/i, '  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261130-4">\n</head>');
+    html = html.replace(/<\/head>/i, '  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261130-5">\n</head>');
   } else if (faviconLinks.length > 1) {
     throw new Error(fileName + ': expected at most one favicon link; found ' + faviconLinks.length);
   } else {
