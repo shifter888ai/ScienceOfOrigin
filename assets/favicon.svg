@@ -1,17 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <rect width="16" height="16" fill="#000"/>
-  <path fill="#fff" d="
-    M5 2h6v1H5z
-    M3 3h2v1H3z M11 3h2v1h-2z
-    M1 4h2v1H1z M6 4h4v1H6z M13 4h2v1h-2z
-    M0 5h1v1H0z M5 5h1v1H5z M10 5h1v1h-1z M15 5h1v1h-1z
-    M4 6h1v1H4z M6 6h4v1H6z M11 6h1v1h-1z
-    M4 7h1v1H4z M6 7h4v1H6z M11 7h1v1h-1z
-    M4 8h1v1H4z M6 8h4v1H6z M11 8h1v1h-1z
-    M4 9h1v1H4z M6 9h4v1H6z M11 9h1v1h-1z
-    M0 10h1v1H0z M5 10h1v1H5z M10 10h1v1h-1z M15 10h1v1h-1z
-    M1 11h2v1H1z M6 11h4v1H6z M13 11h2v1h-2z
-    M3 12h2v1H3z M11 12h2v1h-2z
-    M5 13h6v1H5z
-  "/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#000"/>
+  <!-- Option C: equal-arc samples from the approved full-size eye's actual dotted contour.
+       Upper and lower arcs remain separate, with the original open gaps at both tips. -->
+  <g fill="#fff">
+    <!-- Upper arc -->
+    <circle cx="15.90" cy="2.23" r="0.98"/>
+    <circle cx="13.81" cy="2.58" r="1.02"/>
+    <circle cx="11.77" cy="3.23" r="1.05"/>
+    <circle cx="9.78" cy="4.16" r="1.08"/>
+    <circle cx="7.87" cy="5.34" r="1.08"/>
+    <circle cx="6.05" cy="6.75" r="1.05"/>
+    <circle cx="4.31" cy="8.34" r="1.00"/>
+    <circle cx="2.66" cy="10.11" r="0.95"/>
+    <circle cx="1.13" cy="12.04" r="0.88"/>
+    <circle cx="30.87" cy="12.04" r="0.88"/>
+    <circle cx="29.34" cy="10.11" r="0.95"/>
+    <circle cx="27.69" cy="8.34" r="1.00"/>
+    <circle cx="25.95" cy="6.75" r="1.05"/>
+    <circle cx="24.13" cy="5.34" r="1.08"/>
+    <circle cx="22.22" cy="4.16" r="1.08"/>
+    <circle cx="20.23" cy="3.23" r="1.05"/>
+    <circle cx="18.19" cy="2.58" r="1.02"/>
+    <!-- Lower arc -->
+    <circle cx="1.19" cy="20.27" r="0.88"/>
+    <circle cx="2.75" cy="22.12" r="0.95"/>
+    <circle cx="4.40" cy="23.80" r="1.00"/>
+    <circle cx="6.14" cy="25.33" r="1.05"/>
+    <circle cx="7.96" cy="26.69" r="1.08"/>
+    <circle cx="9.85" cy="27.83" r="1.08"/>
+    <circle cx="11.82" cy="28.73" r="1.05"/>
+    <circle cx="13.84" cy="29.36" r="1.02"/>
+    <circle cx="15.90" cy="29.73" r="0.98"/>
+    <circle cx="18.16" cy="29.36" r="1.02"/>
+    <circle cx="20.18" cy="28.73" r="1.05"/>
+    <circle cx="22.15" cy="27.83" r="1.08"/>
+    <circle cx="24.04" cy="26.69" r="1.08"/>
+    <circle cx="25.86" cy="25.33" r="1.05"/>
+    <circle cx="27.60" cy="23.80" r="1.00"/>
+    <circle cx="29.25" cy="22.12" r="0.95"/>
+    <circle cx="30.81" cy="20.27" r="0.88"/>
+  </g>
+  <circle cx="15.82" cy="16.04" r="7.99" fill="none" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="15.89" cy="16.03" r="3.73" fill="#fff"/>
 </svg>
