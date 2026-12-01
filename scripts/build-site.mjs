@@ -120,11 +120,11 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     throw new Error(fileName + ': generated page must contain exactly one header and footer');
   }
 
-  const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
-    /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
-    /\bhref=["']assets\/favicon\.svg(?:\?[^"']*)?["']/i.test(match[0]));
-  if (generatedFavicons.length !== 1) {
-    throw new Error(fileName + ': generated page must contain exactly one simplified favicon link');
+  const generatedFavicons = [...html.matchAll(/<link\\b[^>]*>/gi)].filter(match =>
+    /\\brel=["'][^"']*\\bicon\\b[^"']*["']/i.test(match[0]) &&
+    /\\bhref=["']assets\\/favicon-(?:16|32|48|96)\\.png(?:\\?[^"']*)?["']/i.test(match[0]));
+  if (generatedFavicons.length !== 4) {
+    throw new Error(fileName + ': generated page must contain exactly four size-specific PNG favicon links; found ' + generatedFavicons.length);
   }
 
   const generatedHeader = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0] ?? '';
