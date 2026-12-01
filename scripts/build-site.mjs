@@ -57,20 +57,15 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   // Provide size-specific optical favicon artwork.
   const faviconLinks = [...html.matchAll(/<link\b[^>]*>/gi)]
     .filter(match => /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]));
-  const faviconMarkup = [
-    '<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=20261201-3">',
-    '<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261201-3">',
-    '<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png?v=20261201-3">',
-    '<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png?v=20261201-3">'
-  ].join('\n  ');
+  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-scaled.svg?v=20261201-4">';
   if (faviconLinks.length === 0) {
     if (!/<\/head>/i.test(html)) {
       throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
     }
     html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
   } else {
-    if (faviconLinks.length > 4) {
-      throw new Error(fileName + ': expected at most four size-specific favicon links; found ' + faviconLinks.length);
+    if (faviconLinks.length > 1) {
+      throw new Error(fileName + ': expected at most one favicon link; found ' + faviconLinks.length);
     }
     html = html.replace(faviconLinks.map(match => match[0]).join(''), faviconMarkup);
   }
