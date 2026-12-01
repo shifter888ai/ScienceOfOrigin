@@ -1,0 +1,1 @@
+Rollback backup of the favicon assets that were live on main before the new monochrome favicon deployment. Restore these files and the previous favicon references if the new favicon fails visual or browser verification.
