@@ -55,7 +55,7 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   let html = await readFile(sourcePath, 'utf8');
 
   // Replace any legacy or duplicate favicon declarations with one canonical SVG link.
-  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-logo3.svg?v=20261201-6">';
+  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-logo3.svg?v=20261201-7">';
   html = html.replace(/<link\b[^>]*>/gi, tag =>
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(tag) ? '' : tag
   );
