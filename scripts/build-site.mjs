@@ -55,7 +55,7 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   let html = await readFile(sourcePath, 'utf8');
 
   // Replace any legacy or duplicate favicon declarations with one canonical SVG link.
-  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-logo3.svg?v=20261201-7">';
+  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/logo4.svg?v=20261201-8">';
   html = html.replace(/<link\b[^>]*>/gi, tag =>
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(tag) ? '' : tag
   );
@@ -111,9 +111,9 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
 
   const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
-    /\bhref=["']assets\/favicon-logo3\.svg(?:\?[^"']*)?["']/i.test(match[0]));
+    match[0].includes('assets/logo4.svg'));
   if (generatedFavicons.length !== 1) {
-    throw new Error(fileName + ': generated page must contain exactly one scaled SVG favicon link; found ' + generatedFavicons.length);
+    throw new Error(fileName + ': generated page must contain exactly one Logo 4 SVG favicon link; found ' + generatedFavicons.length);
   }
 
   const generatedHeader = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0] ?? '';
