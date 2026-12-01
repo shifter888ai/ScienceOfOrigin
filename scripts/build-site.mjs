@@ -54,26 +54,15 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   const outputPath = path.join(outputDir, fileName);
   let html = await readFile(sourcePath, 'utf8');
 
-  // Provide size-specific optical favicon artwork.
-  const faviconLinks = [...html.matchAll(/<link\b[^>]*>/gi)]
-    .filter(match => /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]));
-  const faviconMarkup = [
-    '<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=20261201-3">',
-    '<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261201-3">',
-    '<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png?v=20261201-3">',
-    '<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png?v=20261201-3">'
-  ].join('\n  ');
-  if (faviconLinks.length === 0) {
-    if (!/<\/head>/i.test(html)) {
-      throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
-    }
-    html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
-  } else {
-    if (faviconLinks.length > 4) {
-      throw new Error(fileName + ': expected at most four size-specific favicon links; found ' + faviconLinks.length);
-    }
-    html = html.replace(faviconLinks.map(match => match[0]).join(''), faviconMarkup);
+  // Replace any legacy or duplicate favicon declarations with one canonical SVG link.
+  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-scaled.svg?v=20261201-5">';
+  html = html.replace(/<link\b[^>]*>/gi, tag =>
+    /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(tag) ? '' : tag
+  );
+  if (!/<\/head>/i.test(html)) {
+    throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
   }
+  html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
 
   const headers = [...html.matchAll(/<header\b[^>]*>[\s\S]*?<\/header>/gi)];
   const footers = [...html.matchAll(/<footer\b[^>]*>([\s\S]*?)<\/footer>/gi)];
@@ -122,9 +111,9 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
 
   const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
-    /\bhref=["']assets\/favicon-(?:16|32|48|96)\.png(?:\?[^"']*)?["']/i.test(match[0]));
-  if (generatedFavicons.length !== 4) {
-    throw new Error(fileName + ': generated page must contain exactly four size-specific PNG favicon links; found ' + generatedFavicons.length);
+    /\bhref=["']assets\/favicon-scaled\.svg(?:\?[^"']*)?["']/i.test(match[0]));
+  if (generatedFavicons.length !== 1) {
+    throw new Error(fileName + ': generated page must contain exactly one scaled SVG favicon link; found ' + generatedFavicons.length);
   }
 
   const generatedHeader = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0] ?? '';
