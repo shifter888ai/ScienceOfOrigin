@@ -55,14 +55,14 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   let html = await readFile(sourcePath, 'utf8');
 
   // Replace any legacy or duplicate favicon declarations with one canonical SVG link.
-  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-scaled.svg?v=20261201-4">';
-  html = html.replace(/<link\\b[^>]*>/gi, tag =>
-    /\\brel=["'][^"']*\\bicon\\b[^"']*["']/i.test(tag) ? '' : tag
+  const faviconMarkup = '<link rel="icon" type="image/svg+xml" href="assets/favicon-scaled.svg?v=20261201-5">';
+  html = html.replace(/<link\b[^>]*>/gi, tag =>
+    /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(tag) ? '' : tag
   );
-  if (!/<\\/head>/i.test(html)) {
+  if (!/<\/head>/i.test(html)) {
     throw new Error(fileName + ': cannot add the global favicon without a closing head tag');
   }
-  html = html.replace(/<\\/head>/i, '  ' + faviconMarkup + '\\n</head>');
+  html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
 
   const headers = [...html.matchAll(/<header\b[^>]*>[\s\S]*?<\/header>/gi)];
   const footers = [...html.matchAll(/<footer\b[^>]*>([\s\S]*?)<\/footer>/gi)];
@@ -109,9 +109,9 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     throw new Error(fileName + ': generated page must contain exactly one header and footer');
   }
 
-  const generatedFavicons = [...html.matchAll(/<link\\b[^>]*>/gi)].filter(match =>
-    /\\brel=["'][^"']*\\bicon\\b[^"']*["']/i.test(match[0]) &&
-    /\\bhref=["']assets\\/favicon-scaled\\.svg(?:\\?[^"']*)?["']/i.test(match[0]));
+  const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
+    /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
+    /\bhref=["']assets\/favicon-scaled\.svg(?:\?[^"']*)?["']/i.test(match[0]));
   if (generatedFavicons.length !== 1) {
     throw new Error(fileName + ': generated page must contain exactly one scaled SVG favicon link; found ' + generatedFavicons.length);
   }
