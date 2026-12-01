@@ -144,3 +144,14 @@ The complete original library is the enduring research base of Science of Origin
 **The archive preserves what has been recorded. The terminology preserves the language. The cases preserve the experiences and observations. Research discovers how they connect and what they may reveal.**
 
 This principle governs the design, preservation, indexing, analysis, and future development of the Science of Origin research base.
+
+
+## 12. Visual identity — Logo 4
+
+**Status:** Locked design master  
+**Canonical artwork:** `assets/logo4.svg`  
+**Design specification:** `docs/LOGO-DESIGN.md`
+
+Science of Origin uses Logo 4 as its current favicon and homepage/header mark. The design principle is: **Origin is invisible. Manifestations are visible. Origin = 0. Manifestation = ∞ (8).** The empty centre represents the invisible Origin; the eight visible dots symbolize unlimited manifestations, not a fixed count.
+
+The canonical SVG is the single source of truth across favicon and header sizes. Do not create separate size-specific artwork or alter the approved geometry without a reviewed design revision. Preserve Logo 1 (`assets/eye.svg`) and Logo 3 (`assets/favicon-logo3.svg`) as historical references.
