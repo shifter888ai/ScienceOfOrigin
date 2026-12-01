@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Innovation Beyond the Originator — a four-generation cartoon</title>
+<desc id="desc">Four generations react to successive inventions, ending with a descendant working with an AI robot. The great-grandfather jokes that he only hoped his descendants would have a better life.</desc>
+<defs>
+  <style>
+    .ink{stroke:#252525;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    .panel{fill:#eaf6ff;stroke:#252525;stroke-width:5}
+    .bubble{fill:#fff;stroke:#252525;stroke-width:4}
+    .label{font:700 27px Arial,sans-serif;fill:#222;text-anchor:middle}
+    .words{font:700 23px Arial,sans-serif;fill:#222;text-anchor:middle}
+    .small{font:700 20px Arial,sans-serif;fill:#222;text-anchor:middle}
+  </style>
+</defs>
+<rect width="1200" height="760" rx="28" fill="#fffdf5"/>
+<text x="600" y="62" class="label" style="font-size:42px">INNOVATION BEYOND THE ORIGINATOR</text>
+<!-- panels -->
+<g>
+ <rect class="panel" x="28" y="112" width="276" height="500" rx="22"/>
+ <rect class="panel" x="324" y="112" width="276" height="500" rx="22"/>
+ <rect class="panel" x="620" y="112" width="276" height="500" rx="22"/>
+ <rect class="panel" x="916" y="112" width="256" height="500" rx="22"/>
+</g>
+<!-- headings -->
+<g fill="#fff0bd" class="ink">
+ <rect x="52" y="132" width="228" height="58" rx="18"/>
+ <rect x="348" y="132" width="228" height="58" rx="18"/>
+ <rect x="644" y="132" width="228" height="58" rx="18"/>
+ <rect x="938" y="132" width="212" height="58" rx="18"/>
+</g>
+<g class="label"><text x="166" y="170">GREAT-GRANDPA</text><text x="462" y="170">GRANDPA</text><text x="758" y="170">FATHER</text><text x="1044" y="170">TODAY</text></g>
+<!-- speech bubbles -->
+<g>
+ <rect class="bubble" x="48" y="210" width="236" height="120" rx="26"/>
+ <rect class="bubble" x="344" y="210" width="236" height="120" rx="26"/>
+ <rect class="bubble" x="640" y="210" width="236" height="120" rx="26"/>
+ <rect class="bubble" x="934" y="210" width="220" height="140" rx="26"/>
+</g>
+<g class="words">
+ <text x="166" y="250"><tspan x="166">"Hope my</tspan><tspan x="166" dy="29">descendants</tspan><tspan x="166" dy="29">have an easier</tspan><tspan x="166" dy="29">life!"</tspan></text>
+ <text x="462" y="260"><tspan x="462">"A RADIO?!</tspan><tspan x="462" dy="30">Magic!"</tspan></text>
+ <text x="758" y="250"><tspan x="758">"A COMPUTER?</tspan><tspan x="758" dy="29">I never imagined</tspan><tspan x="758" dy="29">this!"</tspan></text>
+ <text x="1044" y="250"><tspan x="1044">"I'm working</tspan><tspan x="1044" dy="29">with AI. Great-</tspan><tspan x="1044" dy="29">grandpa would</tspan><tspan x="1044" dy="29">be speechless!"</tspan></text>
+</g>
+<!-- great-grandfather, simple character -->
+<g class="ink">
+ <circle cx="166" cy="416" r="52" fill="#f4c9a1"/>
+ <path d="M118 407 Q120 346 166 355 Q212 345 215 407 Q195 384 166 390 Q138 383 118 407" fill="#d8d1b9"/>
+ <path d="M126 433 Q166 452 206 433" fill="none"/>
+ <path d="M140 414 l8 0 M184 414 l8 0" />
+ <path d="M112 477 Q166 448 220 477 L238 584 L94 584 Z" fill="#f3ead7"/>
+ <path d="M102 478 L83 530 L125 541 M218 478 L240 525" fill="none"/>
+ <path d="M240 526 L250 580" fill="none" stroke-width="9"/>
+ <path d="M110 365 Q166 318 222 365 L228 380 L105 380 Z" fill="#c9a46b"/>
+</g>
+<!-- grandpa holding radio -->
+<g class="ink">
+ <circle cx="462" cy="416" r="48" fill="#f4c9a1"/>
+ <path d="M415 409 Q418 354 462 358 Q506 355 509 409" fill="#484848"/>
+ <path d="M438 416 l8 0 M480 416 l8 0 M449 438 Q462 449 475 438" fill="none"/>
+ <path d="M410 477 Q462 452 514 477 L530 584 L394 584 Z" fill="#fff"/>
+ <rect x="486" y="465" width="90" height="90" rx="9" fill="#8c6b4b"/>
+ <rect x="496" y="476" width="70" height="54" rx="4" fill="#d9c7a5"/>
+ <path d="M501 481 L561 525 M561 481 L501 525" stroke-width="2" fill="none"/>
+ <circle cx="552" cy="541" r="6" fill="#222"/>
+</g>
+<!-- father at computer -->
+<g class="ink">
+ <circle cx="758" cy="416" r="48" fill="#f4c9a1"/>
+ <path d="M711 408 Q714 354 758 358 Q802 355 805 408" fill="#4a4a4a"/>
+ <rect x="722" y="406" width="27" height="18" rx="5" fill="none"/>
+ <rect x="767" y="406" width="27" height="18" rx="5" fill="none"/>
+ <path d="M749 415 L767 415 M747 442 Q758 450 770 442" fill="none"/>
+ <path d="M706 478 Q758 452 810 478 L824 584 L692 584 Z" fill="#f8f8f8"/>
+ <rect x="814" y="454" width="65" height="80" rx="6" fill="#a9b7c5"/>
+ <rect x="821" y="461" width="51" height="60" fill="#dceeff"/>
+ <path d="M846 535 L846 552 M829 553 L863 553" fill="none"/>
+</g>
+<!-- today's descendant and AI -->
+<g class="ink">
+ <circle cx="992" cy="430" r="44" fill="#f4c9a1"/>
+ <path d="M950 423 Q953 374 992 378 Q1031 375 1034 423" fill="#777"/>
+ <rect x="958" y="420" width="28" height="16" rx="5" fill="none"/>
+ <rect x="998" y="420" width="28" height="16" rx="5" fill="none"/>
+ <path d="M986 430 L998 430 M981 450 Q992 459 1004 450" fill="none"/>
+ <path d="M948 483 Q992 462 1036 483 L1047 584 L937 584 Z" fill="#d9e1eb"/>
+ <rect x="1034" y="497" width="95" height="70" rx="8" fill="#414b5c"/>
+ <rect x="1043" y="505" width="77" height="52" rx="4" fill="#ccecff"/>
+ <rect x="1060" y="557" width="42" height="5" fill="#fff"/>
+ <!-- robot -->
+ <rect x="1090" y="390" width="66" height="80" rx="22" fill="#f8f8f8"/>
+ <rect x="1099" y="410" width="48" height="29" rx="12" fill="#202b3a"/>
+ <circle cx="1111" cy="424" r="4" fill="#67e4ff" stroke="none"/>
+ <circle cx="1135" cy="424" r="4" fill="#67e4ff" stroke="none"/>
+ <path d="M1123 390 L1123 377 M1117 377 L1129 377" fill="none"/>
+ <path d="M1100 470 L1092 489 M1146 470 L1154 489" fill="none"/>
+</g>
+<!-- arrows -->
+<g fill="#f4b942" class="ink">
+ <path d="M304 540 L320 540 L320 527 L342 552 L320 577 L320 564 L304 564 Z"/>
+ <path d="M600 540 L616 540 L616 527 L638 552 L616 577 L616 564 L600 564 Z"/>
+ <path d="M896 540 L912 540 L912 527 L934 552 L912 577 L912 564 L896 564 Z"/>
+</g>
+<rect x="95" y="642" width="1010" height="84" rx="28" fill="#fff0bd" stroke="#252525" stroke-width="5"/>
+<text x="600" y="677" class="label" style="font-size:29px">THE ORIGINATOR DOES NOT DEFINE THE LIMITS</text>
+<text x="600" y="711" class="label" style="font-size:29px">OF WHAT CAN BE ORIGINATED.</text>
+</svg>
