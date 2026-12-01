@@ -111,7 +111,7 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
 
   const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
-    /\bhref=["']assets\\/logo4\\.svg(?:\?[^"']*)?["']/i.test(match[0]));
+    match[0].includes('assets/logo4.svg'));
   if (generatedFavicons.length !== 1) {
     throw new Error(fileName + ': generated page must contain exactly one Logo 4 SVG favicon link; found ' + generatedFavicons.length);
   }
