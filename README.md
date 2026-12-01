@@ -1,6 +1,6 @@
 # Science of Origin
 
-Official website: https://scienceoforigin.space/
+Official website: https://scienceoforigin.org/
 
 Science of Origin is an evolving research project exploring Origin, Origination, existence, and the fundamental nature of everything that exists.
 
@@ -16,8 +16,8 @@ The standing AI-assisted research standard is documented in [AI-RESEARCH-PROTOCO
 
 ## Search engines
 
-- Sitemap: https://scienceoforigin.space/sitemap.xml
-- Robots instructions: https://scienceoforigin.space/robots.txt
+- Sitemap: https://scienceoforigin.org/sitemap.xml
+- Robots instructions: https://scienceoforigin.org/robots.txt
 
 The sitemap lists the current published HTML pages. Update it when pages are added, removed, or renamed.
 
