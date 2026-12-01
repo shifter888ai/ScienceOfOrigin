@@ -6,6 +6,12 @@
 
 This record documents the development and conceptual evolution of Logos 1, 3 and 4. It is an internal project-history note, not a trademark or commercial-brand claim.
 
+## Visual comparison
+
+![Science of Origin logo comparison — Logos 1, 3 and 4, including favicon sizes](../assets/logo-comparison.svg)
+
+The comparison records the three design stages and their 16 × 16 and 32 × 32 favicon appearances.
+
 ## Logo 1 — Eye
 
 The original identity used a dotted eye motif.
