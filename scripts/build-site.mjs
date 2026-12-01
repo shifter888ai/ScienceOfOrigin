@@ -58,8 +58,10 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   const faviconLinks = [...html.matchAll(/<link\b[^>]*>/gi)]
     .filter(match => /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]));
   const faviconMarkup = [
-    '<link rel="icon" type="image/svg+xml" sizes="16x16" href="assets/favicon.svg?v=20261130-8">',
-    '<link rel="icon" type="image/svg+xml" sizes="32x32 48x48 96x96" href="assets/favicon-large.svg?v=20261130-8">'
+    '<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=20261201-1">',
+    '<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261201-1">',
+    '<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png?v=20261201-1">',
+    '<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png?v=20261201-1">'
   ].join('\n  ');
   if (faviconLinks.length === 0) {
     if (!/<\/head>/i.test(html)) {
@@ -67,8 +69,8 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     }
     html = html.replace(/<\/head>/i, '  ' + faviconMarkup + '\n</head>');
   } else {
-    if (faviconLinks.length > 2) {
-      throw new Error(fileName + ': expected at most two size-specific favicon links; found ' + faviconLinks.length);
+    if (faviconLinks.length > 4) {
+      throw new Error(fileName + ': expected at most four size-specific favicon links; found ' + faviconLinks.length);
     }
     html = html.replace(faviconLinks.map(match => match[0]).join(''), faviconMarkup);
   }
@@ -120,9 +122,9 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
 
   const generatedFavicons = [...html.matchAll(/<link\b[^>]*>/gi)].filter(match =>
     /\brel=["'][^"']*\bicon\b[^"']*["']/i.test(match[0]) &&
-    /\bhref=["']assets\/favicon\.svg(?:\?[^"']*)?["']/i.test(match[0]));
-  if (generatedFavicons.length !== 1) {
-    throw new Error(fileName + ': generated page must contain exactly one simplified favicon link');
+    /\bhref=["']assets\/favicon-(?:16|32|48|96)\.png(?:\?[^"']*)?["']/i.test(match[0]));
+  if (generatedFavicons.length !== 4) {
+    throw new Error(fileName + ': generated page must contain exactly four size-specific PNG favicon links; found ' + generatedFavicons.length);
   }
 
   const generatedHeader = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0] ?? '';
