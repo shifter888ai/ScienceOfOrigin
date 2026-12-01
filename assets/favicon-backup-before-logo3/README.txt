@@ -1,0 +1,1 @@
+Rollback snapshot for the previous production favicon (Logo 1), captured before switching to Logo 3. Restore assets/favicon-scaled.svg and the previous favicon declaration in index.html and scripts/build-site.mjs to roll back.
