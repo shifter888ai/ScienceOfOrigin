@@ -1,0 +1,70 @@
+# Science of Origin — Website Image Inventory
+
+**Audit date:** 2026-12-02  
+**Repository:** `shifter888ai/ScienceOfOrigin`  
+**Branch:** `redesign/science-of-origin-visuals`  
+**Approved visual direction:** Dark cinematic; monochrome with subtle spectral colors.
+
+## 1. Repository-wide inventory
+
+The recursive Git tree contains **291 image-format files**:
+
+| Location | Count | Classification |
+|---|---:|---|
+| `assets/` | 28 | Main-site artwork, logo and favicon assets, previews, and historical variants |
+| `materials/` | 263 | Embedded Awakenology source/archive imagery |
+| **Total** | **291** | |
+
+The repository contains 114 root-level HTML source pages. The static-site builder assembles these pages into `dist/` and copies both `assets/` and `materials/` into the generated site.
+
+## 2. Active main-site image references
+
+The root-level page source currently references these three standalone editorial illustrations:
+
+| Page | Existing asset | Redesign asset | Purpose |
+|---|---|---|---|
+| `entropy-assessment-spectrum-measurement.html` | `assets/entropy-assessment-humour.jpeg` | `assets/entropy-assessment-cinematic.svg` | Entropy assessment and spectrum measurement |
+| `innovation-beyond-originator.html` | `assets/innovation-beyond-originator-cartoon.png` | `assets/innovation-beyond-originator-cinematic.svg` | Development beyond an originator |
+| `productive-idleness.html` | `assets/productive-idleness-comic-q62.jpg` | `assets/productive-idleness-cinematic.svg` | Choice maintaining an idle state |
+
+The redesign uses new SVG assets and updates the corresponding page references. Original raster files remain in the repository as historical source assets.
+
+## 3. Shared brand artwork and interface graphics
+
+- `src/components/header.html` contains the shared inline Logo 4 mark.
+- `assets/logo4.svg` is the canonical static Logo 4 artwork and favicon.
+- `scripts/build-site.mjs` emits the canonical Logo 4 favicon reference on generated pages.
+- `assets/eye.svg` and `assets/favicon-logo3.svg` are historical logo references.
+- Header and footer utility icons are inline SVG interface graphics, not standalone editorial images.
+
+These assets are not part of this illustration redesign. Preserve Logo 4 geometry, the approved favicon, and historical logo references.
+
+## 4. Embedded Awakenology archive
+
+The 263 image-format files under `materials/` belong to the embedded Awakenology archive and its source materials. The site builder copies this directory into the generated output.
+
+These files may be original article illustrations, diagrams, screenshots, historical website assets, or other source material. They must not be recolored, redrawn, compressed destructively, renamed, or replaced as part of a decorative site-wide redesign. Preserve their original content and provenance.
+
+If a future project explicitly redesigns the Awakenology site itself, treat that as a separate visual migration with its own inventory and approval process.
+
+## 5. Visual system for new Science of Origin illustrations
+
+- Dark cinematic compositions with near-black and charcoal foundations.
+- White and silver typography and line work.
+- Restrained spectral accents (primarily cool cyan, blue, and occasional violet).
+- High contrast, generous negative space, and clear visual hierarchy.
+- Conceptual imagery should illustrate the subject without presenting invented measurements or research results as evidence.
+- SVG artwork should remain responsive, accessible, and self-contained.
+- Page content, research terminology, navigation, shared site architecture, and functionality remain unchanged.
+
+## 6. Implementation and verification checklist
+
+- [ ] Add the three redesigned SVG illustrations.
+- [ ] Update the three page references and meaningful alternative text.
+- [ ] Preserve original raster assets.
+- [ ] Preserve Logo 4, favicon and historical logo assets.
+- [ ] Build all root-level HTML pages.
+- [ ] Verify every new image reference resolves.
+- [ ] Check SVG dimensions, titles, descriptions and responsive sizing.
+- [ ] Review desktop and mobile rendering.
+- [ ] Keep changes on the redesign branch until review and approval.
