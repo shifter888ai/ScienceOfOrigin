@@ -96,8 +96,8 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   // Version shared assets on every generated page so browsers/CDNs do not retain
   // stale positioning rules or the previous chat script after a deployment.
   for (const [from, to] of [
-    ['href="assets/site.css"', 'href="assets/site.css?v=20261130-5"'],
-    ["href='assets/site.css'", "href='assets/site.css?v=20261130-5'"],
+    ['href="assets/site.css"', 'href="assets/site.css?v=20261202-4"'],
+    ["href='assets/site.css'", "href='assets/site.css?v=20261202-4'"],
     ['src="assets/site.js"', 'src="assets/site.js?v=20261202-3"'],
     ["src='assets/site.js'", "src='assets/site.js?v=20261202-3'"],
     ['src="assets/ask.js"', 'src="assets/ask.js?v=20261121-1"'],
