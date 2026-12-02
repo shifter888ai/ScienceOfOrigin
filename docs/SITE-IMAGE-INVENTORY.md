@@ -7,13 +7,13 @@
 
 ## 1. Repository-wide inventory
 
-The recursive Git tree contains **291 image-format files**:
+The baseline recursive Git tree contained **291 image-format files**. The redesign adds three new SVGs, bringing the current inventory to **294 image-format files**:
 
 | Location | Count | Classification |
 |---|---:|---|
-| `assets/` | 28 | Main-site artwork, logo and favicon assets, previews, and historical variants |
+| `assets/` | 31 | Main-site artwork, logo and favicon assets, previews, and historical variants (28 baseline + 3 new) |
 | `materials/` | 263 | Embedded Awakenology source/archive imagery |
-| **Total** | **291** | |
+| **Total** | **294** | |
 
 The repository contains 114 root-level HTML source pages. The static-site builder assembles these pages into `dist/` and copies both `assets/` and `materials/` into the generated site.
 
@@ -29,7 +29,7 @@ The root-level page source currently references these three standalone editorial
 
 The redesign uses new SVG assets and updates the corresponding page references. Original raster files remain in the repository as historical source assets.
 
-## 2A. Main-site asset register (all 28 files under `assets/`)
+## 2A. Main-site asset register (all 31 files under `assets/`)
 
 | Asset | Current classification |
 |---|---|
