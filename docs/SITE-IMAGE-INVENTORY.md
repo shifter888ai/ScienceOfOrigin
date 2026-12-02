@@ -59,8 +59,8 @@ If a future project explicitly redesigns the Awakenology site itself, treat that
 
 ## 6. Implementation and verification checklist
 
-- [ ] Add the three redesigned SVG illustrations.
-- [ ] Update the three page references and meaningful alternative text.
+- [x] Add the three redesigned SVG illustrations.
+- [x] Update the three page references and meaningful alternative text.
 - [ ] Preserve original raster assets.
 - [ ] Preserve Logo 4, favicon and historical logo assets.
 - [ ] Build all root-level HTML pages.
