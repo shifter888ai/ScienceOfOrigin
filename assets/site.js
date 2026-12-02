@@ -11,37 +11,38 @@
   }
 })();
 
-// Logo 4: one randomly selected manifestation disappears instantly at a time.
-// It returns before another dot can disappear; there is no fixed sequence or loop.
+// Logo 4: remove one randomly selected manifestation instantly per event.
+// Removed dots stay absent until the full ring has disappeared; then the mark
+// re-forms and a new random cycle begins. No dimming, fading, or fixed order.
 (() => {
   const mark = document.querySelector('.brand-mark');
   if (!mark || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const dots = [...mark.querySelectorAll('circle')];
   if (dots.length !== 8) return;
 
+  const remaining = [...dots];
   dots.forEach(dot => {
     dot.style.opacity = '1';
     dot.style.visibility = 'visible';
     dot.style.transition = 'none';
   });
 
-  let previousIndex = -1;
   const disappearOne = () => {
-    let index = Math.floor(Math.random() * dots.length);
-    if (dots.length > 1) {
-      while (index === previousIndex) index = Math.floor(Math.random() * dots.length);
+    if (remaining.length === 0) {
+      // Restore the complete mark only after all eight dots have disappeared.
+      dots.forEach(dot => { dot.style.visibility = 'visible'; });
+      remaining.push(...dots);
+      window.setTimeout(disappearOne, 1400 + Math.random() * 2200);
+      return;
     }
-    previousIndex = index;
 
-    const dot = dots[index];
+    const index = Math.floor(Math.random() * remaining.length);
+    const [dot] = remaining.splice(index, 1);
     dot.style.visibility = 'hidden';
 
-    // A brief, randomly varied absence, followed by a fully visible dot.
-    window.setTimeout(() => {
-      dot.style.visibility = 'visible';
-      window.setTimeout(disappearOne, 250 + Math.random() * 1800);
-    }, 250 + Math.random() * 650);
+    // The next disappearance happens after a fresh, random pause.
+    window.setTimeout(disappearOne, 450 + Math.random() * 1250);
   };
 
-  window.setTimeout(disappearOne, 500 + Math.random() * 1800);
+  window.setTimeout(disappearOne, 900 + Math.random() * 1800);
 })();
