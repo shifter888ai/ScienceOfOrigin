@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
 <title id="title">Entropy Assessment — Spectrum Measurement</title>
-<desc id="desc">A dark cinematic scientific visualization of a spectrum scanner, layered frequency traces and an analytical display. It is a conceptual illustration, not measurement data.</desc>
+<desc id="desc">A dark cinematic view of a spectrum scanner, layered frequency traces and an analytical display.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05070b"/><stop offset=".55" stop-color="#101923"/><stop offset="1" stop-color="#07090e"/></linearGradient>
   <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#8eeaff" stop-opacity=".12"/><stop offset=".48" stop-color="#c8d6e2" stop-opacity=".72"/><stop offset="1" stop-color="#9b8bff" stop-opacity=".18"/></linearGradient>
@@ -17,7 +17,7 @@
  <circle cx="92" cy="150" r="1.5"/><circle cx="205" cy="520" r="1.2"/><circle cx="1080" cy="135" r="1.4"/><circle cx="1035" cy="550" r="1.3"/><circle cx="880" cy="82" r="1"/><circle cx="330" cy="92" r="1"/>
 </g>
 <text x="72" y="84" fill="#f2f6fa" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="4">ENTROPY ASSESSMENT</text>
-<text x="74" y="119" fill="#9eafbd" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">SPECTRUM / SPECTRA · CONCEPTUAL VISUALIZATION</text>
+<text x="74" y="119" fill="#9eafbd" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">SPECTRUM / SPECTRA</text>
 <path d="M72 148H1128" stroke="url(#edge)" stroke-width="1"/>
 <g transform="translate(80 190)">
  <rect width="1040" height="385" rx="24" fill="#0a1119" stroke="#526879" stroke-opacity=".62" stroke-width="2"/>
@@ -27,7 +27,7 @@
   <path d="M145 45V330M285 45V330M425 45V330M565 45V330M705 45V330M845 45V330"/>
  </g>
  <g fill="#9aabba" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">
-  <text x="56" y="48">SPECTRAL FIELD</text><text x="985" y="48" text-anchor="end">LIVE TRACE · ILLUSTRATIVE</text>
+  <text x="56" y="48">SPECTRAL FIELD</text><text x="985" y="48" text-anchor="end">SPECTRAL TRACE</text>
  </g>
  <ellipse cx="520" cy="185" rx="390" ry="120" fill="#55dfff" opacity=".055" filter="url(#blur)"/>
  <path d="M55 192 C100 192 110 185 142 185 S180 190 206 190 S238 186 258 186 C280 186 294 98 314 98 S340 282 362 282 S389 147 410 147 S440 224 462 224 S491 164 515 164 S543 208 564 208 S588 126 610 126 S638 249 661 249 S691 180 712 180 S740 194 760 194 S788 158 810 158 S837 224 860 224 S885 186 907 186 S941 192 985 192" fill="none" stroke="#4bdcff" stroke-opacity=".18" stroke-width="13" filter="url(#shadow)"/>
@@ -35,7 +35,7 @@
  <path d="M55 228 C145 228 160 218 225 218 S290 238 350 238 S430 210 490 210 S570 232 630 232 S710 214 770 214 S850 236 910 236 S950 228 985 228" fill="none" stroke="#c6d8e8" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="4 8"/>
  <path d="M55 260 C150 260 190 250 250 250 S350 270 410 270 S510 248 570 248 S670 266 730 266 S830 250 890 250 S950 260 985 260" fill="none" stroke="#b49aff" stroke-opacity=".45" stroke-width="1.5"/>
  <g fill="#dce8f0" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">
-  <text x="56" y="342">FREQUENCY DISTRIBUTION</text><text x="985" y="342" text-anchor="end">NO NUMERICAL RESULTS SHOWN</text>
+  <text x="56" y="342">FREQUENCY DISTRIBUTION</text><text x="985" y="342" text-anchor="end">SPECTRAL PATTERN</text>
  </g>
 </g>
 <g transform="translate(82 612)" fill="#899aa8" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">

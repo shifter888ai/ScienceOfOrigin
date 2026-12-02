@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
 <title id="title">Innovation Beyond the Originator</title>
-<desc id="desc">Four connected stages show an originating point developing into signals, computation and new possibilities. The illustration represents branching development rather than a fixed progression or measured result.</desc>
+<desc id="desc">Four connected panels depict an originating point, signals, computation and branching possibilities.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05070b"/><stop offset=".6" stop-color="#111a24"/><stop offset="1" stop-color="#070a10"/></linearGradient>
  <linearGradient id="line" x2="1" y2="0"><stop stop-color="#83eaff"/><stop offset=".55" stop-color="#d5e0ea"/><stop offset="1" stop-color="#b79aff"/></linearGradient>
@@ -60,5 +60,5 @@
 </g>
 <path d="M84 608H1116" stroke="#8094a5" stroke-opacity=".35"/>
 <text x="600" y="658" text-anchor="middle" fill="#e8f0f5" font-family="Arial,sans-serif" font-size="21" font-weight="600">An originator does not define every possibility of what may follow.</text>
-<text x="600" y="692" text-anchor="middle" fill="#7f91a0" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">CONCEPTUAL ILLUSTRATION · NOT A MEASURED DEVELOPMENT SEQUENCE</text>
+
 </svg>
