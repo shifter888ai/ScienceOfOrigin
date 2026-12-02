@@ -5,10 +5,10 @@
 **Owner-provided context:** The project owner states that Oness.one is a historical collection created approximately 20 years ago.  
 **Canonical repository:** https://github.com/shifter888ai/Oness.one  
 **Repository index:** https://github.com/shifter888ai/Oness.one/blob/main/SOURCE-INDEX.md  
-**Pinned source revision:** `301402933bb35a95fb4791622870dc5e4cc2b170`  
+**Recursive manifest baseline revision:** `301402933bb35a95fb4791622870dc5e4cc2b170`  
 **Indexed baseline before the index-file addition:** `590117d2abd8b214e1c7efeb32580b4cdfa1cc74`  
 **Registration date:** 2026-12-03  
-**Status:** Repository registered; top-level map created; recursive file and content indexing pending.
+**Status:** Recursive file/path inventory complete for the pinned Git tree; initial navigation catalogue created; full semantic and passage-level indexing remains in progress.
 
 ## Scope currently registered
 
@@ -32,10 +32,10 @@ GitHub's repository API reported a size of 700,394 KB at inspection time. This i
 |---|---|
 | Repository identity and pinned revision | Registered |
 | Top-level path map | Initial |
-| Recursive file manifest (path, mode, blob SHA, size) | Pending |
-| Document-level catalogue | Pending |
-| Image/media inventory and parent-page relationships | Pending |
-| External link/resource inventory | Pending |
+| Recursive file manifest (path, mode, blob SHA, size) | Complete — 10,902 original blobs |
+| Document-level catalogue | Initial navigation-level catalogue only |
+| Image/media inventory and parent-page relationships | File inventory complete; parent-page mapping pending |
+| External link/resource inventory | Landing-page links sampled; full crawl pending |
 | Passage/record-level research index | Pending |
 | Rights/privacy review | Pending |
 
