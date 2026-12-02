@@ -1,10 +1,10 @@
 # Science of Origin — Logo 4 Design Master
 
-**Status:** Locked design  
-**Effective:** 2026-12-01  
-**Canonical artwork:** `assets/logo4.svg`  
+**Status:** Locked geometry; random one-at-a-time disappearance under review  
+**Effective:** 2026-12-02  
+**Canonical static artwork:** `assets/logo4.svg`  
 **Homepage/header:** `src/components/header.html`  
-**Favicon:** `assets/logo4.svg`  
+**Favicon:** `assets/logo4.svg` (static, for broad browser compatibility)  
 **Design history:** `docs/LOGO-HISTORY.md`
 
 ## 1. Meaning
@@ -27,29 +27,38 @@ The empty centre represents the invisible Origin. The eight visible dots represe
 
 ## 3. Canonical master artwork
 
-`assets/logo4.svg` is the single source of truth for the mark.
+`assets/logo4.svg` remains the canonical static artwork and favicon source. The homepage header renders the same eight-dot geometry inline so individual dots can disappear instantly.
 
-Do not redraw separate favicon, header, raster, or size-specific variants. Use the same SVG master at the required display dimensions. The approved uses include 16 × 16, 32 × 32, 48 × 48 and 96 × 96 pixels.
+The approved uses include 16 × 16, 32 × 32, 48 × 48 and 96 × 96 pixels. The current homepage header uses the same geometry at 48 × 48 pixels.
 
-The current homepage header uses the same asset at 48 × 48 pixels. Keep the existing site title, subtitle, typography, spacing and responsive header behaviour unchanged unless separately approved.
+## 4. Random disappearance behaviour
 
-## 4. Implementation rules
+- Exactly one randomly selected dot disappears instantly at a time.
+- A disappeared dot stays absent while the remaining dots disappear one by one.
+- After all eight dots have disappeared, the complete mark reappears and a new cycle begins.
+- The first delay and each interval between disappearances are randomized.
+- No fixed order, synchronized dimming, fading, or predictable sequence is used.
+- Dot positions, sizes, proportions, and the empty centre never change.
+- The animation respects the user's reduced-motion preference.
+- The favicon remains static because animated favicon support is inconsistent across browsers.
+
+## 5. Implementation rules
 
 - Favicon reference: `assets/logo4.svg?v=20261201-8` (cache version may be incremented when the artwork changes).
-- Header image: `assets/logo4.svg?v=20261201-8`.
+- Header geometry must match `assets/logo4.svg`.
 - The static-site builder must emit exactly one Logo 4 SVG favicon reference on generated pages.
 - Do not modify or delete `assets/eye.svg` (Logo 1) or `assets/favicon-logo3.svg` (Logo 3); retain them as historical reference and rollback assets.
 - Any proposed change to dot count, dot size, spacing, proportions, colour, centre, ring, or background is a design revision and requires review rather than silently replacing this master.
 
-## 5. Reference files
+## 6. Reference files
 
-- `assets/logo4.svg` — canonical vector master.
+- `assets/logo4.svg` — canonical static vector master.
 - `assets/logo-comparison.svg` — visual comparison of Logos 1, 3 and 4.
 - `assets/logo4-preview.html` — multi-size preview.
 - `docs/LOGO-HISTORY.md` — design evolution and rationale.
 - `assets/eye.svg` — Logo 1 historical artwork.
 - `assets/favicon-logo3.svg` — Logo 3 historical artwork.
 
-## 6. Locked design principle
+## 7. Locked design principle
 
-The logo must express the distinction between an invisible Origin and visible manifestations. The empty centre is intentional and must remain empty. The eight dots symbolize unlimited manifestations; they do not define a finite quantity.
+The logo expresses the distinction between an invisible Origin and visible manifestations. The empty centre is intentional and must remain empty. The eight dots symbolize unlimited manifestations; they do not define a finite quantity. Random disappearance changes neither the geometry nor the meaning of the mark.
