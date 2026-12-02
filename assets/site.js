@@ -11,8 +11,8 @@
   }
 })();
 
-// Logo 4: each manifestation changes brightness independently.
-// Every next change is selected afresh; there is no sequence or repeating cycle.
+// Logo 4: all manifestations remain bright; rare, independent dimming creates variation.
+// Each dot chooses its own timing. There is no sequence or repeating cycle.
 (() => {
   const mark = document.querySelector('.brand-mark');
   if (!mark || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -20,16 +20,21 @@
   if (dots.length !== 8) return;
 
   dots.forEach(dot => {
-    // Keep every dot visibly bright; randomness creates variation, not fading.
-    dot.style.transition = 'opacity 1.1s ease-in-out';
-    dot.style.opacity = (0.76 + Math.random() * 0.24).toFixed(2);
+    dot.style.transition = 'opacity 450ms ease-in-out';
+    dot.style.opacity = '1';
 
-    const changeBrightness = () => {
-      dot.style.opacity = (0.76 + Math.random() * 0.24).toFixed(2);
-      const nextChange = 650 + Math.random() * 3000;
-      window.setTimeout(changeBrightness, nextChange);
+    const scheduleNextChange = () => {
+      const nextChange = 1200 + Math.random() * 4800;
+      window.setTimeout(() => {
+        // A brief, subtle dip; the dot always returns to full brightness.
+        dot.style.opacity = '0.90';
+        window.setTimeout(() => {
+          dot.style.opacity = '1';
+          scheduleNextChange();
+        }, 500 + Math.random() * 500);
+      }, nextChange);
     };
 
-    window.setTimeout(changeBrightness, 200 + Math.random() * 2600);
+    scheduleNextChange();
   });
 })();
