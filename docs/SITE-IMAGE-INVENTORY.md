@@ -86,10 +86,10 @@ If a future project explicitly redesigns the Awakenology site itself, treat that
 
 - [x] Add the three redesigned SVG illustrations.
 - [x] Update the three page references and meaningful alternative text.
-- [ ] Preserve original raster assets.
-- [ ] Preserve Logo 4, favicon and historical logo assets.
-- [ ] Build all root-level HTML pages.
-- [ ] Verify every new image reference resolves.
-- [ ] Check SVG dimensions, titles, descriptions and responsive sizing.
+- [x] Preserve original raster assets (verified unchanged Git blob IDs).
+- [x] Preserve Logo 4, the approved 32 × 32 favicon, and historical logo assets (verified unchanged Git blob IDs).
+- [x] Build all 114 root-level HTML pages successfully.
+- [x] Verify every new image reference resolves.
+- [x] Check SVG viewBoxes, titles, descriptions and responsive image styling.
 - [ ] Review desktop and mobile rendering.
-- [ ] Keep changes on the redesign branch until review and approval.
+- [x] Keep changes on the redesign branch until review and approval.
