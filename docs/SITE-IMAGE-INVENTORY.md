@@ -29,6 +29,8 @@ The root-level page source currently references these three standalone editorial
 
 The redesign uses new SVG assets and updates the corresponding page references. Original raster files remain in the repository as historical source assets.
 
+The main-site `research-map.html` also contains an interactive inline SVG network diagram. Its node, edge and legend styling has been updated to the approved cinematic monochrome palette with restrained cyan and violet accents. The graph data, relationships, navigation and interactions remain unchanged.
+
 ## 2A. Main-site asset register (all 31 files under `assets/`)
 
 | Asset | Current classification |
@@ -60,7 +62,8 @@ The source `index.html` contains an old `assets/eye.svg` brand image in its page
 - `assets/logo4.svg` is the canonical static Logo 4 artwork and favicon.
 - `scripts/build-site.mjs` emits the canonical Logo 4 favicon reference on generated pages.
 - `assets/eye.svg` and `assets/favicon-logo3.svg` are historical logo references.
-- Header and footer utility icons are inline SVG interface graphics, not standalone editorial images.
+- `research-map.html` renders the interactive research network as inline SVG; its visual palette is included in this redesign while preserving its data and interactions.
+- `ask.html`, the shared header and the shared footer contain small inline SVG interface icons. These functional controls are not editorial illustrations and remain unchanged.
 
 These assets are not part of this illustration redesign. Preserve Logo 4 geometry, the approved favicon, and historical logo references.
 
@@ -86,6 +89,7 @@ If a future project explicitly redesigns the Awakenology site itself, treat that
 
 - [x] Add the three redesigned SVG illustrations.
 - [x] Update the three page references and meaningful alternative text.
+- [x] Apply the cinematic palette to the interactive Research Map without changing its data or behavior.
 - [x] Preserve original raster assets (verified unchanged Git blob IDs).
 - [x] Preserve Logo 4, the approved 32 × 32 favicon, and historical logo assets (verified unchanged Git blob IDs).
 - [x] Build all 114 root-level HTML pages successfully.
