@@ -27,16 +27,17 @@ The empty centre represents the invisible Origin. The eight visible dots represe
 
 ## 3. Canonical master artwork
 
-`assets/logo4.svg` remains the canonical static artwork and favicon source. The homepage header renders the same eight-dot geometry inline so each dot can change brightness independently.
+`assets/logo4.svg` remains the canonical static artwork and favicon source. The homepage header renders the same eight-dot geometry inline so individual dots can disappear instantly.
 
 The approved uses include 16 × 16, 32 × 32, 48 × 48 and 96 × 96 pixels. The current homepage header uses the same geometry at 48 × 48 pixels.
 
 ## 4. Random disappearance behaviour
 
 - Exactly one randomly selected dot disappears instantly at a time.
-- The missing dot reappears before another dot disappears.
-- The choice of dot, absence duration, and interval before the next disappearance are randomized.
-- No fixed order, synchronized effect, or repeating sequence is used.
+- A disappeared dot stays absent while the remaining dots disappear one by one.
+- After all eight dots have disappeared, the complete mark reappears and a new cycle begins.
+- The first delay and each interval between disappearances are randomized.
+- No fixed order, synchronized dimming, fading, or predictable sequence is used.
 - Dot positions, sizes, proportions, and the empty centre never change.
 - The animation respects the user's reduced-motion preference.
 - The favicon remains static because animated favicon support is inconsistent across browsers.
