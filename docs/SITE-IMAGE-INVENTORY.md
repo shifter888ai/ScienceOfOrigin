@@ -29,6 +29,31 @@ The root-level page source currently references these three standalone editorial
 
 The redesign uses new SVG assets and updates the corresponding page references. Original raster files remain in the repository as historical source assets.
 
+## 2A. Main-site asset register (all 28 files under `assets/`)
+
+| Asset | Current classification |
+|---|---|
+| `entropy-assessment-humour.jpeg` | Original illustration; replaced on the page, retained unchanged |
+| `entropy-assessment-humour.svg` | Earlier vector variation; not currently referenced by a root-level page |
+| `entropy-assessment-cinematic.svg` | New active cinematic illustration |
+| `eye.svg` | Historical Logo 1; the builder replaces the legacy source header containing this image with the shared inline Logo 4 header |
+| `favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon-96.png` | Existing raster favicon variants; preserved |
+| `favicon-backup-before-logo3/favicon-scaled.svg` | Historical favicon backup; preserved |
+| `favicon-backup-before-scale/favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon-96.png` | Historical favicon backups; preserved |
+| `favicon-backup/favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon-96.png` | Historical favicon backups; preserved |
+| `favicon-bold-a.svg`, `favicon-bold-b.svg`, `favicon-bold-c.svg` | Historical favicon design variants; preserved |
+| `favicon-large.svg`, `favicon-scaled.svg`, `favicon.svg` | Historical favicon variants; preserved |
+| `favicon-logo3.svg` | Historical Logo 3; preserved |
+| `innovation-beyond-originator-cartoon.png` | Original illustration; replaced on the page, retained unchanged |
+| `innovation-beyond-originator-cartoon.svg` | Earlier vector variation; not currently referenced by a root-level page |
+| `innovation-beyond-originator-cinematic.svg` | New active cinematic illustration |
+| `logo-comparison.svg` | Historical logo comparison and documentation asset; preserved |
+| `logo4.svg` | Canonical Logo 4 static mark and favicon; locked and preserved |
+| `productive-idleness-comic-q62.jpg` | Original illustration; replaced on the page, retained unchanged |
+| `productive-idleness-cinematic.svg` | New active cinematic illustration |
+
+The source `index.html` contains an old `assets/eye.svg` brand image in its page-level header. The static-site builder replaces that complete header with `src/components/header.html`, so the generated site uses the shared inline Logo 4 mark instead. The source-only legacy reference is not an additional active standalone image.
+
 ## 3. Shared brand artwork and interface graphics
 
 - `src/components/header.html` contains the shared inline Logo 4 mark.
