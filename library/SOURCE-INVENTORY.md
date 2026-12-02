@@ -234,3 +234,15 @@ The current bounded baseline is complete within the identified and owner-confirm
 The baseline includes the Reddit and Weibo owner-confirmed TXT archives; the physical Awakenology repository snapshot (648 ordinary tracked blobs, not a submodule); the Yuanwushi crawl (993 stored files independently checksum-verified, with seven HTTP 404 resources explicitly retained as unavailable/unverified); the Chinese compilation TXT; the Entropy RTF; and the two distinct Science of Consciousness TXT uploads.
 
 This decision does not claim that all possible private, deleted, offline, historical, or external sources have been discovered. Those remain additive discovery and maintenance domains, not universal prerequisites for closing the identified baseline. Awakenology live-site parity remains separate from the verified pinned repository snapshot.
+
+
+## Oness.one historical repository collection — 2026-12-03
+
+- **Source ID:** `SRC-ONESS-REPO`
+- **Source record:** [Oness.one Repository](sources/oness-one-repository.md)
+- **Canonical repository:** https://github.com/shifter888ai/Oness.one
+- **Pinned revision:** `301402933bb35a95fb4791622870dc5e4cc2b170`
+- **Scope:** Historical multilingual website collection with English, Chinese, Japanese, and French areas plus shared images and site files.
+- **Status:** Repository registered and top-level map created. Recursive path/blob/size manifest, document-level catalogue, media inventory, link inventory, and passage-level index remain pending.
+- **Provenance note:** The project owner identifies this as a historical collection created approximately 20 years ago. Preserve language versions and legacy source content separately; do not treat repository registration as content verification.
+- **Size note:** GitHub repository metadata reported 700,394 KB at registration. The Oness.one master rules separately mention an approximately 4.5 GB original archive in cloud storage. These are distinct measurements and must not be conflated.
