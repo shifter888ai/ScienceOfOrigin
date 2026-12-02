@@ -243,6 +243,6 @@ This decision does not claim that all possible private, deleted, offline, histor
 - **Canonical repository:** https://github.com/shifter888ai/Oness.one
 - **Pinned revision:** `301402933bb35a95fb4791622870dc5e4cc2b170`
 - **Scope:** Historical multilingual website collection with English, Chinese, Japanese, and French areas plus shared images and site files.
-- **Status:** Repository registered and top-level map created. Recursive path/blob/size manifest, document-level catalogue, media inventory, link inventory, and passage-level index remain pending.
+- **Status:** Recursive Git-tree inventory complete at the pinned baseline: 10,902 original file blobs, 479 directories, 940,031,821 bytes, and 7,261 HTML/HTM pages. Five path/blob/size CSV manifests are stored in both repositories. Initial navigation catalogue covers the four language landing pages and a representative book page. Full semantic, media-parent, recursive-link, and passage-level indexing remain ongoing.
 - **Provenance note:** The project owner identifies this as a historical collection created approximately 20 years ago. Preserve language versions and legacy source content separately; do not treat repository registration as content verification.
 - **Size note:** GitHub repository metadata reported 700,394 KB at registration. The Oness.one master rules separately mention an approximately 4.5 GB original archive in cloud storage. These are distinct measurements and must not be conflated.
