@@ -1,6 +1,6 @@
 # Science of Origin — Logo 4 Design Master
 
-**Status:** Locked geometry; independently randomized brightness approved  
+**Status:** Locked geometry; random one-at-a-time disappearance under review  
 **Effective:** 2026-12-02  
 **Canonical static artwork:** `assets/logo4.svg`  
 **Homepage/header:** `src/components/header.html`  
@@ -31,11 +31,12 @@ The empty centre represents the invisible Origin. The eight visible dots represe
 
 The approved uses include 16 × 16, 32 × 32, 48 × 48 and 96 × 96 pixels. The current homepage header uses the same geometry at 48 × 48 pixels.
 
-## 4. Random brightness behaviour
+## 4. Random disappearance behaviour
 
-- Each of the eight dots changes brightness independently.
-- Each dot chooses its next brightness and next change time at random.
-- There is no clockwise order, synchronized pulse, fixed sequence, or repeating animation cycle.
+- Exactly one randomly selected dot disappears instantly at a time.
+- The missing dot reappears before another dot disappears.
+- The choice of dot, absence duration, and interval before the next disappearance are randomized.
+- No fixed order, synchronized effect, or repeating sequence is used.
 - Dot positions, sizes, proportions, and the empty centre never change.
 - The animation respects the user's reduced-motion preference.
 - The favicon remains static because animated favicon support is inconsistent across browsers.
@@ -59,4 +60,4 @@ The approved uses include 16 × 16, 32 × 32, 48 × 48 and 96 × 96 pixels. The 
 
 ## 7. Locked design principle
 
-The logo expresses the distinction between an invisible Origin and visible manifestations. The empty centre is intentional and must remain empty. The eight dots symbolize unlimited manifestations; they do not define a finite quantity. Random brightness variation changes neither the geometry nor the meaning of the mark.
+The logo expresses the distinction between an invisible Origin and visible manifestations. The empty centre is intentional and must remain empty. The eight dots symbolize unlimited manifestations; they do not define a finite quantity. Random disappearance changes neither the geometry nor the meaning of the mark.
