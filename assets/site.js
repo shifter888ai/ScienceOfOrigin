@@ -11,8 +11,8 @@
   }
 })();
 
-// Logo 4: all eight manifestations stay fully bright.
-// Random dots briefly gain a subtle white glow; none are ever dimmed.
+// Logo 4: one randomly selected manifestation disappears instantly at a time.
+// It returns before another dot can disappear; there is no fixed sequence or loop.
 (() => {
   const mark = document.querySelector('.brand-mark');
   if (!mark || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -21,19 +21,27 @@
 
   dots.forEach(dot => {
     dot.style.opacity = '1';
-    dot.style.filter = 'none';
-    dot.style.transition = 'filter 500ms ease-in-out';
-
-    const scheduleNextGlow = () => {
-      window.setTimeout(() => {
-        dot.style.filter = 'drop-shadow(0 0 2px rgba(255,255,255,0.9)) drop-shadow(0 0 5px rgba(255,255,255,0.55))';
-        window.setTimeout(() => {
-          dot.style.filter = 'none';
-          scheduleNextGlow();
-        }, 450 + Math.random() * 450);
-      }, 700 + Math.random() * 5200);
-    };
-
-    scheduleNextGlow();
+    dot.style.visibility = 'visible';
+    dot.style.transition = 'none';
   });
+
+  let previousIndex = -1;
+  const disappearOne = () => {
+    let index = Math.floor(Math.random() * dots.length);
+    if (dots.length > 1) {
+      while (index === previousIndex) index = Math.floor(Math.random() * dots.length);
+    }
+    previousIndex = index;
+
+    const dot = dots[index];
+    dot.style.visibility = 'hidden';
+
+    // A brief, randomly varied absence, followed by a fully visible dot.
+    window.setTimeout(() => {
+      dot.style.visibility = 'visible';
+      window.setTimeout(disappearOne, 250 + Math.random() * 1800);
+    }, 250 + Math.random() * 650);
+  };
+
+  window.setTimeout(disappearOne, 500 + Math.random() * 1800);
 })();
