@@ -98,8 +98,8 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
   for (const [from, to] of [
     ['href="assets/site.css"', 'href="assets/site.css?v=20261130-5"'],
     ["href='assets/site.css'", "href='assets/site.css?v=20261130-5'"],
-    ['src="assets/site.js"', 'src="assets/site.js?v=20261202-2"'],
-    ["src='assets/site.js'", "src='assets/site.js?v=20261202-2'"],
+    ['src="assets/site.js"', 'src="assets/site.js?v=20261202-3"'],
+    ["src='assets/site.js'", "src='assets/site.js?v=20261202-3'"],
     ['src="assets/ask.js"', 'src="assets/ask.js?v=20261121-1"'],
     ["src='assets/ask.js'", "src='assets/ask.js?v=20261121-1'"]
   ]) html = html.replaceAll(from, to);
@@ -144,7 +144,7 @@ async function buildPage(fileName, headerTemplate, footerTemplate) {
     if (!/<\/body>/i.test(html)) {
       throw new Error(fileName + ': cannot insert the global site script without a closing body tag');
     }
-    html = html.replace(/<\/body>/i, '  <script src="assets/site.js?v=20261202-2"></script>\n</body>');
+    html = html.replace(/<\/body>/i, '  <script src="assets/site.js?v=20261202-3"></script>\n</body>');
   }
 
   if (!/<button\b[^>]*id=["']back-to-top["'][^>]*aria-label=["']Return to top["']/i.test(html) ||
