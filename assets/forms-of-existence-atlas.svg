@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 930" role="img" aria-labelledby="title desc">
+<title id="title">Illustrated Atlas of Forms of Existence</title>
+<desc id="desc">A colorful exploratory atlas of biological, natural, material, cosmic, anatomical, object-like and abstract appearances.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a2b"/><stop offset=".55" stop-color="#20234a"/><stop offset="1" stop-color="#111522"/></linearGradient>
+ <linearGradient id="beam" x2="1"><stop stop-color="#fff4b0"/><stop offset="1" stop-color="#70d9ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".25" stop-color="#a3f1ff"/><stop offset="1" stop-color="#8c6cff" stop-opacity="0"/></radialGradient>
+ <style>
+ .heading{font:700 34px Arial,sans-serif;fill:#fff}.sub{font:16px Arial,sans-serif;fill:#cbd7ed}.label{font:700 18px Arial,sans-serif;fill:#f7f7ff}.small{font:14px Arial,sans-serif;fill:#b9c7e6}.tile{fill:#171f38;stroke:#65749d;stroke-opacity:.65;stroke-width:1.5}.shine{fill:none;stroke:#e7f7ff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ </style>
+</defs>
+<rect width="1400" height="930" rx="24" fill="url(#bg)"/>
+<g opacity=".35" fill="#fff"><circle cx="65" cy="80" r="2"/><circle cx="230" cy="140" r="1.5"/><circle cx="480" cy="75" r="2"/><circle cx="740" cy="115" r="1.5"/><circle cx="990" cy="70" r="2"/><circle cx="1280" cy="140" r="1.5"/><circle cx="1180" cy="800" r="2"/><circle cx="320" cy="820" r="1.5"/></g>
+<text x="52" y="65" class="heading">A Visual Atlas of Forms of Existence</text>
+<text x="54" y="96" class="sub">An open collection of appearances — familiar, unfamiliar, and not yet describable</text>
+<g transform="translate(34 130)">
+<g>
+<rect class="tile" x="0" y="0" width="210" height="155" rx="15"/><path d="M48 110 L98 28 L112 28 L162 110" stroke="url(#beam)" stroke-width="15" fill="none" opacity=".9"/><circle cx="105" cy="78" r="38" fill="url(#glow)"/><text x="105" y="140" text-anchor="middle" class="label">Light beam</text>
+</g>
+<g transform="translate(222)">
+<rect class="tile" width="210" height="155" rx="15"/><circle cx="105" cy="70" r="28" fill="#74eaff"/><circle cx="105" cy="70" r="11" fill="#fff"/><circle cx="105" cy="70" r="42" fill="none" stroke="#9f91ff" stroke-width="2"/><text x="105" y="140" text-anchor="middle" class="label">Particle</text>
+</g>
+<g transform="translate(444)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M105 24 C78 60 65 76 65 94 A40 40 0 0 0 145 94 C145 76 132 60 105 24Z" fill="#59d7ff" stroke="#d8fbff" stroke-width="3"/><path d="M83 92 Q105 108 127 90" class="shine"/><text x="105" y="140" text-anchor="middle" class="label">Water drop</text>
+</g>
+<g transform="translate(666)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M105 112 C65 94 94 65 79 49 C111 51 103 20 123 18 C116 52 155 58 136 88 C127 105 115 111 105 112Z" fill="#ff9b36" stroke="#ffe48a" stroke-width="3"/><text x="105" y="140" text-anchor="middle" class="label">Fire</text>
+</g>
+<g transform="translate(888)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M28 80 C62 24 104 130 140 67 C159 34 176 48 188 64" fill="none" stroke="#9bdcff" stroke-width="9" stroke-linecap="round"/><path d="M28 102 C62 46 104 152 140 89 C159 56 176 70 188 86" fill="none" stroke="#a79aff" stroke-width="3"/><text x="105" y="140" text-anchor="middle" class="label">Air / flow</text>
+</g>
+<g transform="translate(1110)">
+<rect class="tile" width="210" height="155" rx="15"/><circle cx="105" cy="70" r="43" fill="#050711" stroke="#8d83ff" stroke-width="2" stroke-dasharray="6 7"/><text x="105" y="140" text-anchor="middle" class="label">Empty space</text>
+</g>
+
+<g transform="translate(0 170)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M65 34 L144 34 L157 96 L77 116 L47 73Z" fill="#9aa9bb" stroke="#e4f5ff" stroke-width="3"/><path d="M65 34 L103 70 L144 34 M103 70 L77 116 M103 70 L157 96" class="shine"/><text x="105" y="140" text-anchor="middle" class="label">Metal / crystal</text>
+</g>
+<g transform="translate(222 170)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M105 116 C27 91 46 37 105 27 C164 37 183 91 105 116Z" fill="#83d86c" stroke="#d6ff9b" stroke-width="3"/><path d="M105 112 Q107 68 153 42" stroke="#eaffcc" stroke-width="3" fill="none"/><text x="105" y="140" text-anchor="middle" class="label">Leaf</text>
+</g>
+<g transform="translate(444 170)">
+<rect class="tile" width="210" height="155" rx="15"/><g fill="#d4c8ff"><circle cx="72" cy="55" r="4"/><circle cx="95" cy="35" r="7"/><circle cx="119" cy="70" r="5"/><circle cx="145" cy="48" r="9"/><circle cx="88" cy="92" r="8"/><circle cx="135" cy="103" r="4"/><circle cx="58" cy="78" r="3"/></g><text x="105" y="140" text-anchor="middle" class="label">Dust / particles</text>
+</g>
+<g transform="translate(666 170)">
+<rect class="tile" width="210" height="155" rx="15"/><circle cx="105" cy="70" r="43" fill="#4bd8ff" fill-opacity=".2" stroke="#b8f5ff" stroke-width="4"/><circle cx="105" cy="70" r="31" fill="none" stroke="#a8a1ff" stroke-width="2"/><circle cx="93" cy="58" r="8" fill="#fff" opacity=".8"/><text x="105" y="140" text-anchor="middle" class="label">Bubble</text>
+</g>
+<g transform="translate(888 170)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M105 27 C153 28 170 67 144 101 C118 134 58 111 60 71 C62 44 81 28 105 27Z" fill="none" stroke="#f3baff" stroke-width="5"/><path d="M105 44 C136 46 143 71 125 89 C107 108 79 93 81 72 C82 56 92 45 105 44Z" fill="none" stroke="#76eaff" stroke-width="4"/><text x="105" y="140" text-anchor="middle" class="label">Universe-like form</text>
+</g>
+<g transform="translate(1110 170)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M25 79 Q55 20 105 78 T185 78" fill="none" stroke="#72eaff" stroke-width="5"/><path d="M25 79 Q55 138 105 78 T185 78" fill="none" stroke="#d18aff" stroke-width="5"/><text x="105" y="140" text-anchor="middle" class="label">Sound wave</text>
+</g>
+
+<g transform="translate(0 340)">
+<rect class="tile" width="210" height="155" rx="15"/><circle cx="105" cy="70" r="42" fill="#090914" stroke="#f4a2ff" stroke-width="5"/><ellipse cx="105" cy="70" rx="74" ry="25" fill="none" stroke="#ff9bdf" stroke-width="5" transform="rotate(-20 105 70)"/><text x="105" y="140" text-anchor="middle" class="label">Black-hole-like</text>
+</g>
+<g transform="translate(222 340)">
+<rect class="tile" width="210" height="155" rx="15"/><circle cx="105" cy="69" r="43" fill="#3b8fd9" stroke="#d6f5ff" stroke-width="3"/><path d="M76 47 Q95 37 111 51 L101 66 L80 68Z M118 83 L140 73 L132 101 L108 108Z" fill="#76d58c"/><text x="105" y="140" text-anchor="middle" class="label">Planet</text>
+</g>
+<g transform="translate(444 340)">
+<rect class="tile" width="210" height="155" rx="15"/><circle cx="105" cy="65" r="29" fill="#ffce5e"/><g stroke="#ffb85e" stroke-width="5"><path d="M105 18V4 M105 126V112 M58 65H44 M166 65H152 M72 32L61 21 M149 109L138 98 M72 98L61 109 M149 21L138 32"/></g><text x="105" y="140" text-anchor="middle" class="label">Star</text>
+</g>
+<g transform="translate(666 340)">
+<rect class="tile" width="210" height="155" rx="15"/><g fill="#fff" stroke="#8fdcff" stroke-width="2"><circle cx="65" cy="49" r="5"/><circle cx="111" cy="29" r="5"/><circle cx="151" cy="65" r="5"/><circle cx="92" cy="95" r="5"/><circle cx="47" cy="103" r="5"/></g><path d="M65 49 L111 29 L151 65 L92 95 L47 103Z" fill="none" stroke="#8fdcff" stroke-width="2"/><text x="105" y="140" text-anchor="middle" class="label">Constellation</text>
+</g>
+<g transform="translate(888 340)">
+<rect class="tile" width="210" height="155" rx="15"/><g fill="#f6c4ff"><circle cx="64" cy="56" r="17"/><circle cx="105" cy="43" r="17"/><circle cx="146" cy="56" r="17"/></g><path d="M50 105 Q105 64 160 105" fill="none" stroke="#9be9ff" stroke-width="8"/><text x="105" y="140" text-anchor="middle" class="label">Lifeform / entity</text>
+</g>
+<g transform="translate(1110 340)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M62 42 Q105 16 148 42 L148 93 Q105 120 62 93Z" fill="#8bd9ff" fill-opacity=".35" stroke="#baf4ff" stroke-width="3"/><path d="M80 64 Q105 83 130 64" fill="none" stroke="#fff" stroke-width="3"/><text x="105" y="140" text-anchor="middle" class="label">Changing shape</text>
+</g>
+
+<g transform="translate(0 510)">
+<rect class="tile" width="210" height="155" rx="15"/><ellipse cx="105" cy="70" rx="46" ry="29" fill="#8aabff" stroke="#e0e9ff" stroke-width="3"/><circle cx="105" cy="70" r="15" fill="#172a57"/><circle cx="105" cy="70" r="7" fill="#fff"/><text x="105" y="140" text-anchor="middle" class="label">Eye-like form</text>
+</g>
+<g transform="translate(222 510)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M105 30 C92 52 91 79 80 102 L130 102 C119 79 118 52 105 30Z" fill="#f1b6a5" stroke="#ffe0d7" stroke-width="3"/><text x="105" y="140" text-anchor="middle" class="label">Nose-like form</text>
+</g>
+<g transform="translate(444 510)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M57 71 Q105 28 153 71 Q105 112 57 71Z" fill="#ef829d" stroke="#ffd0dd" stroke-width="3"/><path d="M60 72 Q105 76 150 72" stroke="#762b5b" stroke-width="3" fill="none"/><text x="105" y="140" text-anchor="middle" class="label">Mouth-like form</text>
+</g>
+<g transform="translate(666 510)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M100 28 C143 29 144 101 107 105 C85 103 83 79 98 70 C113 60 120 87 109 91" fill="none" stroke="#f0b9a9" stroke-width="13"/><text x="105" y="140" text-anchor="middle" class="label">Ear-like form</text>
+</g>
+<g transform="translate(888 510)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M105 112 L105 75 M105 82 L73 50 M105 82 L133 48 M105 75 L105 38 M105 112 L75 125 M105 112 L134 125" fill="none" stroke="#f0c2b4" stroke-width="12" stroke-linecap="round"/><text x="105" y="140" text-anchor="middle" class="label">Hand / finger</text>
+</g>
+<g transform="translate(1110 510)">
+<rect class="tile" width="210" height="155" rx="15"/><path d="M73 94 Q90 66 100 40 Q110 25 118 43 L115 78 Q144 64 151 83 Q157 99 136 112 L83 116Z" fill="#e7b5a7" stroke="#ffe4dc" stroke-width="3"/><text x="105" y="140" text-anchor="middle" class="label">Foot-like form</text>
+</g>
+</g>
+<text x="52" y="860" class="sub">Also considered: organs · hair · empty cloth · shoes · robots · empty vehicles · whale-like and cavity-like craft · colors alone · forms beyond description</text>
+<text x="52" y="895" class="small">Illustrative research aid — categories remain open and do not establish the nature of any observed form.</text>
+</svg>
