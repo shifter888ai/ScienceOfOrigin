@@ -1,0 +1,42 @@
+# Source Record — Oness.one Repository
+
+**Source ID:** SRC-ONESS-REPO  
+**Source type:** Historical website/repository collection  
+**Owner-provided context:** The project owner states that Oness.one is a historical collection created approximately 20 years ago.  
+**Canonical repository:** https://github.com/shifter888ai/Oness.one  
+**Repository index:** https://github.com/shifter888ai/Oness.one/blob/main/SOURCE-INDEX.md  
+**Pinned source revision:** `301402933bb35a95fb4791622870dc5e4cc2b170`  
+**Indexed baseline before the index-file addition:** `590117d2abd8b214e1c7efeb32580b4cdfa1cc74`  
+**Registration date:** 2026-12-03  
+**Status:** Repository registered; top-level map created; recursive file and content indexing pending.
+
+## Scope currently registered
+
+The repository contains language-organized collection areas identified at the root: `english/`, `chinese/`, `japanese/`, and `french/`, together with `images/`, an entry page, site scripts/configuration, and repository governance/audit files. The repository-level index in Oness.one records this preliminary map and the next indexing layers.
+
+GitHub's repository API reported a size of 700,394 KB at inspection time. This is repository metadata, not a fresh measurement of the owner's local SSD or original archive. The Oness.one `MASTER-RULES.md` separately records an approximately 4.5 GB original source archive in the owner's cloud drive; do not conflate these measurements or assume they refer to identical storage copies.
+
+## Research handling
+
+- Preserve the original repository and Git history; do not alter legacy source content as part of indexing.
+- Treat the repository as a source collection, not as a verified set of claims.
+- Keep each language version distinct unless equivalence is directly checked.
+- Every later extraction must record repository revision, exact path, language, source location, and sufficient surrounding context.
+- Separate source statements, first-hand reports, interpretations, translations, summaries, and AI-generated analysis.
+- Preserve missing, unavailable, external, or uncertain resources as explicit gaps.
+- Review rights, attribution, privacy, and access conditions before redistributing source material.
+
+## Indexing coverage
+
+| Layer | Status |
+|---|---|
+| Repository identity and pinned revision | Registered |
+| Top-level path map | Initial |
+| Recursive file manifest (path, mode, blob SHA, size) | Pending |
+| Document-level catalogue | Pending |
+| Image/media inventory and parent-page relationships | Pending |
+| External link/resource inventory | Pending |
+| Passage/record-level research index | Pending |
+| Rights/privacy review | Pending |
+
+This record does not claim complete repository coverage, full website parity, or content-level review. Update it additively as verifiable inventory work is completed.
