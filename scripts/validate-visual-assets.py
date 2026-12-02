@@ -62,6 +62,20 @@ for rel in ORIGINALS:
     if not (ROOT / rel).is_file():
         raise SystemExit(f"Original image source was not preserved: {rel}")
 
+# The Research Map is an interactive inline SVG visualization, not a standalone image.
+map_text = (ROOT / "research-map.html").read_text(encoding="utf-8")
+for required in [
+    '<svg id="knowledge-map"',
+    '<g id="edges"',
+    '<g id="nodes"',
+    'const connections=',
+    'class="legend-dot extended"',
+    '.edge.cross',
+    '.node.origin circle',
+]:
+    if required not in map_text:
+        raise SystemExit(f"Research Map visual/interaction element missing: {required}")
+
 # Every local image reference in root-level source pages must resolve in the build.
 missing = []
 for page in ROOT.glob("*.html"):
