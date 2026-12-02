@@ -62,7 +62,13 @@ function htmlToText(html) {
 }
 
 function relevantSections(text, question, pageTitle) {
-  const terms = termsFrom(question);
+  const ignoredTerms = new Set([
+    'a', 'an', 'and', 'are', 'as', 'at', 'be', 'by', 'can', 'does', 'for',
+    'from', 'how', 'in', 'into', 'is', 'it', 'of', 'on', 'or', 'that',
+    'the', 'their', 'this', 'to', 'was', 'what', 'when', 'where', 'which',
+    'who', 'why', 'with'
+  ]);
+  const terms = termsFrom(question).filter(term => !ignoredTerms.has(term));
   const sections = String(text).split(/(?=\n## )/).map((value, index) => {
     const cleaned = value.trim();
     const headingMatch = cleaned.match(/^## ([^\n]+)/);
