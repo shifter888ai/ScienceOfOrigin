@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Innovation Beyond the Originator</title>
+<desc id="desc">Four connected stages show an originating point developing into signals, computation and new possibilities. The illustration represents branching development rather than a fixed progression or measured result.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05070b"/><stop offset=".6" stop-color="#111a24"/><stop offset="1" stop-color="#070a10"/></linearGradient>
+ <linearGradient id="line" x2="1" y2="0"><stop stop-color="#83eaff"/><stop offset=".55" stop-color="#d5e0ea"/><stop offset="1" stop-color="#b79aff"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#18232e" stop-opacity=".95"/><stop offset="1" stop-color="#0b1118" stop-opacity=".95"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#6bdfff" stop-opacity=".24"/><stop offset="1" stop-color="#6bdfff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="760" fill="url(#bg)"/>
+<circle cx="600" cy="360" r="420" fill="url(#halo)"/>
+<g fill="#e7f1f7" opacity=".42"><circle cx="100" cy="150" r="1.5"/><circle cx="1090" cy="130" r="1.2"/><circle cx="1025" cy="620" r="1.4"/><circle cx="160" cy="650" r="1.1"/></g>
+<text x="600" y="82" text-anchor="middle" fill="#f4f7fa" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="3">INNOVATION BEYOND THE ORIGINATOR</text>
+<text x="600" y="116" text-anchor="middle" fill="#9eafbd" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">ORIGINATION · DEVELOPMENT · UNANTICIPATED POSSIBILITIES</text>
+<path d="M82 150H1118" stroke="#8094a5" stroke-opacity=".35"/>
+<g transform="translate(54 220)">
+ <g fill="url(#panel)" stroke="#617687" stroke-opacity=".58" stroke-width="1.5">
+  <rect x="0" y="0" width="248" height="330" rx="20"/>
+  <rect x="264" y="0" width="248" height="330" rx="20"/>
+  <rect x="528" y="0" width="248" height="330" rx="20"/>
+  <rect x="792" y="0" width="248" height="330" rx="20"/>
+ </g>
+ <g fill="#a9bac8" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">
+  <text x="24" y="34">01 · ORIGINATION</text><text x="288" y="34">02 · SIGNAL</text><text x="552" y="34">03 · COMPUTATION</text><text x="816" y="34">04 · NEW POSSIBILITIES</text>
+ </g>
+ <circle cx="124" cy="154" r="78" fill="#55dfff" opacity=".08" filter="url(#glow)"/>
+ <circle cx="124" cy="154" r="48" fill="none" stroke="#b8c8d5" stroke-opacity=".55" stroke-width="1.5"/>
+ <circle cx="124" cy="154" r="28" fill="none" stroke="#8deaff" stroke-width="2"/>
+ <circle cx="124" cy="154" r="6" fill="#f4fbff"/>
+ <path d="M124 96V212M66 154H182M83 113L165 195M165 113L83 195" stroke="#a5eaff" stroke-opacity=".32"/>
+ <text x="124" y="256" text-anchor="middle" fill="#e6eef4" font-family="Arial,sans-serif" font-size="16">A starting point</text>
+ <text x="124" y="282" text-anchor="middle" fill="#8fa2b1" font-family="Arial,sans-serif" font-size="12">Not a limit on what follows</text>
+ <g transform="translate(288 90)" fill="none" stroke-linecap="round">
+  <path d="M0 64H176" stroke="#8deaff" stroke-opacity=".3" stroke-width="1"/>
+  <path d="M0 64 C20 64 18 18 38 18 S56 110 76 110 S94 42 114 42 S132 82 152 82 S162 64 176 64" stroke="#8deaff" stroke-width="3"/>
+  <path d="M0 64 C20 64 18 40 38 40 S56 88 76 88 S94 52 114 52 S132 76 152 76 S162 64 176 64" stroke="#c8d9e8" stroke-opacity=".5" stroke-width="1.5"/>
+  <circle cx="38" cy="18" r="5" fill="#8deaff" stroke="none"/><circle cx="76" cy="110" r="5" fill="#c8d9e8" stroke="none"/><circle cx="114" cy="42" r="5" fill="#b49aff" stroke="none"/>
+ </g>
+ <text x="388" y="256" text-anchor="middle" fill="#e6eef4" font-family="Arial,sans-serif" font-size="16">Transmission and change</text>
+ <text x="388" y="282" text-anchor="middle" fill="#8fa2b1" font-family="Arial,sans-serif" font-size="12">Variation and interaction</text>
+ <g transform="translate(575 102)" fill="none" stroke="#c2d2df" stroke-width="2">
+  <rect x="0" y="0" width="154" height="118" rx="12" stroke-opacity=".75"/>
+  <path d="M18 26H136M18 47H136M18 68H136M18 89H136" stroke-opacity=".24"/>
+  <path d="M42 0V118M78 0V118M114 0V118" stroke-opacity=".2"/>
+  <path d="M28 87L55 58L83 73L123 31" stroke="#8deaff" stroke-width="3"/>
+  <circle cx="28" cy="87" r="4" fill="#8deaff" stroke="none"/><circle cx="55" cy="58" r="4" fill="#c9d8e5" stroke="none"/><circle cx="83" cy="73" r="4" fill="#b49aff" stroke="none"/><circle cx="123" cy="31" r="4" fill="#8deaff" stroke="none"/>
+ </g>
+ <text x="652" y="256" text-anchor="middle" fill="#e6eef4" font-family="Arial,sans-serif" font-size="16">Reorganization</text>
+ <text x="652" y="282" text-anchor="middle" fill="#8fa2b1" font-family="Arial,sans-serif" font-size="12">New structures and capabilities</text>
+ <g transform="translate(838 98)" fill="none" stroke-linecap="round">
+  <path d="M22 104C65 104 66 64 105 64S148 25 172 25M22 104C65 104 70 104 105 104S146 146 172 146M22 104C62 104 75 64 105 64S145 104 172 104" stroke="url(#line)" stroke-width="2.5"/>
+  <g fill="#e8f4fb" stroke="none"><circle cx="22" cy="104" r="7"/><circle cx="105" cy="64" r="6"/><circle cx="105" cy="104" r="6"/><circle cx="172" cy="25" r="5"/><circle cx="172" cy="104" r="5"/><circle cx="172" cy="146" r="5"/></g>
+  <g stroke="#8deaff" stroke-opacity=".45"><circle cx="172" cy="25" r="15"/><circle cx="172" cy="104" r="15"/><circle cx="172" cy="146" r="15"/></g>
+ </g>
+ <text x="916" y="256" text-anchor="middle" fill="#e6eef4" font-family="Arial,sans-serif" font-size="16">Branching outcomes</text>
+ <text x="916" y="282" text-anchor="middle" fill="#8fa2b1" font-family="Arial,sans-serif" font-size="12">Possibilities not fully anticipated</text>
+ <g stroke="url(#line)" stroke-width="2" fill="none" opacity=".7"><path d="M248 154H264"/><path d="M512 154H528"/><path d="M776 154H792"/></g>
+ <g fill="#d8e9f3"><path d="M257 149l7 5-7 5z"/><path d="M521 149l7 5-7 5z"/><path d="M785 149l7 5-7 5z"/></g>
+</g>
+<path d="M84 608H1116" stroke="#8094a5" stroke-opacity=".35"/>
+<text x="600" y="658" text-anchor="middle" fill="#e8f0f5" font-family="Arial,sans-serif" font-size="21" font-weight="600">An originator does not define every possibility of what may follow.</text>
+<text x="600" y="692" text-anchor="middle" fill="#7f91a0" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">CONCEPTUAL ILLUSTRATION · NOT A MEASURED DEVELOPMENT SEQUENCE</text>
+</svg>

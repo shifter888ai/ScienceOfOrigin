@@ -1,0 +1,43 @@
+name: Science of Origin site build and visual validation
+
+on:
+  push:
+    branches:
+      - 'redesign/**'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - '*.html'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'src/**'
+      - 'docs/SITE-IMAGE-INVENTORY.md'
+      - '.github/workflows/site-build-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: science-of-origin-site-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build static website
+        run: node scripts/build-site.mjs
+
+      - name: Validate SVG artwork and image references
+        run: python3 scripts/validate-visual-assets.py
