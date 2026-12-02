@@ -11,8 +11,8 @@
   }
 })();
 
-// Logo 4: all manifestations remain bright; rare, independent dimming creates variation.
-// Each dot chooses its own timing. There is no sequence or repeating cycle.
+// Logo 4: all eight manifestations stay fully bright.
+// Random dots briefly gain a subtle white glow; none are ever dimmed.
 (() => {
   const mark = document.querySelector('.brand-mark');
   if (!mark || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -20,21 +20,20 @@
   if (dots.length !== 8) return;
 
   dots.forEach(dot => {
-    dot.style.transition = 'opacity 450ms ease-in-out';
     dot.style.opacity = '1';
+    dot.style.filter = 'none';
+    dot.style.transition = 'filter 500ms ease-in-out';
 
-    const scheduleNextChange = () => {
-      const nextChange = 1200 + Math.random() * 4800;
+    const scheduleNextGlow = () => {
       window.setTimeout(() => {
-        // A brief, subtle dip; the dot always returns to full brightness.
-        dot.style.opacity = '0.90';
+        dot.style.filter = 'drop-shadow(0 0 2px rgba(255,255,255,0.9)) drop-shadow(0 0 5px rgba(255,255,255,0.55))';
         window.setTimeout(() => {
-          dot.style.opacity = '1';
-          scheduleNextChange();
-        }, 500 + Math.random() * 500);
-      }, nextChange);
+          dot.style.filter = 'none';
+          scheduleNextGlow();
+        }, 450 + Math.random() * 450);
+      }, 700 + Math.random() * 5200);
     };
 
-    scheduleNextChange();
+    scheduleNextGlow();
   });
 })();
