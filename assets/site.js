@@ -20,15 +20,16 @@
   if (dots.length !== 8) return;
 
   dots.forEach(dot => {
-    dot.style.transition = 'opacity 1.4s ease-in-out';
-    dot.style.opacity = (0.28 + Math.random() * 0.72).toFixed(2);
+    // Keep every dot visibly bright; randomness creates variation, not fading.
+    dot.style.transition = 'opacity 1.1s ease-in-out';
+    dot.style.opacity = (0.76 + Math.random() * 0.24).toFixed(2);
 
     const changeBrightness = () => {
-      dot.style.opacity = (0.22 + Math.random() * 0.78).toFixed(2);
-      const nextChange = 350 + Math.random() * 3900;
+      dot.style.opacity = (0.76 + Math.random() * 0.24).toFixed(2);
+      const nextChange = 650 + Math.random() * 3000;
       window.setTimeout(changeBrightness, nextChange);
     };
 
-    window.setTimeout(changeBrightness, 250 + Math.random() * 3200);
+    window.setTimeout(changeBrightness, 200 + Math.random() * 2600);
   });
 })();
