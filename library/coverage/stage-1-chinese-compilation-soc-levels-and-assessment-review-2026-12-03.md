@@ -149,17 +149,27 @@ Pages 400–401 present a sample record titled `意识强度检测点：抽样�
 
 The source states that the displayed assessment values are daily averages and use percentage units; red numbers mark values with relatively large fluctuations, and inverse values are color-coded. However, the table's monthly composite values (5.0–11.5) appear to be level values rather than percentages. The passage does not clarify whether the “all assessed values” statement applies to point values only or also to the composite level. The accuracy calculation is not defined.
 
-### 7.1 Original Excel sample files
+### 7.1 Original Excel sample files — inspected
 
 The English source page links to `gallery/SoC_Test_Sample_Data_English_20190317.xlsx`. The pinned Awakenology source manifest records this file as:
 - size: 39,211 bytes;
 - Git blob SHA: `cf2f5385181e365e20f1260f857d4b57af04ba54`;
 - SHA-256: `2c82c2c6bad7b9d74c863d54b0545b9e3a9b8a2ec7f0b90ee1ff8ae1ce3be99f`.
 
-The manifest also records a Chinese counterpart, `gallery/SoC_Test_Sample_cn_20190317.xlsx`, size 38,105 bytes, Git blob SHA `06adf284066595c0fce618894f8fb6fbd205c19b`.
+The Chinese counterpart, `gallery/SoC_Test_Sample_cn_20190317.xlsx`, is 38,105 bytes, Git blob SHA `06adf284066595c0fce618894f8fb6fbd205c19b`, SHA-256 `b4121837b1af167c8ee24b60203089f93e86c7b7f507ba773364a08bb643799b`.
 
-The workbook contents have not yet been inspected in this review. They are important next sources because they may clarify the 265 point records, the point-level values, inverse-value markings, composite score and daily accuracy calculation.
+Both workbooks have now been inspected. See `library/coverage/stage-1-soc-2019-sample-workbook-analysis-2026-12-03.md` for the full read-only comparison.
 
+Key results:
+- Both workbooks contain a Summary sheet and nine area sheets.
+- The area-sheet counts are 13, 18, 28, 20, 65, 43, 27, 13 and 38, totaling 265.
+- The 265 entries include some scored aggregate rows, not only leaf-level points.
+- Experiment IDs 01, 02, 03, 04 and 11 each have all 265 entries. IDs 12, 13, 14 and 15 have only Areas 1–5 (144 entries) and no data in Areas 6–9.
+- Each area sheet's K1 formula counts non-empty cells in Experiment 01's column B. The Chinese Summary D4 formula sums those counts to 265; the English Summary has no corresponding formula.
+- The English and Chinese workbooks have zero numeric value differences across corresponding area-sheet cells.
+- Neither workbook provides a formula for the monthly composite Consciousness Strength values or daily accuracy values.
+
+The sample page's statement that nine subjects were included must therefore be distinguished from complete 265-entry coverage: only five experiment IDs have all nine areas populated. The reason for the four partial records, and how they affect the monthly composite values, remain unresolved.
 ## 8. Count and version reconciliation
 
 The source family contains several count statements:
