@@ -39,7 +39,7 @@ GitHub's repository API reported a size of 700,394 KB at inspection time. This i
 | Repository identity and pinned revision | Registered |
 | Top-level path map | Initial |
 | Recursive file manifest (path, mode, blob SHA, size) | Complete — 10,902 original blobs |
-| Document-level catalogue | Initial navigation-level catalogue only |
+| Document-level catalogue | Partial navigation-level catalogue; selected English category menus inspected |
 | Image/media inventory and parent-page relationships | File inventory complete; parent-page mapping pending |
 | External link/resource inventory | Landing-page links sampled; full crawl pending |
 | Passage/record-level research index | Pending |
