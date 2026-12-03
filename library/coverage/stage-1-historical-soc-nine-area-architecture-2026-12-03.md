@@ -165,7 +165,7 @@ This breadth matters when mapping the historical assessment system to current Sc
 
 ## 8. Provenance and limitations
 
-- All nine archived HTML source files were retrieved from the repository and their text inspected on 2026-12-03.
+- All nine archived HTML source files were retrieved; their edition headers, tables of contents and main headings were extracted, and selected body descriptions were inspected on 2026-12-03. Full point-by-point review of Areas 2–9 remains pending.
 - The 3rd Edition date is taken from the source pages.
 - The source's count statements are retained as reported and not reconciled.
 - The Chinese compilation comparison is complete only for Area 1 in the current historical SoC source review; other area-level comparisons remain pending.
