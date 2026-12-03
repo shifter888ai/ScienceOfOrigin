@@ -59,7 +59,7 @@ The 2026-12-02 run independently verified:
 - Size mismatches: **0**
 - SHA-256 mismatches: **0**
 
-<badge>Audit passed</badge> The workflow log reports: “every stored source file matches its manifest size and SHA-256.”
+**Audit passed.** The workflow log reports: “every stored source file matches its manifest size and SHA-256.”
 
 Workflow run: `47122237085`  
 Audited snapshot commit: `7d60c6163adac7b9f9444bfc2b424f69926f3bf9`
