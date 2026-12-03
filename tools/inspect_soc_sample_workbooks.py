@@ -41,7 +41,7 @@ def safe_label(value, row, col):
     if not s:
         return ""
     # Mask compact header tokens that may be test-subject identifiers.
-    if row <= 12 and col > 1 and is_short_identifier(s):
+    if row <= 12 and is_short_identifier(s):
         return "[header token masked]"
     return s
 
@@ -94,12 +94,12 @@ def inspect_book(label, path):
                     row_values.append("TEXT")
                 else:
                     row_values.append(type(value).__name__.upper())
-            if row_labels:
+            if row_labels and row[0].row > 12:
                 point_labels.append({
                     "workbook": label, "sheet": ws.title, "row": row[0].row,
                     "label": " | ".join(dict.fromkeys(row_labels))
                 })
-            if len(row_nums) >= 3 and row_labels:
+            if len(row_nums) >= 3 and row_labels and row[0].row > 12:
                 row_stats.append({
                     "workbook": label, "sheet": ws.title, "row": row[0].row,
                     "label": " | ".join(dict.fromkeys(row_labels)),
@@ -135,7 +135,7 @@ def inspect_book(label, path):
             1 for coord in formula_cells if is_number(value_ws[coord].value)
         )
         sheet_info = {
-            "name": ws.title, "state": ws.sheet_state, "rows": max_row, "columns": max_col,
+            "name": ("[sheet label masked]" if is_short_identifier(ws.title) else ws.title), "state": ws.sheet_state, "rows": max_row, "columns": max_col,
             "nonempty_cells": row_nonempty, "formula_cells": len(formula_cells),
             "cached_formula_values": cached_formula_values, "numeric_cells": len(numeric_values),
             "merged_ranges": len(ws.merged_cells.ranges),
@@ -202,8 +202,8 @@ def main():
         f"| External links | {en['external_links']} | {zh['external_links']} |",
         "",
         f"- Sheet names common to both: {len(en_sheets & zh_sheets)}",
-        f"- English-only sheet names: {', '.join(sorted(en_sheets - zh_sheets)) or 'none'}",
-        f"- Chinese-only sheet names: {', '.join(sorted(zh_sheets - en_sheets)) or 'none'}",
+        f"- English-only sheet names: {', '.join('[sheet label masked]' if is_short_identifier(x) else x for x in sorted(en_sheets - zh_sheets)) or 'none'}",
+        f"- Chinese-only sheet names: {', '.join('[sheet label masked]' if is_short_identifier(x) else x for x in sorted(zh_sheets - en_sheets)) or 'none'}",
         "",
         "Numeric row summaries are preserved in the workflow artifact only. They aggregate all numeric cells in a labelled row (n ≥ 3); they are not assumed to be the workbook's official scoring formula. Compact header tokens in the point-label export are masked because they may be subject identifiers.",
         "",
