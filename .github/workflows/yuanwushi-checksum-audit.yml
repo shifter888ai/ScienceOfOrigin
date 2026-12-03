@@ -29,7 +29,7 @@ jobs:
       - name: Independently verify snapshot files
         run: |
           set -euo pipefail
-          SNAPSHOT_DIR="$(find yuanwushi-snapshot/materials/yuanwushi/snapshots -mindepth 1 -maxdepth 1 -type d -printf '%f\\n' | sort -V | tail -n 1)"
+          SNAPSHOT_DIR="$(find yuanwushi-snapshot/materials/yuanwushi/snapshots -mindepth 1 -maxdepth 1 -type d | sed 's#^.*/##' | sort -V | tail -n 1)"
           if [ -z "$SNAPSHOT_DIR" ]; then
             echo "ERROR: no Yuanwushi snapshots found" >&2
             exit 1
