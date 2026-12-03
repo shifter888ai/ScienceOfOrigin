@@ -48,9 +48,11 @@ However, the current repository tree contains none of the script's expected outp
 
 Therefore, the existence of the script is not evidence that it ran successfully. Workbook contents remain **uninspected / unverified** until the script is run against the exact preserved bytes and its output is reviewed. The script itself warns that openpyxl does not recalculate formulas and that row-level numeric summaries are not assumed to be official scoring formulas.
 
-## 4. Visual-review tasks still open
+## 4. Optional supplemental visual-review tasks
 
-The current source-review records explicitly identify these outstanding image tasks:
+**Scope correction:** the authoritative Library inventory states that the owner-confirmed Chinese TXT compilation alone is complete for the current research scope; the two PDFs are supplemental references. OCR and image-page comparison are optional derived aids, not Stage 1 completion gates. The 206 pages without extractable text were already visually triaged in 18 contact sheets, and OCR produced candidate text on 192 pages; those outputs remain uncorrected machine derivatives. The page-specific checks below are useful follow-up work, but must not be represented as blockers to Stage 1.
+
+The current source-review records explicitly identify these optional image tasks:
 
 | Source record | Pages | Current status |
 |---|---:|---|
@@ -59,7 +61,7 @@ The current source-review records explicitly identify these outstanding image ta
 | Same chakra source | 527–528 | No extracted text; visual review pending |
 | Chinese compilation — Yoga Sutra translation | 472 | No extracted text; visual review pending |
 
-These are not completed merely because surrounding text and captions were reviewed. The source pages may contain diagrams or image content not represented in the TXT extraction. The complete set of image-only pages across all source material has not yet been reconciled; this list is the set confirmed by the reviewed records, not a claim that no other visual gaps exist.
+These page-level checks have not been completed in the individual source reviews. They are supplemental visual follow-ups only. The source inventory separately records that all 18 contact sheets covering the 206 image-only pages were visually triaged; the 206 pages must not be described as wholly unreviewed. The PDFs are not required to establish completeness of the owner-confirmed TXT research source scope.
 
 ## 5. Framework-source discrepancies that must remain visible
 
@@ -104,9 +106,9 @@ These are genuine completed sub-deliverables within their stated scope. Their ex
 ## 8. Remaining Stage 1 work
 
 1. Run and review the 2019 English and Chinese workbook inspection against the exact preserved binaries; preserve source bytes and do not infer the scoring formula from generic row statistics.
-2. Visually inspect the confirmed image-only pages and reconcile all other image-only / diagram-bearing pages across the in-scope Library.
+2. Optionally inspect the identified supplemental PDF diagrams / image-only pages where they may add information beyond the owner-confirmed TXT source; this is not a Stage 1 completion gate.
 3. Reconcile the current 182-file Library inventory against the dated 127-file baseline, retaining the 15 Oness.one exclusions.
-4. Inspect the remaining in-scope Library documents and source clusters at content level; trace derivative records back to exact original source locators.
+4. Continue content-level review of remaining in-scope Library documents and source clusters; trace derivative records back to exact original source locators. A new source review now covers Chinese compilation pages 5–16, including editorial scope, Q&A rules, the source's contextual definition of Dao, and the realm-partitioned memory statement.
 5. Review the anonymization changes against the source-preservation policy and record immutable-original versus redacted-copy provenance. Do not rewrite Git history without a separate explicit decision.
 6. Build the Library-wide, passage-level source-to-topic matrix linking source IDs and exact locators to concepts, cases, claims, observations, measurements, interpretations, qualifications, counterpoints and unresolved questions.
 7. Map every current Science of Origin framework element to direct supporting, qualifying, contrasting and unrelated source material; identify topics outside the current framework without forcing them into it.
