@@ -1,0 +1,49 @@
+name: Mirror Oness.one generated research indexes
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/mirror-oness-indexes.yml'
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mirror-oness-indexes
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: shifter888ai/Oness.one
+          ref: main
+          path: /tmp/Oness.one
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Build source indexes from canonical Oness.one repository
+        run: python /tmp/Oness.one/.github/scripts/build-source-index.py
+      - name: Mirror generated datasets into research library
+        run: |
+          mkdir -p library/sources/oness-one/generated
+          rm -f library/sources/oness-one/generated/*
+          cp -a /tmp/Oness.one/indexes/generated/. library/sources/oness-one/generated/
+          printf '%s\n' '# Oness.one Generated Research Index' '' 'Mirrored from https://github.com/shifter888ai/Oness.one.' '' "Source revision: $(git -C /tmp/Oness.one rev-parse HEAD)" '' 'The canonical generated datasets live in the Oness.one repository; this directory is a synchronized research-library copy.' > library/sources/oness-one/generated/SOURCE-REVISION.md
+      - name: Commit mirrored indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add library/sources/oness-one/generated/
+          if git diff --cached --quiet; then
+            echo "No mirror changes."
+          else
+            git commit -m "Mirror generated Oness.one research indexes"
+            git push
+          fi
