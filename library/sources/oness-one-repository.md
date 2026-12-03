@@ -8,7 +8,7 @@
 **Recursive manifest baseline revision:** `301402933bb35a95fb4791622870dc5e4cc2b170`  
 **Indexed baseline before the index-file addition:** `590117d2abd8b214e1c7efeb32580b4cdfa1cc74`  
 **Registration date:** 2026-12-03  
-**Status:** Recursive file/path inventory complete for the pinned Git tree; initial navigation catalogue created; full semantic and passage-level indexing remains in progress.
+**Status:** Recursive file/path inventory and structural HTML/link/media extraction complete for the pinned repository snapshot; semantic and passage-level research remains in progress.
 
 ## Scope currently registered
 
@@ -39,10 +39,13 @@ GitHub's repository API reported a size of 700,394 KB at inspection time. This i
 | Repository identity and pinned revision | Registered |
 | Top-level path map | Initial |
 | Recursive file manifest (path, mode, blob SHA, size) | Complete — 10,902 original blobs |
-| Document-level catalogue | Partial navigation-level catalogue; selected English category menus inspected |
-| Image/media inventory and parent-page relationships | File inventory complete; parent-page mapping pending |
-| External link/resource inventory | Landing-page links sampled; full crawl pending |
+| Structural HTML/page catalogue | Complete extraction — 7,261 HTML/HTM pages with titles, encoding, headings, previews, blob SHAs and link/media counts |
+| Link inventory | Complete extraction — 154,837 anchor references; 7,359 unresolved local targets listed for review |
+| Media relationships | Complete extraction — 14,869 image/media references mapped to parent pages |
+| Document-level semantic catalogue | Partial — selected category navigation inspected; semantic review of every page remains open |
+| Image/media inventory and parent-page relationships | Structural parent-page mapping complete; binary visual/OCR review pending |
+| External link/resource inventory | All HTML anchor references extracted; external availability checks pending |
 | Passage/record-level research index | Pending |
 | Rights/privacy review | Pending |
 
-This record does not claim complete repository coverage, full website parity, or content-level review. Update it additively as verifiable inventory work is completed.
+Generated structural datasets are mirrored under `library/sources/oness-one/generated/` and synchronized from the canonical Oness.one repository by GitHub Actions. This record does not claim semantic verification of every source statement, external URL availability, OCR, rights clearance, or full website parity.
