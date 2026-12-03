@@ -94,12 +94,12 @@ def inspect_book(label, path):
                     row_values.append("TEXT")
                 else:
                     row_values.append(type(value).__name__.upper())
-            if row_labels and row[0].row > 12:
+            if row_labels and row[0].row > 12 and len(row_nums) <= 50:
                 point_labels.append({
                     "workbook": label, "sheet": ws.title, "row": row[0].row,
                     "label": " | ".join(dict.fromkeys(row_labels))
                 })
-            if len(row_nums) >= 3 and row_labels and row[0].row > 12:
+            if len(row_nums) >= 3 and len(row_nums) <= 50 and row_labels and row[0].row > 12:
                 row_stats.append({
                     "workbook": label, "sheet": ws.title, "row": row[0].row,
                     "label": " | ".join(dict.fromkeys(row_labels)),
