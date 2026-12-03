@@ -218,7 +218,7 @@ The 265 sample count appears consistent with the earlier 265 published-point sta
 
 - Original Chinese TXT pages 297–401 were inspected using the source line ranges above; all page headings and selected point descriptions across the nine areas were reviewed.
 - English archived AssessPoints (0)–(9) pages were inspected for the corresponding architecture.
-- The 2019 sample Excel workbooks are recorded in the upstream file manifest but were not yet opened or analyzed.
+- The original English and Chinese 2019 sample workbooks have been inspected read-only; see `library/coverage/stage-1-soc-2019-sample-workbook-analysis-2026-12-03.md` for the detailed structure, formula, bilingual-value and data-coverage findings.
 - No external web research was conducted.
 - No independent empirical validation is claimed.
 - No Oness.one content was used.
