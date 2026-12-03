@@ -1,3 +1,4 @@
+# Synchronize the full structural index from the canonical Oness.one main branch.
 name: Mirror Oness.one generated research indexes
 on:
   push:
