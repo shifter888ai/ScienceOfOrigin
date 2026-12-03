@@ -1,0 +1,134 @@
+# Stage 1 — Current Framework and Source Crosswalk (First Pass)
+
+**Review date:** 2026-12-03 (Japan Standard Time)  
+**Repository baseline:** `main` after merge of PR #355  
+**Status:** First source crosswalk; provisional and incomplete.  
+**Basis:** Direct review of the two preserved Science of Consciousness source uploads, the current `science-of-consciousness.html` page, and existing Library conceptual reviews and source records. This is not a new scientific validation or a final framework proposal.
+
+## 1. Source versions and current arrangement
+
+### 1.1 Fuller project-description document
+
+`materials/science-of-consciousness/Science-of-Consciousness.txt` identifies:
+
+- **Scope:** Nature of Life; Nature of Things.
+- **Four core research fields:** Science of Consciousness; Science of Freewill; Spectrum of Consciousness; Spectrum of Things.
+- **Core methodology:** Spectrum / Spectra.
+- **Primary objective:** investigate whether Spectrum of Things = Spectrum of Consciousness, explicitly not an established conclusion.
+- **Five applications:** Freedomality of Consciousness; Entropy of Consciousness; Strength of Consciousness of Things; Awakenology; Exincarnology.
+- **Principles:** practical investigation, measurability, experimentation, reproducibility, evidence-based conclusions, openness and expandability.
+
+### 1.2 Short research-architecture outline
+
+`materials/science-of-consciousness/Science-of-Consciousness-—-Research-Architecture.txt` identifies:
+
+- **Scope:** Nature of Life; Nature of Things.
+- **Research fields:** Science of Consciousness; Science of Freewill.
+- **Core methodology:** Spectrum / Spectra.
+- **Applications:** the same five named applications.
+
+It does not list Spectrum of Consciousness and Spectrum of Things under its Research Fields heading. This is a difference in the outline's classification/detail, not sufficient evidence by itself of a substantive contradiction.
+
+### 1.3 Current public Science of Consciousness page
+
+`science-of-consciousness.html` presents a later arrangement:
+
+- Science of Consciousness is a research undertaking within Science of Origin.
+- Nature of Life and Nature of Things remain the scope.
+- Consciousness and Freewill are currently treated as the same nature of Origin described through different human words; Science of Freewill is not maintained as a separate science.
+- Spectrum of Consciousness and Spectrum of Freewill are treated as the same Spectrum.
+- Spectrum / Spectra is the central methodology currently available for measurable investigation, while the page remains open to further methodologies.
+- Spectrum of Things = Spectrum of Consciousness remains an open research objective.
+- The same five application names are retained.
+- The page also records broader positions about lifeforms, consciousness, detection systems and reciprocal detector/subject interaction, while distinguishing reported experiential understanding from mechanisms independently demonstrated.
+
+The current page explicitly preserves the earlier separate Science of Consciousness / Science of Freewill arrangement as research history. It should not be silently rewritten into the earlier hierarchy.
+
+## 2. Provisional crosswalk: framework elements to source collections
+
+| Current framework element | Relevant source collections / records already identified | Initial mapping status |
+|---|---|---|
+| Nature of Life | Awakenology archive; Chinese compilation; Weibo and Yuanwushi records; current Life / Life Forms pages | Broad source coverage exists, but topic-level extraction and case mapping are incomplete |
+| Nature of Things | Spectrum of Things research pages; real-time sensor project; DNA, water and sand research pages; Awakenology archive | Multiple source types exist; distinguish physical measurements, source reports, analogies and framework positions |
+| Science of Consciousness | Two supplied framework documents; current Science of Consciousness page; historical Reddit and Chinese compilation records; Weibo, Yuanwushi and Awakenology collections | Central cross-collection domain; terminology and source-status mapping remains incomplete |
+| Science of Freewill | Fuller framework document; short architecture outline; current Consciousness/Freewill clarification; historical Chinese compilation and Reddit terminology/assessment passages | Historical separate-field classification and current same-nature clarification must both remain traceable |
+| Spectrum of Consciousness | Current Spectrum / Spectra methodology page; historical SoC / Strength terminology records; Entropy assessment source; Chinese compilation; Reddit; Awakenology Science.md | Related material exists, but historical Strength, Spectrum and assessment expressions must not be treated as interchangeable |
+| Spectrum of Things | Current Spectrum of Things and sensor research; DNA, water, sand and other thing-focused investigations; real-time sensor pages | Research area exists; source-to-measurement mapping and the proposed equality remain open |
+| Spectrum / Spectra methodology | Two framework uploads; current methodology page; measurement/quantification page; sensor and physical-phenomena research | Central current methodology; operational and ontological uses of Frequency/Spectrum need careful distinction |
+| Freedomality of Consciousness | Fuller framework document; current page; terminology inventories and conceptual reviews; historical records involving freewill and autonomy | Named application is supported; operational definition and relationship to FI, Freedometry and historical Level terminology remain open |
+| Entropy of Consciousness | Fuller framework document; current page; canonical Entropy RTF v1.1; source transcription, point and qualification registers | Rich source material exists; score semantics, units, aggregation and calibration remain insufficiently specified in the reviewed public description |
+| Strength of Consciousness of Things | Fuller framework document; current page; Strength of Consciousness of Things and Spectrum of Things research pages | Named application is supported; must remain distinct from historical Strength of Consciousness unless a source establishes a relationship |
+| Awakenology | Awakenology archive and Science.md; Chinese compilation; Reddit, Weibo and Yuanwushi records; current application page | Substantial historical material; full source-to-application mapping remains incomplete |
+| Exincarnology | Awakenology reincarnation-related archive; Chinese compilation and other records concerning reincarnation, liberation and related experiences; current application page | Named application is supported; its exact relationship to Awakenology and the practical method terminology needs source-level review |
+
+This table is a discovery crosswalk, not a declaration that every listed source directly supports every framework claim. Exact passages and record identifiers must be added as the passage-level mapping proceeds.
+
+## 3. Key structural distinctions and unresolved relationships
+
+### 3.1 Research field, research subject and methodology
+
+The fuller source document classifies four items as core research fields. The short outline lists two research fields and then a core methodology. The current page presents Science of Consciousness as the research undertaking, Spectrum / Spectra as the current methodology, and the two named spectra as research subjects.
+
+**Handling:** preserve each dated arrangement. Treat the current page as the current public arrangement, not as a reason to erase the earlier source versions. A later framework review may revise the taxonomy, but only after source mapping and owner review.
+
+### 3.2 Consciousness and Freewill
+
+The current page says they are the same nature of Origin described through different human words. The Library's first terminology review records the distinction that Consciousness describes the Source from the perspective of attributes, while Freewill describes it from the perspective of functionality.
+
+**Handling:** “same underlying nature” must not be collapsed into “same definition” or “same descriptive perspective.” Preserve the historical separate-field arrangement.
+
+### 3.3 Spectrum of Things and Spectrum of Consciousness
+
+The fuller source document and current page both state the equality as a research objective. The current page explicitly says the Consciousness/Freewill clarification does not establish this equality.
+
+**Handling:** retain it as an open research objective. Do not promote it to an established conclusion through framework restructuring.
+
+### 3.4 Five applications
+
+Both supplied documents and the current page list the same five application names. The short descriptions are broadly aligned. However, the documents do not establish all internal relationships among these applications.
+
+**Handling:** retain the five names as source-supported current application labels while researching their hierarchy and operational scope. In particular, do not infer from the list alone whether Exincarnology is parallel to, nested within, or a specialized application of Awakenology.
+
+### 3.5 Strength terminology
+
+The Library's conceptual review records historical use of Strength of Consciousness and Strength of Freewill as measurement-related expressions, while the current application is named Strength of Consciousness of Things.
+
+**Handling:** preserve these as distinct terms and source usages. Similar wording and shared abbreviation SoC do not establish conceptual identity.
+
+### 3.6 Frequency and Spectrum
+
+Existing page-level review identifies multiple uses of Frequency: project-specific descriptions of origination/manifestation and conventional measurable recurrence or oscillation rates in physical research.
+
+**Handling:** keep ontological/project-specific descriptions separate from physical signal quantities. A physical frequency measurement does not, by itself, establish repeated origination or identity transformation.
+
+## 4. Additional topic domains
+
+No new topic domains are adopted from material outside the Science of Origin Library in this Stage 1 crosswalk. Candidate topics must emerge from the in-scope Library source records and be linked to exact passages before being added to the framework.
+
+## 5. Existing Library analyses to carry forward
+
+The following records already contain useful first-pass findings and should be treated as inputs to the wider Stage 1 review, not as final substitutes for original sources:
+
+- `library/TERMINOLOGY-CONCEPTUAL-REVIEW.md`
+- `library/TERMINOLOGY-CONCEPTUAL-REVIEW-2.md`
+- `library/ENTROPY-ASSESSMENT-SOURCE-REVIEW.md`
+- `library/entropy-assessment-measurement-specification-gaps-v1.1.md`
+- `library/entropy-assessment-qualification-register-v1.1.md`
+- `library/entropy-assessment-source-owner-clarification-sheet-v1.1.md`
+- `library/FREEDOMALITY-ACTUALIZATION-REVIEW.md`
+- `library/coverage/science-of-consciousness-architecture-source-comparison-2026-11-24.md`
+- `library/coverage/2026-11-24-owner-clarifications-and-reddit-capture.md`
+- `library/record-index/weibo-origin-context-audit.md`
+
+Each analysis must be checked against its referenced source passages before its interpretation is used in a revised framework.
+## 6. Next Stage 1 tasks arising from this pass
+
+1. Continue source-level inspection of all in-scope Science of Origin Library clusters; do not stop at the current SoC framework.
+2. Inspect the original Chinese compilation, Reddit, Weibo, Yuanwushi and Awakenology records behind the existing derived indexes.
+3. Build passage-level links from each current framework element to direct supporting, qualifying, contrasting and unrelated source material.
+4. Add source-record identifiers and exact locators to the crosswalk; keep inferred relevance visibly provisional.
+5. Identify topics present in the in-scope Library but absent from the current framework, including those that may not fit existing divisions.
+6. Record unresolved relationships and missing primary passages as research gaps, not as negative findings.
+7. Produce a coverage review of all current framework elements before moving to external public-source research in Stage 2.
+
+**Stage 1 remains in progress.** This first crosswalk is based on the Science of Origin Library framework documents and selected in-scope records. It is not yet a complete coverage assessment.
