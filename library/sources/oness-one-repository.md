@@ -16,6 +16,12 @@ The repository contains language-organized collection areas identified at the ro
 
 GitHub's repository API reported a size of 700,394 KB at inspection time. This is repository metadata, not a fresh measurement of the owner's local SSD or original archive. The Oness.one `MASTER-RULES.md` separately records an approximately 4.5 GB original source archive in the owner's cloud drive; do not conflate these measurements or assume they refer to identical storage copies.
 
+
+## Additional navigation catalogue
+
+- Selected English category navigation catalogue: `library/sources/oness-one/category-catalogue.md` (first-stage; frame-aware navigation inspected for Astral Projection, OBE, Lucid Dreaming, Aura, and Telekinesis).
+
+
 ## Research handling
 
 - Preserve the original repository and Git history; do not alter legacy source content as part of indexing.
