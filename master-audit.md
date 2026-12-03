@@ -53,7 +53,7 @@
 
 **Operating rule:** Complete the stages in sequence, but allow findings to send work back to an earlier stage. New Library discoveries or public sources may expand the topic set at any point. Keep detailed inventories, matrices, source assessments and review findings in dedicated research records; keep this master file to durable decisions and current stage status.
 
-**Current status:** Stage 1 — Library-to-framework discovery. Inventory and source-mapping work is beginning; do not treat the earlier initial Library Assembly as proof that all relevant material has been fully classified or analyzed.
+**Current status:** Stage 1 — Library-to-framework discovery. The Stage 1 scope correction is merged: Oness.one is excluded pending the project lead's later hand-selection of relevant materials. The initial Science of Consciousness concept register and source comparison has been prepared from the two original project documents. Next: inspect the canonical Entropy assessment RTF directly and reconcile it with the existing transcription, point register, qualification register, measurement-specification gaps and owner clarifications. The wider in-scope Library remains to be classified and mapped; do not treat this initial baseline as complete coverage.
 
 ## 5. Collaboration and execution
 - Treat AI as a research and analytical collaborator, not an unquestionable authority.
