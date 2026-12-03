@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/source-format-review.yml'
       - 'tools/source_format_review.py'
+      - 'tools/inspect_soc_sample_workbooks.py'
   workflow_dispatch:
 
 permissions:
@@ -31,10 +32,13 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-sim
           python -m pip install --upgrade pip
-          python -m pip install pypdf pymupdf python-docx striprtf pillow
+          python -m pip install pypdf pymupdf python-docx striprtf pillow openpyxl
 
       - name: Compare source formats
         run: python tools/source_format_review.py
+
+      - name: Inspect 2019 SoC sample workbooks
+        run: python tools/inspect_soc_sample_workbooks.py
 
       - name: Publish comparison reports
         run: |
@@ -42,7 +46,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C automation/source-format-review
-          git add library/coverage/chinese-compilation-pdf-text-comparison-2026-11-25.csv library/coverage/source-format-comparison-2026-11-25.md library/derived/chinese-image-page-ocr-2026-11-25.txt library/derived/chinese-image-page-ocr-2026-11-25.csv
+          git add library/coverage/chinese-compilation-pdf-text-comparison-2026-11-25.csv library/coverage/source-format-comparison-2026-11-25.md library/derived/chinese-image-page-ocr-2026-11-25.txt library/derived/chinese-image-page-ocr-2026-11-25.csv library/coverage/soc-sample-workbook-structure-review-2026-12-03.md library/coverage/soc-sample-workbook-point-labels-2026-12-03.csv
           git commit -m "Publish Chinese and Entropy source format comparison"
           git push --force-with-lease origin automation/source-format-review
 
