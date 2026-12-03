@@ -28,9 +28,7 @@ The complete recursive Git tree response was not truncated.
 | `library/record-index/` | 42 | Post, page, comment, terminology, media and source-record navigation indexes |
 | `library/derived/` | 3 | OCR and other derived extraction outputs |
 | `library/external-sources/` | 3 | External-source capture protocol and intake |
-| `library/sources/` and its subdirectories | 15 | Oness.one registration/catalogue records; excluded from Stage 1 scope |
-| `library/sources/oness-one/` | 8 | Oness.one source and navigation catalogues |
-| `library/sources/oness-one/generated/` | 6 | Generated structural catalogues and relationship datasets |
+| `library/sources/` and its subdirectories | 15 | Oness.one registration/catalogue files; excluded from Stage 1 scope |
 
 The Library is not one homogeneous source collection. It contains original-source registrations, preservation and capture records, derived indexes, terminology inventories, measurement transcriptions, analyses and governance documents. These layers must remain distinct and linked.
 
@@ -98,7 +96,6 @@ The 127 Library files include several substantial derived layers that must be tr
 - **Reddit / Weibo / Chinese compilation:** source-specific record indexes, overlap reconciliations, topic candidates, author markers and media locators.
 - **Yuanwushi:** crawl records, page counts, attachment discovery and recovery-candidate tracking.
 - **Awakenology:** repository snapshot, route inventories, domain discovery and source/page mapping records.
-- **Oness.one:** recursive manifests, page catalogue, link inventory, media relationships, missing-local-target catalogue and selected navigation samples.
 - **Research governance:** source register, schema, source intake/capture protocol, completeness dashboard, integrity manifests and maintenance rules.
 
 A derived index may suggest a relationship or candidate topic. It does not establish the correctness of the classification, the claim, or the relationship.
@@ -126,8 +123,6 @@ These broad groupings are provisional. Each needs source-level inspection and fi
 
 - The repository contains 127 Library files. Of these, 15 Oness.one registration/catalogue files are excluded from Stage 1, leaving 112 in-scope Library files. The 112 in-scope files are not 112 original sources; many are indexes, analyses, registers or governance records.
 - The repository's 1,014 tracked blobs include technical website files and the physical Awakenology archive; not every file is a research claim.
-- Oness.one's 10,902-file baseline is an inventory of a separate canonical repository, not 10,902 files physically copied into the Science of Origin repository.
-- The Oness.one page and link catalogues are structural extraction. They do not establish the semantic content or validity of all pages.
 - The Yuanwushi capture has documented gaps. The seven 404 items remain unavailable/unverified.
 - Owner-confirmed completeness applies only to the specific supplied source scopes stated in the relevant records.
 - Public availability does not automatically grant republication rights. Rights, privacy, attribution and access review remain necessary.
@@ -140,7 +135,7 @@ These broad groupings are provisional. Each needs source-level inspection and fi
 - [x] Retrieve the current recursive repository tree and establish the 127-file Library inventory baseline.
 - [x] Review the current completion dashboard and initial source inventory.
 - [x] Identify the major registered source collections and their explicit completeness/limitation statements.
-- [x] Register the newly indexed Oness.one collection as a major additional source domain in this discovery baseline.
+- [x] Exclude the 15 Oness.one registration/catalogue files from Stage 1 analysis; they remain counted only in the full Library file inventory.
 - [ ] Inspect all remaining Library documents and source clusters at content level; identify source overlaps and missing provenance links.
 - [ ] Inspect the original source collections through representative and then systematic passage-level review, not only through derivative indexes.
 - [ ] Build a source-to-topic matrix linking source IDs and exact locators to concepts, cases, claims, observations, measurements, interpretations and unresolved questions.
