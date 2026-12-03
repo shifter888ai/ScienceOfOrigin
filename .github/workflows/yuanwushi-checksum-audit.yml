@@ -1,6 +1,7 @@
 name: Verify Yuanwushi snapshot checksums
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -28,9 +29,15 @@ jobs:
       - name: Independently verify snapshot files
         run: |
           set -euo pipefail
+          SNAPSHOT_DIR="$(find yuanwushi-snapshot/materials/yuanwushi/snapshots -mindepth 1 -maxdepth 1 -type d -printf '%f\\n' | sort -V | tail -n 1)"
+          if [ -z "$SNAPSHOT_DIR" ]; then
+            echo "ERROR: no Yuanwushi snapshots found" >&2
+            exit 1
+          fi
+          echo "SNAPSHOT_DIR=$SNAPSHOT_DIR" >> "$GITHUB_ENV"
           python3 tools/verify_yuanwushi_snapshot.py \
             --repository-root yuanwushi-snapshot \
-            --snapshot materials/yuanwushi/snapshots/2026-11-25 \
+            --snapshot "materials/yuanwushi/snapshots/$SNAPSHOT_DIR" \
             | tee checksum-audit.json
 
       - name: Publish audit summary
@@ -38,7 +45,7 @@ jobs:
         run: |
           if [ -f checksum-audit.json ]; then
             echo '## Yuanwushi snapshot checksum audit' >> "$GITHUB_STEP_SUMMARY"
-            echo 'Snapshot: 2026-11-25' >> "$GITHUB_STEP_SUMMARY"
+            echo "Snapshot: ${SNAPSHOT_DIR:-unknown}" >> "$GITHUB_STEP_SUMMARY"
             echo 'JSON report:' >> "$GITHUB_STEP_SUMMARY"
             cat checksum-audit.json >> "$GITHUB_STEP_SUMMARY"
           fi
