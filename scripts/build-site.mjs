@@ -173,9 +173,9 @@ function escapeXml(value) {
 
 function cleanText(html) {
   return html
-    .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, ' ')
-    .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, ' ')
-    .replace(/<!--([\\s\\S]*?)-->/g, ' ')
+    .replace(/<script\b[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style\b[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<!--([\s\S]*?)-->/g, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/gi, ' ')
     .replace(/&amp;/gi, '&')
@@ -183,7 +183,7 @@ function cleanText(html) {
     .replace(/&#39;|&apos;/gi, "'")
     .replace(/&lt;/gi, '<')
     .replace(/&gt;/gi, '>')
-    .replace(/\\s+/g, ' ')
+    .replace(/\s+/g, ' ')
     .trim();
 }
 
@@ -201,41 +201,41 @@ async function generateDiscoveryIndexes(pages) {
   const pageRecords = [];
   for (const fileName of pages) {
     const html = await readFile(path.join(root, fileName), 'utf8');
-    const title = cleanText(html.match(/<title\\b[^>]*>([\\s\\S]*?)<\\/title>/i)?.[1] ?? fileName.replace(/\\.html$/i, ''));
-    const description = cleanText(html.match(/<meta\\b[^>]*name=["']description["'][^>]*content=["']([^"']*)["'][^>]*>/i)?.[1] ?? '');
-    const headings = [...html.matchAll(/<h[1-3]\\b[^>]*>([\\s\\S]*?)<\\/h[1-3]>/gi)].map(match => cleanText(match[1]));
+    const title = cleanText(html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? fileName.replace(/\.html$/i, ''));
+    const description = cleanText(html.match(/<meta\b[^>]*name=["']description["'][^>]*content=["']([^"']*)["'][^>]*>/i)?.[1] ?? '');
+    const headings = [...html.matchAll(/<h[1-3]\b[^>]*>([\s\S]*?)<\/h[1-3]>/gi)].map(match => cleanText(match[1]));
     const bodyText = cleanText(html).slice(0, 12000);
     const prior = indexedByUrl.get(fileName);
     const keywords = prior?.keywords || [title, description, ...headings, bodyText].filter(Boolean).join(' ').slice(0, 1800);
     pageRecords.push({ title: prior?.title || title, url: fileName, keywords });
   }
   pageRecords.sort((a, b) => a.title.localeCompare(b.title));
-  await writeFile(path.join(outputDir, 'search-index.json'), JSON.stringify(pageRecords, null, 2) + '\\n', 'utf8');
+  await writeFile(path.join(outputDir, 'search-index.json'), JSON.stringify(pageRecords, null, 2) + '\n', 'utf8');
 
   const baseUrl = 'https://scienceoforigin.org/';
-  const xml = '<?xml version="1.0" encoding="UTF-8"?>\\n' +
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\\n' +
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ['index.html', ...pages.filter(file => file !== 'index.html')]
       .map(file => '  <url><loc>' + escapeXml(new URL(file, baseUrl).href) + '</loc></url>')
-      .join('\\n') +
-    '\\n</urlset>\\n';
+      .join('\n') +
+    '\n</urlset>\n';
   await writeFile(path.join(outputDir, 'sitemap.xml'), xml, 'utf8');
 
   let humanSitemap = await readFile(path.join(root, 'sitemap.html'), 'utf8');
-  const linked = new Set([...humanSitemap.matchAll(/href=["']([^"'#?]+\\.html)(?:[?#][^"']*)?["']/gi)].map(match => match[1]));
+  const linked = new Set([...humanSitemap.matchAll(/href=["']([^"'#?]+\.html)(?:[?#][^"']*)?["']/gi)].map(match => match[1]));
   const unlisted = pageRecords.filter(page => !linked.has(page.url) && page.url !== 'sitemap.html');
   const additional = unlisted.length
     ? '<section id="auto-published-pages"><h2>Other published pages</h2><p>Automatically generated from the current published HTML pages. New root-level pages are included here on every build unless already listed above.</p><ul>' +
       unlisted.map(page => '<li><a href="' + page.url + '">' + page.title.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;') + '</a></li>').join('') +
-      '</ul></section>\\n'
+      '</ul></section>\n'
     : '';
-  humanSitemap = humanSitemap.replace(/<section id="auto-published-pages">[\\s\\S]*?<\\/section>\\s*/i, '');
+  humanSitemap = humanSitemap.replace(/<section id="auto-published-pages">[\s\S]*?<\/section>\s*/i, '');
   if (additional) {
     const insertion = humanSitemap.lastIndexOf('<p class="note">');
     if (insertion >= 0) humanSitemap = humanSitemap.slice(0, insertion) + additional + humanSitemap.slice(insertion);
     else humanSitemap = humanSitemap.replace('</main>', additional + '</main>');
   }
-  humanSitemap = humanSitemap.replace(/The site currently contains \\d+ root-level HTML pages\\. /, '');
+  humanSitemap = humanSitemap.replace(/The site currently contains \d+ root-level HTML pages\. /, '');
   await writeFile(path.join(outputDir, 'sitemap.html'), humanSitemap, 'utf8');
 
   console.log('Generated Search index (' + pageRecords.length + ' pages), XML sitemap (' + pages.length + ' pages), and human sitemap (including ' + unlisted.length + ' additional pages).');
