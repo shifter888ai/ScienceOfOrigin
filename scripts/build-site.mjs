@@ -266,7 +266,9 @@ async function main() {
   const built = [];
   for (const page of pages) built.push(await buildPage(page, headerTemplate, footerTemplate));
 
-  await generateDiscoveryIndexes(pages);\n\n  const copied = [];
+  await generateDiscoveryIndexes(pages);
+
+  const copied = [];
   for (const name of ['assets', 'materials']) {
     if (await copyIfPresent(path.join(root, name), path.join(outputDir, name))) copied.push(name + '/');
   }
