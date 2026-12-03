@@ -149,3 +149,27 @@ Each analysis must be checked against its referenced source passages before its 
 8. Produce a coverage review of all current framework elements before moving to external public-source research in Stage 2.
 
 **Stage 1 remains in progress.** This first crosswalk demonstrates that the current framework has identifiable source connections and also exposes taxonomy differences, operational gaps and new source domains. It is not yet a complete coverage assessment.
+
+
+## 7. Oness.one — first direct category and content sampling
+
+A first direct inspection of the canonical Oness.one repository was made on 2026-12-03. The following observations are limited to the exact source paths inspected:
+
+| Source path | Directly observed content | Research handling |
+|---|---|---|
+| `english/telekinesis/index-left.htm` | A menu linking to pages labelled Blank Slate Technology, Dancing Flame, Floating Wood, Levitation, Mind Over Matter, Moving Object, Physical Teleportation, Psi Wheel, Psychokinesis, Spoon Bending, Telekinesis and related items | These are category/menu labels only. Inspect the linked source pages and their provenance before classifying claims or experiments |
+| `english/aura-body/index-left-1.htm` | A menu linking to 3 Minds 4 Bodies, Koshas/Kleshas, bodies and aura, energy systems, aura photography, Kirlian photos, subtle anatomy and related pages | This exposes a potentially broad historical collection about models of bodies, energy and perception. It does not establish that these models are equivalent or empirically supported |
+| `french/sutras/Yoga_Sutras_01.htm` | A French-language Yoga Sūtra text with Sanskrit verses and French renderings; the page credits translator Dino Castelbou | This is an actual content page rather than a menu. Preserve the translation attribution and investigate the edition/source chain. Some visible accented characters appear mis-decoded, so verify original bytes/encoding before extracting quotations |
+| `english/theosophy/index.htm` | A frameset wrapper whose content menu is in a separate `index-left.htm` frame | The wrapper is not the complete category record; inspect the child frame and linked pages |
+| `chinese/xingming/index.htm` | A frameset wrapper pointing to separate left/right content pages | Inspect the frame sources before drawing conclusions about the Chinese 性命 collection |
+| `japanese/meisou/index.htm` | A frameset wrapper pointing to separate left/right content pages | Inspect the frame sources before drawing conclusions about the Japanese 瞑想 collection |
+
+### Immediate discovery implications
+
+1. Oness.one is not a single-topic consciousness archive. Its source menus point to multiple distinct historical subject domains and practices.
+2. Some categories may be relevant as first-person experience records, some as historical concepts or traditions, some as claims about physical effects, and some as practical techniques. These should not be collapsed into one evidence class.
+3. Frame-based navigation means the landing page alone can omit the actual category catalogue. Extraction must follow frames and retain the parent/child relationship.
+4. Multilingual source content requires language-aware preservation and encoding checks. A translated text must retain its translator and source-edition provenance.
+5. The source repository's `MASTER-RULES.md` requires preservation of legacy material and explicit approval before production/domain changes. This Stage 1 work is read-only source research; it does not authorize changes to Oness.one content, deployment or DNS.
+
+These samples are a starting point only. They do not substitute for the planned multilingual category and passage-level review.
