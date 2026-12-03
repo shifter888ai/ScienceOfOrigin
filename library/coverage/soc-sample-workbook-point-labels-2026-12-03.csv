@@ -1,0 +1,422 @@
+﻿workbook,sheet,row,label
+English, Summary,13,Experimenter 02
+English, Summary,14,Experimenter 03
+English, Summary,15,Experimenter 04
+English, Summary,16,Experimenter 11
+English, Summary,17,Experimenter 12
+English, Summary,18,Experimenter 13
+English, Summary,19,Experimenter 14
+English, Summary,20,Experimenter 15
+English, Summary,22,Assessment value description:
+English, Summary,23,"1) All test values are average values on the test day, and the value unit is percentage %"
+English, Summary,24,2)The red number is the value with a relatively large floating range at the time of test.
+English, Summary,25,3) The cells with inverse values are marked with colors
+English, Summary,26,4) Values of 0 and 100 indicate that the value exceeds the test range of the SoC detector.
+English, Summary,28,<Research of YWS Awakenology>
+English, Summary,29,Recorded on 20190317
+English, Sheet1,13,12. Degree of Gender Bias vs. Degree of Gender Equality
+English, Sheet1,14,13. Degree of Comparison with Others vs. Degree of Comparison with Self
+English, Sheet2,13,12. Attention to Detail
+English, Sheet2,14,13. Self-Correction Ability
+English, Sheet2,15,14. Intuitive Sensitivity
+English, Sheet2,16,15. Respect for Others
+English, Sheet2,17,16. Unified Will of the Body-Complex
+English, Sheet2,18,17. Information Organization Ability
+English, Sheet2,19,18. Information Filtering Ability
+English, Sheet3,13,2. Trust in Others
+English, Sheet3,14,3. Willingness to Help
+English, Sheet3,15,4. Ability to Express Authenticity
+English, Sheet3,16,*Part 3: Life Exploration
+English, Sheet3,17,1. Curiosity About Life
+English, Sheet3,18,2. Acceptance of Life
+English, Sheet3,19,3. Respect for Life
+English, Sheet3,20,4. Love for Life
+English, Sheet3,21,5. Enjoyment of Life
+English, Sheet3,22,6. Life Unity Index
+English, Sheet3,23,*Part 4: Divine Connection
+English, Sheet3,24,1. Connection Stability
+English, Sheet3,25,2. Connection Depth
+English, Sheet3,26,3. Multi-Angle Exploration Ability
+English, Sheet3,27,4. Sensory Subtlety
+English, Sheet3,28,5. Information Discernment
+English, Sheet3,29,6. Permission Usage Degree
+English, Sheet4,13,1. Potential to Exceed Innate Limitations
+English, Sheet4,14,2. Degree of Exceeding Innate Boundaries
+English, Sheet4,15,*Part 4: Comprehensive Expansion
+English, Sheet4,16,1. Understanding of Concepts (Intellectual Level)
+English, Sheet4,17,2. Ability to Understand Others
+English, Sheet4,18,3. Ability to Accept New Things
+English, Sheet4,19,4. Ability to Accept Others
+English, Sheet4,20,5. Ability to Integrate into Groups
+English, Sheet4,21,6. Ability to Influence Others
+English, Sheet4,22,7. Ability to Think Independently
+English, Sheet4,23,8. Foresight and Vision
+English, Sheet5,13,2.3 Innovative Response Patterns
+English, Sheet5,14,2.4 Despair Response Patterns
+English, Sheet5,15,3. Emotional Response Inertia
+English, Sheet5,16,3.1 Anger Patterns
+English, Sheet5,17,3.2 Guilt and Self-blame Patterns
+English, Sheet5,18,3.3 Jealousy Patterns
+English, Sheet5,19,3.4 Shame Patterns
+English, Sheet5,20,3.5 Fear and Scared Patterns
+English, Sheet5,21,3.6 Anxiety and Worry Patterns
+English, Sheet5,22,3.7 Inferiority and Pessimism Patterns
+English, Sheet5,23,3.8 Arrogance and Conceit Patterns
+English, Sheet5,24,*Part 2: Subconscious Inertia
+English, Sheet5,25,1. Fluidity
+English, Sheet5,26,1.1 Thought Inertia Fluidity
+English, Sheet5,27,1.2 Emotional Inertia Fluidity
+English, Sheet5,28,1.3 Inertia Threshold Fluidity
+English, Sheet5,29,1.4 Core Inertia Fluidity
+English, Sheet5,30,1.5 Single Inertia Fluidity
+English, Sheet5,31,1.6 Combined Inertia Fluidity
+English, Sheet5,32,1.7 Superficial Inertia Fluidity
+English, Sheet5,33,1.8 Intermediate Inertia Fluidity
+English, Sheet5,34,1.9 Deep Inertia Fluidity
+English, Sheet5,35,2. Extensibility
+English, Sheet5,36,2.1 Stability of Extensibility
+English, Sheet5,37,2.2 Range of Extensibility
+English, Sheet5,38,2.3 Flexibility of Extensibility
+English, Sheet5,39,2.4 Depth of Extensibility
+English, Sheet5,40,2.5 Refinement of Extensibility
+English, Sheet5,41,2.6 Variability of Extensibility
+English, Sheet5,42,3. Differentiation
+English, Sheet5,43,3.1 Stability of Differentiation
+English, Sheet5,44,3.2 Fineness of Differentiation
+English, Sheet5,45,3.3 Weakening of Differentiation
+English, Sheet5,46,3.4 Combination of Differentiation
+English, Sheet5,47,3.5 Fluidity of Differentiation
+English, Sheet5,48,3.6 Softness of Differentiation
+English, Sheet5,49,4. Primary Retention Level
+English, Sheet5,50,4.1 Quantity of Primary Retention
+English, Sheet5,51,4.2 Form of Primary Retention
+English, Sheet5,52,4.3 Quality of Primary Retention
+English, Sheet5,53,4.4 Cyclic Primary Retention
+English, Sheet5,54,5. Secondary Development Level
+English, Sheet5,55,5.1 Quantity of Secondary Development
+English, Sheet5,56,5.2 Form of Secondary Development
+English, Sheet5,57,5.3 Quality of Secondary Development
+English, Sheet5,58,5.4 Cyclic Secondary Development
+English, Sheet5,59,6. Influence of Inducement
+English, Sheet5,60,6.1 Influence of Mental Programs
+English, Sheet5,61,6.2 Influence of Hypnotic Waves
+English, Sheet5,62,6.3 Influence of Hypnotic Implants
+English, Sheet5,63,6.4 Influence of Other Functional Implants
+English, Sheet5,64,6.5 Depth of Influence
+English, Sheet5,65,6.6 Breadth of Influence
+English, Sheet5,66,6.7 Intensity of Influence
+English, Sheet5,67,6.8 Variability of Influence
+English, Sheet5,68,6.9 Integration of Inducement Methods
+English, Sheet6,13,- 2.3. Degree of image loss during transmission
+English, Sheet6,14,- 2.4. Proportion of external alteration during transmission
+English, Sheet6,15,3. Visual Memory Section
+English, Sheet6,16,- 3.1. Emotional influence on visual memory
+English, Sheet6,17,- 3.2. Cognitive influence on visual memory
+English, Sheet6,18,- 3.3. Proportion of unconscious images
+English, Sheet6,19,- 3.4. Degree of image distortion caused by time
+English, Sheet6,20,*Part 2: Auditory Nerve System
+English, Sheet6,21,1. Sound Collection Section
+English, Sheet6,22,- 1.1. Number of focus points in sound
+English, Sheet6,23,- 1.2. Key tendencies in auditory focus
+English, Sheet6,24,- 1.3. Influence of visual information on auditory information
+English, Sheet6,25,- 1.4. Parts blurred in sound waves
+English, Sheet6,26,- 1.5. Completely ignored parts
+English, Sheet6,27,- 1.6. Proportion of auditory blind spots caused by belief systems
+English, Sheet6,28,- 1.7. Distortion caused by language system conversion
+English, Sheet6,29,- 1.8. Influence of individual subjective intentions
+English, Sheet6,30,2. Sound Transmission Section
+English, Sheet6,31,- 2.1. Influence of belief systems
+English, Sheet6,32,- 2.2. Influence of subconscious tendencies
+English, Sheet6,33,- 2.3. Influence of subjective presets
+English, Sheet6,34,3. Sound Storage Section
+English, Sheet6,35,- 3.1. Degree of distortion due to method conversion
+English, Sheet6,36,- 3.2. Subjective preset introduced during storage
+English, Sheet6,37,4. Sound Recall Section
+English, Sheet6,38,- 4.1. Influence of emotions
+English, Sheet6,39,- 4.2. Influence of time-induced forgetting
+English, Sheet6,40,- 4.3. Influence of new and different subjective purposes
+English, Sheet6,41,*Part 3: Autonomic Nervous System
+English, Sheet6,42,1. Influence on the Material Level
+English, Sheet6,43,- 1.1. Interaction between excitement and calmness
+English, Sheet6,44,- 1.2. Influence of flow and smoothness
+English, Sheet6,45,- 1.3. Influence of cross and penetration
+English, Sheet6,46,2. Influence of External Stimuli
+English, Sheet6,47,- 2.1. Influence of particle motion direction
+English, Sheet6,48,- 2.2. Influence of particle vibration frequency
+English, Sheet6,49,- 2.3. Influence of particle aggregation
+English, Sheet6,50,3. Influence of Region and Whole
+English, Sheet6,51,- 3.1. Trigger and spread of reaction flow
+English, Sheet6,52,- 3.2. Overall stability and regional damage
+English, Sheet6,53,4. Relationship with Other Nervous Systems
+English, Sheet6,54,- 4.1. Relationship with the sensory nervous system
+English, Sheet6,55,- 4.2. Relationship with the motor nervous system
+English, Sheet7,13,11th Chakra (throat)
+English, Sheet7,14,12th Chakra (philtrum)
+English, Sheet7,15,13th Chakra (tip of the nose)
+English, Sheet7,16,14th Chakra (end of the nasal bridge)
+English, Sheet7,17,15th Chakra (center of the forehead)
+English, Sheet7,18,16th Chakra (top of head)
+English, Sheet7,19,17th Chakra (15 cm above head)
+English, Sheet7,20,18th Chakra (30 cm above head)
+English, Sheet7,21,*Part Two: Particle Motion
+English, Sheet7,22,1. Degree of particle aggregation
+English, Sheet7,23,2. Degree of particle dispersion
+English, Sheet7,24,3. Smoothness of particle flow
+English, Sheet7,25,*Part Three: Energy Backflow with the Earth
+English, Sheet7,26,1. Depth of backflow
+English, Sheet7,27,2. Speed of backflow
+English, Sheet7,28,3. Completeness of backflow
+English, Sheet7,29,*Part Four: Manifestation (Grounding) of Spirituality
+English, Sheet7,30,1. Degree of manifestation (grounding)
+English, Sheet7,31,2. Duration of manifestation (grounding)
+English, Sheet8,13,2). Second Part (Composed of Models 2 and 3)
+English, Sheet8,14,3). Third Part (Composed of Models 3 and 4)
+English, Sheet8,15,4). Fourth Part (Composed of Models 4 and 1)
+English, Sheet8,16,2. Chassis Structure
+English, Sheet9,13,4. Establishment of rolling wave module structure
+English, Sheet9,14,5. Establishment of semi-lunar progressive module structure
+English, Sheet9,15,6. Establishment of vertical strip wind chime S-shaped module structure
+English, Sheet9,16,7. Establishment of triangular serial module structure
+English, Sheet9,17,8. Establishment of bottomless pyramid-shaped radiation module structure
+English, Sheet9,18,*Part 2: Interaction Between Different Modules
+English, Sheet9,19,First Type: Coral-Like Interaction Zone
+English, Sheet9,20,1. Worm-like multilayer alternating interaction type
+English, Sheet9,21,2. Butterfly-like cyclic interaction type
+English, Sheet9,22,3. Bridge-like stepped interaction type
+English, Sheet9,23,4. Geometric nested interaction type
+English, Sheet9,24,5. Core-expansion interaction type
+English, Sheet9,25,Second Type: Ravine-Like Interaction Zone
+English, Sheet9,26,1. Layered interaction structure
+English, Sheet9,27,2. Scattered needle interaction structure
+English, Sheet9,28,3. Droplet-like fluid interaction structure
+English, Sheet9,29,4. Two-point rotating interaction structure
+English, Sheet9,30,5. Needle-leaf serial interaction structure
+English, Sheet9,31,6. Water curtain interaction structure
+English, Sheet9,32,7. Flooded interaction structure
+English, Sheet9,33,8. Flying sword interaction structure
+English, Sheet9,34,9. Overall spiral interaction structure
+English, Sheet9,35,Third Type: Dahlia-Like Interaction Zone
+English, Sheet9,36,1. Curved edge tracing interaction structure
+English, Sheet9,37,2. Radiating core spinning ball interaction structure
+English, Sheet9,38,3. Radiating core spiral interaction structure
+English, Sheet9,39,Fourth Type: Megaphone-Like Interaction Zone
+English, Sheet9,40,1. Single-line spiral interaction structure
+English, Sheet9,41,2. Point-like energy convergence and divergence interaction structure
+English, Sheet9,42,3. Multi-line straight interaction structure
+English, Sheet9,43,4. Central axis elliptical bubble interaction structure
+English, Sheet9,44,*Part 3: Module Foundation
+English, Sheet9,45,First Type: Construction Zone for Foundation Structure
+English, Sheet9,46,Second Type: Operation Zone for Foundation Structure
+English, Sheet9,47,1. Mesh node operation mode
+English, Sheet9,48,2. Arc connection operation mode
+English, Sheet9,49,Third Type: Protection Zone for Foundation Structure
+Chinese,Summary,13,实验者03号
+Chinese,Summary,14,实验者04号
+Chinese,Summary,15,实验者11号
+Chinese,Summary,16,实验者12号
+Chinese,Summary,17,实验者13号
+Chinese,Summary,18,实验者14号
+Chinese,Summary,19,实验者15号
+Chinese,Summary,21,检测数值说明：
+Chinese,Summary,22,1）所有检测数值，均为检测日的平均值，数值单位为百分比%
+Chinese,Summary,23,2）红色数字，是检测当时浮动范围比较大的数值
+Chinese,Summary,24,3）反值的数格均有颜色标注
+Chinese,Summary,25,4）0和100的数值，表示超过了意识强度检测仪的检测范围
+Chinese,Summary,27,【元吾氏催醒法研究】
+Chinese,Summary,28,20190317记录
+Chinese,Sheet1,13,12、性别偏见程度vs性别平等程度
+Chinese,Sheet1,14,13、他人比较程度vs自我比较程度
+Chinese,Sheet2,13,12、细节觉察能力
+Chinese,Sheet2,14,13、自我修正能力
+Chinese,Sheet2,15,14、直觉感受能力
+Chinese,Sheet2,16,15、尊重他人能力
+Chinese,Sheet2,17,16、复合体意愿统一度
+Chinese,Sheet2,18,17、信息整理能力
+Chinese,Sheet2,19,18、信息过滤能力
+Chinese,Sheet3,13,2、对他人的信任度
+Chinese,Sheet3,14,3、乐于助人指数
+Chinese,Sheet3,15,4、真实表达的能力
+Chinese,Sheet3,16,第三部分：生命探索相关
+Chinese,Sheet3,17,1、对生命的好奇指数
+Chinese,Sheet3,18,2、对生命的接纳度
+Chinese,Sheet3,19,3、对生命的尊重度
+Chinese,Sheet3,20,4、对生命的热爱度
+Chinese,Sheet3,21,5、享受生命程度
+Chinese,Sheet3,22,6、生命合一指数
+Chinese,Sheet3,23,第四部分： 神性连接相关
+Chinese,Sheet3,24,1、连接稳定度
+Chinese,Sheet3,25,2、连接深度
+Chinese,Sheet3,26,3、多角度探索能力
+Chinese,Sheet3,27,4、感知的细微度
+Chinese,Sheet3,28,5、信息辨识力
+Chinese,Sheet3,29,6、权限使用程度
+Chinese,Sheet4,13,1、先天设定可超越的程度
+Chinese,Sheet4,14,2、已突破先天的程度。
+Chinese,Sheet4,15,第四部分：综合拓展部分。
+Chinese,Sheet4,16,1、理解事物的能力（智力水平）。
+Chinese,Sheet4,17,2、理解他人的能力。
+Chinese,Sheet4,18,3、接受新事物的能力。
+Chinese,Sheet4,19,4、接纳他人的能力。
+Chinese,Sheet4,20,5、融入集体的能力。
+Chinese,Sheet4,21,6、影响他人的能力。
+Chinese,Sheet4,22,7、独立思考的能力。
+Chinese,Sheet4,23,8、高瞻远瞩的能力。
+Chinese,Sheet5,13,3、创新型反应模式。
+Chinese,Sheet5,14,4、绝望型反应模式。
+Chinese,Sheet5,15,三、情绪反应惯性
+Chinese,Sheet5,16,1、愤怒模式。
+Chinese,Sheet5,17,2、内疚和自责模式。
+Chinese,Sheet5,18,3、嫉妒模式。
+Chinese,Sheet5,19,4、羞愧模式。
+Chinese,Sheet5,20,5、恐惧、害怕模式。
+Chinese,Sheet5,21,6、焦虑、担忧模式。
+Chinese,Sheet5,22,7、悲观、自卑模式。
+Chinese,Sheet5,23,8、自负、傲慢模式。
+Chinese,Sheet5,24,第二大部分、潜意识惯性部分
+Chinese,Sheet5,25,一、流动性方面。
+Chinese,Sheet5,26,1、思想惯性流动性。
+Chinese,Sheet5,27,2、情绪惯性流动性。
+Chinese,Sheet5,28,3、惯性阈限流动性
+Chinese,Sheet5,29,4、惯性核心流动性。
+Chinese,Sheet5,30,5、单一惯性流动性。
+Chinese,Sheet5,31,6、多惯性组合流动性
+Chinese,Sheet5,32,7、浅层惯性流动性。
+Chinese,Sheet5,33,8、中层惯性流动性。
+Chinese,Sheet5,34,9、深层惯性流动性，
+Chinese,Sheet5,35,二、延展性方面。
+Chinese,Sheet5,36,1、延展稳定性。
+Chinese,Sheet5,37,2、延展的范围性。
+Chinese,Sheet5,38,3、延展灵活性。
+Chinese,Sheet5,39,4、延展深度性。
+Chinese,Sheet5,40,5、延展细化性。
+Chinese,Sheet5,41,6、延展差异性。
+Chinese,Sheet5,42,三、分化性方面。
+Chinese,Sheet5,43,1、分化稳定性。
+Chinese,Sheet5,44,2、分化细致度。
+Chinese,Sheet5,45,3、分化弱化性。
+Chinese,Sheet5,46,4、分化组合性。
+Chinese,Sheet5,47,5、分化流动性。
+Chinese,Sheet5,48,6、分化柔和性。
+Chinese,Sheet5,49,四、原发保留程度
+Chinese,Sheet5,50,1、数量原发程度。
+Chinese,Sheet5,51,2、形态原发程度。
+Chinese,Sheet5,52,3、品质原发程度。
+Chinese,Sheet5,53,4、循环原发程度。
+Chinese,Sheet5,54,五、继发程度。
+Chinese,Sheet5,55,1、数量继发程度。
+Chinese,Sheet5,56,2、形态继发程度。
+Chinese,Sheet5,57,3、品质继发程度。
+Chinese,Sheet5,58,4、循环继发程度。
+Chinese,Sheet5,59,六、诱导性的影响。
+Chinese,Sheet5,60,1、心智程序的影响。
+Chinese,Sheet5,61,2、催眠波的影响。
+Chinese,Sheet5,62,3、催眠植入物的影响。
+Chinese,Sheet5,63,4、其它功能植入物的影响。
+Chinese,Sheet5,64,5、影响的深度。
+Chinese,Sheet5,65,6、影响的广度。
+Chinese,Sheet5,66,7、影响的强度。
+Chinese,Sheet5,67,8、影响的变异度。
+Chinese,Sheet5,68,9、诱导手段的统合性。
+Chinese,Sheet6,13,3.图像向上传输的损耗程度：
+Chinese,Sheet6,14,4.传送中被外力篡改的比例：
+Chinese,Sheet6,15,三、视觉回忆的部分：
+Chinese,Sheet6,16,1.情绪对视觉回忆的影响：
+Chinese,Sheet6,17,2.思维认知对视觉回忆的影响：
+Chinese,Sheet6,18,3.无意识图像所占的比例：
+Chinese,Sheet6,19,4.由时间所带来的画面失真程度：
+Chinese,Sheet6,20,第2部分：听觉神经部分
+Chinese,Sheet6,21,一、声音采集部分
+Chinese,Sheet6,22,1.声音关注点的数量：
+Chinese,Sheet6,23,2.听觉关注的重点倾向：
+Chinese,Sheet6,24,3.视觉信息对听觉信息带来的影响：
+Chinese,Sheet6,25,4.声波中被模糊处理的部分：
+Chinese,Sheet6,26,5.完全忽略的部分：
+Chinese,Sheet6,27,6.信念系统所带来的听觉盲点的比例：
+Chinese,Sheet6,28,7.语言系统的转换所带来的失真影响：
+Chinese,Sheet6,29,8.个体主观意图的影响：
+Chinese,Sheet6,30,二、声音传送部分
+Chinese,Sheet6,31,1、信念系统的影响：
+Chinese,Sheet6,32,2、潜意识倾向的影响：
+Chinese,Sheet6,33,3、主观预设的影响：
+Chinese,Sheet6,34,三、声音存储部分
+Chinese,Sheet6,35,1.因为方式转换带来的失真程度：
+Chinese,Sheet6,36,2.存储中带来的主观预设的因素：
+Chinese,Sheet6,37,四、声音回忆部分
+Chinese,Sheet6,38,1、情绪的影响：
+Chinese,Sheet6,39,2、受到时间流逝所带来的遗忘的影响：
+Chinese,Sheet6,40,3、由新的不同的主观目的所带来的影响：
+Chinese,Sheet6,41,第3部分：植物神经部分
+Chinese,Sheet6,42,一、物质层面的影响
+Chinese,Sheet6,43,1.兴奋与平静的相互作用
+Chinese,Sheet6,44,2.流动性与顺畅的程度
+Chinese,Sheet6,45,3.交叉与渗透的影响，
+Chinese,Sheet6,46,二、外界刺激的影响
+Chinese,Sheet6,47,1、粒子的运动方向所带来的影响
+Chinese,Sheet6,48,2、粒子的震动频率所带来的不同影响
+Chinese,Sheet6,49,3、由粒子聚集作用所产生的影响
+Chinese,Sheet6,50,三、区域与整体的影响
+Chinese,Sheet6,51,1、反应流的触发与扩散
+Chinese,Sheet6,52,2、整体平稳与区域损坏
+Chinese,Sheet6,53,四、与其他神经系统的关系
+Chinese,Sheet6,54,1.与感觉神经系统的关系
+Chinese,Sheet6,55,2.与运动神经系统的关系
+Chinese,Sheet7,13,11穴位（咽喉）：
+Chinese,Sheet7,14,12穴位（人中）：
+Chinese,Sheet7,15,13穴位（鼻尖）：
+Chinese,Sheet7,16,14穴位（鼻梁尾端）：
+Chinese,Sheet7,17,15穴位（额头中央）：
+Chinese,Sheet7,18,16穴位（百会）：
+Chinese,Sheet7,19,17穴位（头上15厘米）：
+Chinese,Sheet7,20,18穴位（头上30厘米）：
+Chinese,Sheet7,21,第二部分：粒子运动部分
+Chinese,Sheet7,22,1、粒子的聚合度：
+Chinese,Sheet7,23,2、粒子的发散度：
+Chinese,Sheet7,24,3、粒子的流动畅顺度：
+Chinese,Sheet7,25,第三部分：与地球的能量回流部分
+Chinese,Sheet7,26,1、回流的深度：
+Chinese,Sheet7,27,2、回流的速度：
+Chinese,Sheet7,28,3、回流的完整度：
+Chinese,Sheet7,29,第四部分：神性的落地部分
+Chinese,Sheet7,30,1、落地的程度：
+Chinese,Sheet7,31,2、落地的持续度：
+Chinese,Sheet8,13,第二部分由模式2和3构成：
+Chinese,Sheet8,14,第三部分由模式3和4构成：
+Chinese,Sheet8,15,第四部分由模式4和1构成：
+Chinese,Sheet8,16,2. 底盘结构：
+Chinese,Sheet9,13,4、翻滚波浪形模块的建立：
+Chinese,Sheet9,14,5、半月递进型模块的建立：
+Chinese,Sheet9,15,6、竖条状风铃排S形模块的建立：
+Chinese,Sheet9,16,7、三角形串行模块结构的建立：
+Chinese,Sheet9,17,8、无底金字塔型射线模块结构的建立：
+Chinese,Sheet9,18,第2部分：不同模块间互动部分
+Chinese,Sheet9,19,第一种是珊瑚状互动区域
+Chinese,Sheet9,20,1、虫节状多层次交替型互动类型：
+Chinese,Sheet9,21,2、蝶状循环互动类型：
+Chinese,Sheet9,22,3、桥式节梯型互动类型：
+Chinese,Sheet9,23,4、几何型嵌套式互动类型：
+Chinese,Sheet9,24,5、内核型扩展式互动类型：
+Chinese,Sheet9,25,第二种沟壑型互动区域
+Chinese,Sheet9,26,1、叠片状互动结构：
+Chinese,Sheet9,27,2、散射状针型互动结构
+Chinese,Sheet9,28,3、水滴状流动性互动结构
+Chinese,Sheet9,29,4、两点旋转型互动结构
+Chinese,Sheet9,30,5、针叶式串行互动结构
+Chinese,Sheet9,31,6、水帘型互动结构
+Chinese,Sheet9,32,7、水漫型互动结构
+Chinese,Sheet9,33,8、飞剑型互动结构
+Chinese,Sheet9,34,9、整体螺旋型互动结构
+Chinese,Sheet9,35,第三种大丽花互动区域
+Chinese,Sheet9,36,1、曲线描边型互动结构
+Chinese,Sheet9,37,2、花心放射自旋球型互动结构
+Chinese,Sheet9,38,3、花心放射螺旋型互动结构
+Chinese,Sheet9,39,第四种传音筒互动区域
+Chinese,Sheet9,40,1、单线螺旋状互动结构
+Chinese,Sheet9,41,2、点状能量聚散互动结构
+Chinese,Sheet9,42,3、多线直线互动结构
+Chinese,Sheet9,43,4、中轴线椭圆泡泡互动结构
+Chinese,Sheet9,44,第3部分：模块基底部分
+Chinese,Sheet9,45,第1种基底结构的搭建区域
+Chinese,Sheet9,46,第2种基底结构的运行区域
+Chinese,Sheet9,47,1、网状节点运行方式
+Chinese,Sheet9,48,2、弧线连接运行方式
+Chinese,Sheet9,49,第3种基底结构的防护区域
