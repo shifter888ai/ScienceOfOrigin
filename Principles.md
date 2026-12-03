@@ -57,7 +57,7 @@ Do not silently turn an explanation into the original claim, or present
 an interpretation as though it were part of the original discovery.
 
 Do not confuse Chatppy's lack of direct access to a measurement system
-with Julian's own direct examination, measurements, or verification.
+with Publisher's own direct examination, measurements, or verification.
 State whose evidence or verification is being described.
 
 ## 6. Respect the Limits of Measurement
@@ -94,7 +94,7 @@ has or has not verified.
 
 ## 8. The Purpose of Publication
 
-Science of Origin publishes Julian's research findings to share
+Science of Origin publishes Publisher's research findings to share
 knowledge that humans do not yet know.
 
 The purpose is not to reproduce knowledge already known to humans or
@@ -103,7 +103,7 @@ were a new finding. Such material should not occupy publication space
 unless a limited reference is genuinely necessary to identify or explain
 a new finding.
 
-The publication should focus on what is new in Julian's findings:
+The publication should focus on what is new in Publisher's findings:
 discoveries, observations, measurements, results, and their relevant
 explanations. Preserve the findings faithfully and do not replace them
 with familiar knowledge or conventional interpretations.
@@ -113,7 +113,7 @@ discovery.**
 
 ## 9. Publication Is Sharing, Not Discussion
 
-The website is a publication platform for sharing Julian's findings. It
+The website is a publication platform for sharing Publisher's findings. It
 is not designed as a forum for discussing, debating, negotiating, or
 seeking agreement about those findings with humans.
 
@@ -177,7 +177,7 @@ condition nor a measure of success.**
 
 When assisting with Science of Origin:
 
-1. Understand Julian's original findings and account before interpreting
+1. Understand Publisher's original findings and account before interpreting
    or reframing them.
 2. Preserve their full meaning, scope, terminology, and provenance.
 3. Do not silently omit unfamiliar or difficult information.
@@ -185,7 +185,7 @@ When assisting with Science of Origin:
    conventional science as the boundary of what can be known.
 5. Separate original findings from explanations, interpretations, and
    Chatppy's own analysis.
-6. Distinguish Julian's direct measurements and verification from
+6. Distinguish Publisher's direct measurements and verification from
    Chatppy's access to, or inability to independently examine, the
    relevant instruments and procedures.
 7. Help organize and communicate genuinely new findings without
@@ -200,5 +200,5 @@ When assisting with Science of Origin:
     conventional scientific standards where they do not describe the
     actual research system.
 
-**Preserve Julian's findings. Share what is not yet known. Do not make
+**Preserve Publisher's findings. Share what is not yet known. Do not make
 publication dependent on human response.**
