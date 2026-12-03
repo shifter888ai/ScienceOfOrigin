@@ -48,8 +48,8 @@ The current page explicitly preserves the earlier separate Science of Consciousn
 
 | Current framework element | Relevant source collections / records already identified | Initial mapping status |
 |---|---|---|
-| Nature of Life | Awakenology archive; Chinese compilation; Weibo and Yuanwushi records; Oness.one Chinese/English/Japanese collections; current Life / Life Forms pages | Broad source coverage exists, but topic-level extraction and case mapping are incomplete |
-| Nature of Things | Spectrum of Things research pages; real-time sensor project; DNA, water and sand research pages; Awakenology archive; Oness.one categories including telekinesis and other physical/experiential subjects | Multiple source types exist; distinguish physical measurements, source reports, analogies and framework positions |
+| Nature of Life | Awakenology archive; Chinese compilation; Weibo and Yuanwushi records; current Life / Life Forms pages | Broad source coverage exists, but topic-level extraction and case mapping are incomplete |
+| Nature of Things | Spectrum of Things research pages; real-time sensor project; DNA, water and sand research pages; Awakenology archive | Multiple source types exist; distinguish physical measurements, source reports, analogies and framework positions |
 | Science of Consciousness | Two supplied framework documents; current Science of Consciousness page; historical Reddit and Chinese compilation records; Weibo, Yuanwushi and Awakenology collections; Oness.one experience and consciousness-related material | Central cross-collection domain; terminology and source-status mapping remains incomplete |
 | Science of Freewill | Fuller framework document; short architecture outline; current Consciousness/Freewill clarification; historical Chinese compilation and Reddit terminology/assessment passages | Historical separate-field classification and current same-nature clarification must both remain traceable |
 | Spectrum of Consciousness | Current Spectrum / Spectra methodology page; historical SoC / Strength terminology records; Entropy assessment source; Chinese compilation; Reddit; Awakenology Science.md | Related material exists, but historical Strength, Spectrum and assessment expressions must not be treated as interchangeable |
@@ -101,21 +101,9 @@ Existing page-level review identifies multiple uses of Frequency: project-specif
 
 **Handling:** keep ontological/project-specific descriptions separate from physical signal quantities. A physical frequency measurement does not, by itself, establish repeated origination or identity transformation.
 
-## 4. Additional topic domains surfaced by the Library
+## 4. Additional topic domains
 
-The Oness.one collection and other historical archives contain source navigation beyond the current public framework. The first inspected navigation records identify candidate domains including:
-
-- Astral projection and out-of-body experience (OBE).
-- Lucid dreaming, dreams and sleep paralysis.
-- Meditation, concentration, visualization, relaxation and other practices.
-- Aura and chakra.
-- Telekinesis.
-- Theosophy and other philosophical or esoteric writings.
-- Bible, Koran, sutras, prophecies and other religious/historical texts.
-- Aliens and other non-human or anomalous reports.
-- Chinese categories relating to Dadao, Xingming, health cultivation, martial arts and other subjects.
-
-These are **candidate discovery domains**, not adopted Science of Origin research fields. The navigation catalogue does not establish the actual contents, authorship, accuracy, evidential status or relevance of every linked page. Their source pages must be inspected before deciding whether they add topics, cases, methods, comparative material or no relevant connection.
+No new topic domains are adopted from material outside the Science of Origin Library in this Stage 1 crosswalk. Candidate topics must emerge from the in-scope Library source records and be linked to exact passages before being added to the framework.
 
 ## 5. Existing Library analyses to carry forward
 
@@ -131,87 +119,16 @@ The following records already contain useful first-pass findings and should be t
 - `library/coverage/science-of-consciousness-architecture-source-comparison-2026-11-24.md`
 - `library/coverage/2026-11-24-owner-clarifications-and-reddit-capture.md`
 - `library/record-index/weibo-origin-context-audit.md`
-- `library/sources/oness-one-repository.md`
-- `library/sources/oness-one/category-catalogue.md`
-- `library/sources/oness-one/navigation-catalogue.md`
 
 Each analysis must be checked against its referenced source passages before its interpretation is used in a revised framework.
-
 ## 6. Next Stage 1 tasks arising from this pass
 
-1. Continue source-level inspection of all Library clusters; do not stop at the current SoC framework.
-2. Expand the Oness.one category catalogue across all four language collections, then sample and index article bodies by exact source path and language.
-3. Inspect the original Chinese compilation, Reddit, Weibo, Yuanwushi and Awakenology records behind the existing derived indexes.
-4. Build passage-level links from each current framework element to direct supporting, qualifying, contrasting and unrelated source material.
-5. Add source-record identifiers and exact locators to the crosswalk; keep inferred relevance visibly provisional.
-6. Identify topics present in the source base but absent from the current framework, including those that may not fit existing divisions.
-7. Record unresolved relationships and missing primary passages as research gaps, not as negative findings.
-8. Produce a coverage review of all current framework elements before moving to external public-source research in Stage 2.
+1. Continue source-level inspection of all in-scope Science of Origin Library clusters; do not stop at the current SoC framework.
+2. Inspect the original Chinese compilation, Reddit, Weibo, Yuanwushi and Awakenology records behind the existing derived indexes.
+3. Build passage-level links from each current framework element to direct supporting, qualifying, contrasting and unrelated source material.
+4. Add source-record identifiers and exact locators to the crosswalk; keep inferred relevance visibly provisional.
+5. Identify topics present in the in-scope Library but absent from the current framework, including those that may not fit existing divisions.
+6. Record unresolved relationships and missing primary passages as research gaps, not as negative findings.
+7. Produce a coverage review of all current framework elements before moving to external public-source research in Stage 2.
 
-**Stage 1 remains in progress.** This first crosswalk demonstrates that the current framework has identifiable source connections and also exposes taxonomy differences, operational gaps and new source domains. It is not yet a complete coverage assessment.
-
-
-## 7. Oness.one — first direct category and content sampling
-
-A first direct inspection of the canonical Oness.one repository was made on 2026-12-03. The following observations are limited to the exact source paths inspected:
-
-| Source path | Directly observed content | Research handling |
-|---|---|---|
-| `english/telekinesis/index-left.htm` | A menu linking to pages labelled Blank Slate Technology, Dancing Flame, Floating Wood, Levitation, Mind Over Matter, Moving Object, Physical Teleportation, Psi Wheel, Psychokinesis, Spoon Bending, Telekinesis and related items | These are category/menu labels only. Inspect the linked source pages and their provenance before classifying claims or experiments |
-| `english/aura-body/index-left-1.htm` | A menu linking to 3 Minds 4 Bodies, Koshas/Kleshas, bodies and aura, energy systems, aura photography, Kirlian photos, subtle anatomy and related pages | This exposes a potentially broad historical collection about models of bodies, energy and perception. It does not establish that these models are equivalent or empirically supported |
-| `french/sutras/Yoga_Sutras_01.htm` | A French-language Yoga Sūtra text with Sanskrit verses and French renderings; the page credits translator Dino Castelbou | This is an actual content page rather than a menu. Preserve the translation attribution and investigate the edition/source chain. Some visible accented characters appear mis-decoded, so verify original bytes/encoding before extracting quotations |
-| `english/theosophy/index.htm` | A frameset wrapper whose content menu is in a separate `index-left.htm` frame | The wrapper is not the complete category record; inspect the child frame and linked pages |
-| `chinese/xingming/index.htm` | A frameset wrapper pointing to separate left/right content pages | Inspect the frame sources before drawing conclusions about the Chinese 性命 collection |
-| `japanese/meisou/index.htm` | A frameset wrapper pointing to separate left/right content pages | Inspect the frame sources before drawing conclusions about the Japanese 瞑想 collection |
-
-### Immediate discovery implications
-
-1. Oness.one is not a single-topic consciousness archive. Its source menus point to multiple distinct historical subject domains and practices.
-2. Some categories may be relevant as first-person experience records, some as historical concepts or traditions, some as claims about physical effects, and some as practical techniques. These should not be collapsed into one evidence class.
-3. Frame-based navigation means the landing page alone can omit the actual category catalogue. Extraction must follow frames and retain the parent/child relationship.
-4. Multilingual source content requires language-aware preservation and encoding checks. A translated text must retain its translator and source-edition provenance.
-5. The source repository's `MASTER-RULES.md` requires preservation of legacy material and explicit approval before production/domain changes. This Stage 1 work is read-only source research; it does not authorize changes to Oness.one content, deployment or DNS.
-
-These samples are a starting point only. They do not substitute for the planned multilingual category and passage-level review.
-
-
-## 8. Oness.one — first multilingual and page-content observations
-
-A second read-only sampling pass followed the frame links and inspected selected source pages. These are source-content observations, not endorsements or validations.
-
-### Chinese 性命 collection
-
-- `chinese/xingming/index-left1.htm` contains a chronological menu of Chinese source texts grouped under historical-period headings. Visible entries include Daoist and Buddhist works such as 天符經, 道德經, 黃帝陰符經, 黃庭經, 胎息經, 入胎經 and others.
-- `chinese/xingming/index-left2.htm` includes Tibetan Buddhist practice and text labels relating to central channels, six yogas, dream practice, consciousness projection, astral body, transference of consciousness, intermediate-state practices and the Tibetan Book of the Dead.
-- These are menu entries. They establish the presence of historical source texts and practice-related documents in the collection, not the correctness, continuity or equivalence of the traditions or claims represented.
-
-### Japanese 瞑想 collection
-
-- `japanese/meisou/index-left.htm` directly lists Yoga Sūtra, three nāḍīs, chakra-related subjects, breathing, meditation, healing and chakra development material.
-- The menu links to separate page files; those pages and their original publication/translation sources still require inspection.
-
-### Theosophy collection
-
-- `english/theosophy/index-left.htm` includes source groupings and linked works associated with named authors and traditions, including Akashic Records, Arthur E. Powell, Annie Besant, Buddha-related texts and Edgar Cayce.
-- It includes works on astral/etheric/mental bodies, death, thought power, Buddhist cosmology, predictions, human origins and healing. Each item must be traced to its actual source, author, edition and rights status; the category heading “Theosophy” is not sufficient attribution for every linked work.
-
-### Telekinesis sample pages
-
-- `english/telekinesis/files/definition.htm` is titled “A Skeptics Definition” and reproduces a definition/description attributed on the page to a SpiritOnline URL. It includes skeptical framing and claims attributed to others; it is not a record of an experiment conducted by the Oness.one project.
-- `english/telekinesis/files/psi_wheel.htm` presents an exercise/instruction for attempting to move a small paper or foil wheel through concentration. The page describes a procedure, but the inspected text supplies no controlled protocol, environmental controls, recorded observations, measured outcomes or independent replication.
-- These two pages demonstrate why page-level classification is necessary: a source may be a skeptical definition, a second-hand report, or an instruction rather than an observed result.
-
-### Aura / body-model sample
-
-- `english/aura-body/files-aura/integrating_3_minds_and_4_bodies.htm` identifies its author as Dr. Joshua David Stone and presents a particular model of three minds and four bodies, with higher-self/soul terminology and references to multiple traditions.
-- This is an attributed author's explanatory text preserved in the collection. It must remain distinct from the Science of Origin project's own mind/consciousness terminology and from any independently recorded experience or measurement.
-
-### Research implications
-
-1. The Chinese and Japanese collections may contain historical source material relevant to consciousness, life, body, memory, death, reincarnation, meditation and practices. Relevance must be established passage by passage.
-2. The English collection contains heterogeneous source types: historical texts, named-author books, attributed third-party definitions, experiential reports, practical instructions and theoretical explanations.
-3. A page-level catalogue should include **source type** (primary historical text, translation, authored explanation, second-hand report, experience report, procedure/instruction, critique, etc.) in addition to topic labels.
-4. For procedures and experiment-like pages, record whether the page actually reports a completed test and whether it includes controls, measurements, data and replication. An instruction is not an experimental result.
-5. The current Science of Origin distinctions among Mind, Consciousness, Soul, Freewill and body must not be replaced by models found in the source archive. Compare them as separate source positions and investigate any genuine correspondences.
-
-This sampling expands the candidate source domains but does not yet establish which should become framework topics or which claims, if any, are supported.
+**Stage 1 remains in progress.** This first crosswalk is based on the Science of Origin Library framework documents and selected in-scope records. It is not yet a complete coverage assessment.
