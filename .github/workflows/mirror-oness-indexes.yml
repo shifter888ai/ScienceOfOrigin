@@ -35,7 +35,7 @@ jobs:
           mkdir -p library/sources/oness-one/generated
           rm -f library/sources/oness-one/generated/*
           cp -a Oness.one/indexes/generated/. library/sources/oness-one/generated/
-          printf '%s\n' '# Oness.one Generated Research Index' '' 'Mirrored from https://github.com/shifter888ai/Oness.one.' '' "Source revision: $(git -C /tmp/Oness.one rev-parse HEAD)" '' 'The canonical generated datasets live in the Oness.one repository; this directory is a synchronized research-library copy.' > library/sources/oness-one/generated/SOURCE-REVISION.md
+          printf '%s\n' '# Oness.one Generated Research Index' '' 'Mirrored from https://github.com/shifter888ai/Oness.one.' '' "Source revision: $(git -C Oness.one rev-parse HEAD)" '' 'The canonical generated datasets live in the Oness.one repository; this directory is a synchronized research-library copy.' > library/sources/oness-one/generated/SOURCE-REVISION.md
       - name: Commit mirrored indexes
         run: |
           git config user.name "github-actions[bot]"
@@ -45,5 +45,6 @@ jobs:
             echo "No mirror changes."
           else
             git commit -m "Mirror generated Oness.one research indexes"
+            git pull --rebase origin main
             git push
           fi
