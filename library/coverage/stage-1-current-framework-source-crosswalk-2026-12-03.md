@@ -173,3 +173,45 @@ A first direct inspection of the canonical Oness.one repository was made on 2026
 5. The source repository's `MASTER-RULES.md` requires preservation of legacy material and explicit approval before production/domain changes. This Stage 1 work is read-only source research; it does not authorize changes to Oness.one content, deployment or DNS.
 
 These samples are a starting point only. They do not substitute for the planned multilingual category and passage-level review.
+
+
+## 8. Oness.one — first multilingual and page-content observations
+
+A second read-only sampling pass followed the frame links and inspected selected source pages. These are source-content observations, not endorsements or validations.
+
+### Chinese 性命 collection
+
+- `chinese/xingming/index-left1.htm` contains a chronological menu of Chinese source texts grouped under historical-period headings. Visible entries include Daoist and Buddhist works such as 天符經, 道德經, 黃帝陰符經, 黃庭經, 胎息經, 入胎經 and others.
+- `chinese/xingming/index-left2.htm` includes Tibetan Buddhist practice and text labels relating to central channels, six yogas, dream practice, consciousness projection, astral body, transference of consciousness, intermediate-state practices and the Tibetan Book of the Dead.
+- These are menu entries. They establish the presence of historical source texts and practice-related documents in the collection, not the correctness, continuity or equivalence of the traditions or claims represented.
+
+### Japanese 瞑想 collection
+
+- `japanese/meisou/index-left.htm` directly lists Yoga Sūtra, three nāḍīs, chakra-related subjects, breathing, meditation, healing and chakra development material.
+- The menu links to separate page files; those pages and their original publication/translation sources still require inspection.
+
+### Theosophy collection
+
+- `english/theosophy/index-left.htm` includes source groupings and linked works associated with named authors and traditions, including Akashic Records, Arthur E. Powell, Annie Besant, Buddha-related texts and Edgar Cayce.
+- It includes works on astral/etheric/mental bodies, death, thought power, Buddhist cosmology, predictions, human origins and healing. Each item must be traced to its actual source, author, edition and rights status; the category heading “Theosophy” is not sufficient attribution for every linked work.
+
+### Telekinesis sample pages
+
+- `english/telekinesis/files/definition.htm` is titled “A Skeptics Definition” and reproduces a definition/description attributed on the page to a SpiritOnline URL. It includes skeptical framing and claims attributed to others; it is not a record of an experiment conducted by the Oness.one project.
+- `english/telekinesis/files/psi_wheel.htm` presents an exercise/instruction for attempting to move a small paper or foil wheel through concentration. The page describes a procedure, but the inspected text supplies no controlled protocol, environmental controls, recorded observations, measured outcomes or independent replication.
+- These two pages demonstrate why page-level classification is necessary: a source may be a skeptical definition, a second-hand report, or an instruction rather than an observed result.
+
+### Aura / body-model sample
+
+- `english/aura-body/files-aura/integrating_3_minds_and_4_bodies.htm` identifies its author as Dr. Joshua David Stone and presents a particular model of three minds and four bodies, with higher-self/soul terminology and references to multiple traditions.
+- This is an attributed author's explanatory text preserved in the collection. It must remain distinct from the Science of Origin project's own mind/consciousness terminology and from any independently recorded experience or measurement.
+
+### Research implications
+
+1. The Chinese and Japanese collections may contain historical source material relevant to consciousness, life, body, memory, death, reincarnation, meditation and practices. Relevance must be established passage by passage.
+2. The English collection contains heterogeneous source types: historical texts, named-author books, attributed third-party definitions, experiential reports, practical instructions and theoretical explanations.
+3. A page-level catalogue should include **source type** (primary historical text, translation, authored explanation, second-hand report, experience report, procedure/instruction, critique, etc.) in addition to topic labels.
+4. For procedures and experiment-like pages, record whether the page actually reports a completed test and whether it includes controls, measurements, data and replication. An instruction is not an experimental result.
+5. The current Science of Origin distinctions among Mind, Consciousness, Soul, Freewill and body must not be replaced by models found in the source archive. Compare them as separate source positions and investigate any genuine correspondences.
+
+This sampling expands the candidate source domains but does not yet establish which should become framework topics or which claims, if any, are supported.
