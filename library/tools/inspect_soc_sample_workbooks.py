@@ -92,6 +92,13 @@ def workbook_report(path: Path) -> dict:
                 "median": statistics.median(numeric_values),
             }
 
+        experiment_columns = []
+        for header_cell in ws[1]:
+            header = str(header_cell.value or "").strip()
+            if header.startswith("Experiment") or header.startswith("实验"):
+                count = sum(1 for row_num in range(2, ws.max_row + 1) if ws.cell(row_num, header_cell.column).value is not None)
+                experiment_columns.append({"header": header, "column": header_cell.column, "nonempty_data_count": count})
+
         report["sheets"].append({
             "name": ws.title,
             "state": ws.sheet_state,
@@ -105,6 +112,7 @@ def workbook_report(path: Path) -> dict:
             "first_column_labels": first_column_labels,
             "formula_count": len(formulas),
             "formulas": formulas,
+            "experiment_columns": experiment_columns,
             "numeric_summary": summary,
         })
 
@@ -117,11 +125,21 @@ def compare_workbooks(english: dict, chinese: dict) -> dict:
     comparison = {
         "sheet_count_matches": english.get("sheet_count") == chinese.get("sheet_count"),
         "sheet_comparisons": [],
+        "numeric_value_differences": [],
+        "numeric_value_difference_count": 0,
+        "experiment_totals_english": {},
+        "experiment_totals_chinese": {},
     }
 
-    for index, (eng, chn) in enumerate(zip(english.get("sheets", []), chinese.get("sheets", [])), start=1):
-        eng_formulas = {item["cell"]: item for item in eng["formulas"]}
-        chn_formulas = {item["cell"]: item for item in chn["formulas"]}
+    # Reopen the workbooks only to compare cell values; no source file is modified.
+    eng_wb = load_workbook(ENGLISH, data_only=True, read_only=False)
+    chn_wb = load_workbook(CHINESE, data_only=True, read_only=False)
+
+    for index, (eng_meta, chn_meta) in enumerate(zip(english.get("sheets", []), chinese.get("sheets", [])), start=1):
+        eng_ws = eng_wb.worksheets[index - 1]
+        chn_ws = chn_wb.worksheets[index - 1]
+        eng_formulas = {item["cell"]: item for item in eng_meta["formulas"]}
+        chn_formulas = {item["cell"]: item for item in chn_meta["formulas"]}
         formula_addresses_match = sorted(eng_formulas) == sorted(chn_formulas)
         formula_expression_differences = []
         for address in sorted(set(eng_formulas) & set(chn_formulas)):
@@ -132,21 +150,46 @@ def compare_workbooks(english: dict, chinese: dict) -> dict:
                     "chinese": chn_formulas[address]["formula"],
                 })
 
+        if index > 1:
+            for meta, totals_key in (
+                (eng_meta, "experiment_totals_english"),
+                (chn_meta, "experiment_totals_chinese"),
+            ):
+                for item in meta["experiment_columns"]:
+                    comparison[totals_key][item["header"]] = comparison[totals_key].get(item["header"], 0) + item["nonempty_data_count"]
+
+            max_row = min(eng_ws.max_row, chn_ws.max_row)
+            max_col = min(eng_ws.max_column, chn_ws.max_column)
+            for row in range(2, max_row + 1):
+                for col in range(2, max_col + 1):
+                    ev = eng_ws.cell(row, col).value
+                    cv = chn_ws.cell(row, col).value
+                    if is_number(ev) and is_number(cv) and not math.isclose(float(ev), float(cv), rel_tol=0, abs_tol=1e-9):
+                        comparison["numeric_value_difference_count"] += 1
+                        if len(comparison["numeric_value_differences"]) < 50:
+                            comparison["numeric_value_differences"].append({
+                                "sheet_index": index - 1,
+                                "cell": eng_ws.cell(row, col).coordinate,
+                                "english_value": ev,
+                                "chinese_value": cv,
+                            })
+
         comparison["sheet_comparisons"].append({
             "sheet_index": index,
-            "english_sheet": eng["name"],
-            "chinese_sheet": chn["name"],
-            "dimensions_match": (eng["max_row"], eng["max_column"]) == (chn["max_row"], chn["max_column"]),
-            "english_dimensions": [eng["max_row"], eng["max_column"]],
-            "chinese_dimensions": [chn["max_row"], chn["max_column"]],
+            "english_sheet": eng_meta["name"],
+            "chinese_sheet": chn_meta["name"],
+            "dimensions_match": (eng_meta["max_row"], eng_meta["max_column"]) == (chn_meta["max_row"], chn_meta["max_column"]),
+            "english_dimensions": [eng_meta["max_row"], eng_meta["max_column"]],
+            "chinese_dimensions": [chn_meta["max_row"], chn_meta["max_column"]],
             "formula_addresses_match": formula_addresses_match,
             "english_formulas": eng_formulas,
             "chinese_formulas": chn_formulas,
             "formula_expression_differences": formula_expression_differences,
         })
 
+    eng_wb.close()
+    chn_wb.close()
     return comparison
-
 
 def main() -> None:
     english = workbook_report(ENGLISH)
