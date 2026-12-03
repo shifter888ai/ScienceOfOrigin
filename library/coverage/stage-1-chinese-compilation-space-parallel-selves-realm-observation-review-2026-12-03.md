@@ -4,8 +4,8 @@
 **Stage:** 1 — Library-to-framework discovery  
 **Primary source:** `materials/元吾氏集录20210203.txt`  
 **Source Git blob SHA:** `051b2a12490cacf3dc96e24cb99858ececa6bff0`  
-**Directly inspected pages:** 214–218, 225–228, 231–250 and 256  
-**Source line ranges:** 5673–5896, 6057–6213, 6292–6740, 6796–7038, 7184–7281
+**Directly inspected pages:** 207–210, 214–218, 225–228, 231–250 and 256  
+**Source line ranges:** 5435–5582, 5673–5896, 6057–6213, 6292–6740, 6796–7038, 7184–7281
 
 ## 1. Purpose and evidence boundary
 
@@ -273,7 +273,73 @@ The article is dated by the author's note as published on 2008-08-08 without mod
 
 These are source claims about human history and development. The article does not provide external historical, biological or population data to support its percentages or timeline. Do not treat its claims about the proportion of people who attained the Dao in ancient, modern or future periods as measured population statistics.
 
-## 8. Candidate topics surfaced by this source cluster
+## 8. Pages 207–210 — “Individual and Collective Phenomenal Realms”
+
+### 8.1 Source's creation account
+
+Page 207 opens by saying that the source author's observations of unity with Origin describe Freewill / Spirit as spontaneously creating the scenes of all worlds through imagination / thought.
+
+The author distinguishes two broad kinds of created phenomenal realm:
+- `个体现象界` — Individual Reality;
+- `集体现象界` — Collective Reality.
+
+This distinction is the basis of the article's answer to why some out-of-body experiences feel like illusion while others feel stable or real.
+
+### 8.2 Individual phenomenal realm (“illusion”)
+
+The source describes an individual phenomenal realm as one created by a single individual, governed by that individual's will-program. When the individual's will changes, the realm changes. The source therefore describes it as relatively easy for the individual to alter or recreate and as unstable.
+
+The article gives three experiential procedures:
+1. **Small-space experiment:** enter an out-of-body state without visualization or a set purpose; the source reports a small surrounding space containing only the individual's spirit body and physical body, which expands when intention is applied.
+2. **Self-created realm:** enter with a subjective visualization or purpose; the source reports entering a world created by that individual's consciousness, with people and things that can be changed by intention.
+3. **Picture-world experiment:** enter a picture; the source reports that the subconscious automatically creates the pictured world and its figures as an immersive environment.
+
+These are the author's experiential experiments and interpretations. The source does not provide independent instrumentation, standardized controls or external replication.
+
+### 8.3 Collective phenomenal realm (“reality”)
+
+The source describes a collective phenomenal realm as created by multiple individuals through a collective will-program. Changing its shared program requires collective change; an individual's will alone generally cannot change the shared rules without the agreement of a majority.
+
+The article says:
+- collective participants create a collective consciousness / collective spirit;
+- participants exchange emotion, thought and social habits through this collective layer;
+- shared subconscious rules / protocols restrict what an individual can change alone;
+- more participants and more complex or rigorous shared rules make the collective realm stronger, more stable and harder to change;
+- the physical phenomenal realm is a typical stable collective phenomenal realm.
+
+The source also describes smaller collective phenomenal realms with fewer participants or simpler shared rules. These may be easier to change and appear less stable, leading the author to describe them as partly real and partly illusory.
+
+The source does not give a numerical threshold for the required majority in this article. Do not import a percentage from another source or context.
+
+### 8.4 Comparative experiments described
+
+For collective phenomenal realms, the source lists attempts to change:
+- the physical phenomenal realm;
+- a quasi-material realm;
+- the human collective spirit;
+- a parallel physical phenomenal realm.
+
+The author reports that changes were difficult, sometimes only partly successful and often subject to substantial time delays. These are source-reported observations; no independent measurement of the claimed changes or time delays is supplied.
+
+### 8.5 The source's distinction between apparent reality and ultimate truth
+
+Pages 208–209 state that both individual and collective phenomenal realms are `虚相` / Virtual Reality, not the ultimate essence / Truth. The author identifies the formless, unborn / undying Freewill / Spirit behind them as the ultimate truth within this source's account.
+
+The article's summary distinguishes:
+- stable, difficult-to-change worlds as collective phenomenal realms (“reality” in the experiential sense);
+- unstable, easily changed worlds as individual phenomenal realms or small collective phenomenal realms (“illusion” in the experiential sense).
+
+It then emphasizes that the physical phenomenal realm is also a collective phenomenal realm and therefore is not, in the author's account, the ultimate Truth.
+
+This is the author's metaphysical classification. The terms “reality”, “illusion”, “virtual reality” and “Truth” have source-specific meanings here and should not be silently replaced by their ordinary philosophical or computing definitions.
+
+### 8.6 Source disclaimer and Q&A context
+
+Page 209 repeats that the material is based on the author's personal practice, verification and observation and is personal experience for reference.
+
+The following Q&A pages include a response that the physical phenomenal realm is also a collective phenomenal realm, and another that changing a collective realm may require collective cooperation. These reinforce the article's distinction but remain Q&A statements within the compilation.
+
+## 9. Candidate topics surfaced by this source cluster
 
 These are Stage 1 candidates, not adopted top-level framework divisions.
 
@@ -289,14 +355,14 @@ These are Stage 1 candidates, not adopted top-level framework divisions.
 | Cross-dimensional same / near-frequency resonance | Page 228 | Frequency / Spectrum research | Source explicitly says “frequency” may not accurately describe it |
 | Observation bias and subconscious scene creation | Pages 234–237 | Research method; Awakenology | Needs operational measures and comparison procedures |
 | Pure observation and pure naturalness | Pages 235–237 | Research methodology | Percentage-like values are not calibrated in the source |
-| Individual vs collective phenomenal realms | Pages 234–237; referenced article not yet read | Observation and reality classification | Full source definition remains pending |
+| Individual vs collective phenomenal realms | Pages 207–210; referenced again on Pages 234–237 | Observation and reality classification | Source-defined distinction; empirical status and operational criteria remain open |
 | Memory location and brain coordination | Page 239 Q&A | Memory research; Nature of Life | Q&A statement; no independent validation or mechanism specification |
 | Realm classifications and ordering | Pages 245–249 | Nature of Things; Origin-to-manifestation structure | Multiple source-specific classification systems; boundaries described as arbitrary |
 | Realm vs layer distinction | Page 249 | Spectrum / space ontology | Source-specific descriptive distinction; requires broader comparison |
 | Sequential observation and cross-validation | Page 249 | Experimental / observational method | No full standardized protocol supplied |
 | Human materialization and historical change | Page 256 | Nature of Life | Historical and population claims lack supporting external data in this source |
 
-## 9. Relationship to the Science of Origin working definition
+## 10. Relationship to the Science of Origin working definition
 
 The current project working definition is:
 
@@ -310,7 +376,7 @@ However, the source's spiritual observation descriptions and its physical-space 
 
 A hybrid research scope allows both physical and spiritual approaches to be considered. It does not mean that every source description is already a validated physical or spiritual finding, or that one kind of evidence can automatically substitute for another.
 
-## 10. Provisional framework connections
+## 11. Provisional framework connections
 
 | Current research area | Source connection | Status |
 |---|---|---|
@@ -325,7 +391,7 @@ A hybrid research scope allows both physical and spiritual approaches to be cons
 | Awakenology | Breaking illusion, subconscious tendencies, objective observation | Direct methodological relevance |
 | Exincarnology | Reincarnation and source-described pre-birth memory / return to Origin | Related source context; no direct method-level mapping in this cluster |
 
-## 11. Questions for later research
+## 12. Questions for later research
 
 1. What is the complete original article `个体现象界与集体现象界`, and how does it define the two categories?
 2. Are the space-consciousness-flow observations recorded in the author's notebooks with dates, repeated trials, sketches or independent observers?
@@ -340,12 +406,12 @@ A hybrid research scope allows both physical and spiritual approaches to be cons
 11. What exactly is intended by the source's “cross-validation” through ordered realm travel, and what would count as a successful independent match?
 12. How do the source's descriptions compare with the current project's Zero-Origin records and the new hybrid Science of Origin definition?
 
-## 12. Provenance and limitations
+## 13. Provenance and limitations
 
 - The original Chinese compilation TXT was directly inspected at the page and line ranges stated at the top.
-- Pages 214–218, 225–228, 234–237, 245–250 and 256 contain original article text; intervening pages include dated Q&A and are treated as such.
+- Pages 207–210, 214–218, 225–228, 234–237, 245–250 and 256 contain original article text; intervening pages include dated Q&A and are treated as such.
 - Page 239's memory statement is a Q&A answer, not a standalone article.
-- The separate article `个体现象界与集体现象界` is referenced but has not yet been directly reviewed in this tranche.
+- The separate article `个体现象界与集体现象界` was directly reviewed at Pages 207–210 (source lines 5435–5582).
 - The underlying notebooks referred to in the parallel-self article are not included in the inspected passage.
 - English renderings are working translations / summaries; original Chinese terms remain authoritative for exact wording.
 - No external web research was conducted.
