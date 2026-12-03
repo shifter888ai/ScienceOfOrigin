@@ -11,3 +11,10 @@ At minimum, inspect the target page's subject, mood and overall color character;
 Functional charts, diagrams and data visualizations must remain accurate and readable. Do not sacrifice their informational purpose to decorative styling.
 
 If the principles cannot be followed without risking misleading research content, preserve research accuracy and explain the limitation.
+
+ 
+## Automatic discovery indexes — mandatory
+- Every site build must regenerate the browser Search index, the human-readable Research Sitemap, and the XML sitemap from the current root-level HTML pages.
+- Do not manually maintain page-by-page entries in generated indexes. Preserve existing curated Search keywords for already-indexed pages; automatically derive searchable metadata for new pages from their title, description and headings.
+- Any new root-level HTML page must become searchable and appear in the XML sitemap on the same build. If it is not already linked in the human-readable Research Sitemap, include it in the automatically generated “Other published pages” section.
+- Validate generated index coverage and avoid duplicate URLs before deployment.
