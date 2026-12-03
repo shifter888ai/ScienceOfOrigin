@@ -97,9 +97,9 @@ The revision notice is especially important provenance: preserve the change in t
 The 45-record 本源 context audit identifies several different forms of usage. Selected examples include:
 - Record 047, lines 146–147 (2011-07-17): `全部真相=本源+万物+两者关系。`
 - Record 106, lines 352–353 (2013-11-16): `本源=一个无限的思想。万物=思想的无限内容。`
-- Record 212, lines 708–709 (2018-02-21): `万物本源=万物本质。`
+- Record 212, lines 720–721 (2018-02-21): `万物本源=万物本质。`
 - Record 230, lines 802–806 (2018-04-12): the post states that Free Consciousness is the only real existence, Freewill Law the only real law, and `自由意识=万物本源`.
-- Record 384, lines 1422–1429 (2021-05-23): a longer explanation presents Origin as containing opposites and all things/events as a whole.
+- Record 384, lines 1406–1429 (2021-05-23): a longer explanation presents Origin as containing opposites and all things/events as a whole.
 - Record 569, lines 2270–2321 (2022-04-02): the post states `万物本源=万物本质=万物整体`, `本源=每一个存在的本质`, and `本源并不是一个实体`, then relates game rules to agreements among Free Consciousness.
 
 These are source formulations from different dates and contexts. Preserve their differences and historical sequence. Do not force them into one final definition or assume that each is a complete exposition of Origin.
