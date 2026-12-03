@@ -22,6 +22,16 @@ GitHub's repository API reported a size of 700,394 KB at inspection time. This i
 - Selected English category navigation catalogue: `library/sources/oness-one/category-catalogue.md` (first-stage; frame-aware navigation inspected for Astral Projection, OBE, Lucid Dreaming, Aura, and Telekinesis).
 
 
+
+## Generated structural datasets
+
+- [Generated index overview](oness-one/generated/README.md)
+- [Page catalogue](oness-one/generated/page-catalogue.csv)
+- [Complete extracted link inventory](oness-one/generated/link-inventory.csv)
+- [Parent-page media relationships](oness-one/generated/media-relationships.csv)
+- [Unresolved local targets for review](oness-one/generated/missing-local-targets.csv)
+- [Category navigation catalogue](oness-one/category-catalogue.md)
+
 ## Research handling
 
 - Preserve the original repository and Git history; do not alter legacy source content as part of indexing.
