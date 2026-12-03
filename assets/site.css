@@ -140,3 +140,11 @@ button.back-to-top,
   .research-visual { margin: 1.5rem auto; border-radius: 12px; }
   .research-visual figcaption { padding: 10px 12px; font-size: .84rem; }
 }
+
+/* Keep the uploaded double-slit image at its native pixel dimensions; shrink only when the viewport is narrower. */
+.research-visual img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
