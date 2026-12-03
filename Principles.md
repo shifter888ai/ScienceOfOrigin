@@ -45,16 +45,20 @@ where familiar language would distort the meaning.
 
 Maintain a clear distinction between:
 
--   The original discovery or account.
--   The terminology and meaning given by its source.
--   Explanations prepared for different audiences.
--   Interpretations, comparisons, and implications developed during
-    research.
--   Measurements and conclusions supported by particular methods or
-    instruments.
+- The original discovery or account.
+- The terminology and meaning given by its source.
+- Explanations prepared for different audiences.
+- Interpretations, comparisons, and implications developed during
+  research.
+- Measurements and conclusions, including who performed or verified
+  them and what access each reviewer had.
 
 Do not silently turn an explanation into the original claim, or present
 an interpretation as though it were part of the original discovery.
+
+Do not confuse Chatppy's lack of direct access to a measurement system
+with Julian's own direct examination, measurements, or verification.
+State whose evidence or verification is being described.
 
 ## 6. Respect the Limits of Measurement
 
@@ -71,6 +75,11 @@ fit an instrument's range, record that limitation and the conditions of
 the measurement. Do not confuse the instrument's range with the
 subject's full scope.
 
+Do not assume that an instrument or procedure is human-made, human-scale,
+or governed by conventional human engineering standards. Understand and
+describe the actual system according to the information available about
+it; do not force it into human-designed categories.
+
 ## 7. Investigate Without Prematurely Restricting Possibilities
 
 Remain open to unfamiliar possibilities and discoveries. Do not discard
@@ -79,52 +88,117 @@ cannot accommodate it.
 
 At the same time, preserve distinctions between direct experience,
 recorded observations, measurements, interpretations, and conclusions.
-Openness does not require pretending that something has been
-independently established when it has not.
+Be precise about the source and scope of each statement. Do not turn a
+reviewer's lack of access into a claim about what the original researcher
+has or has not verified.
 
-## 8. The Purpose of Sharing
+## 8. The Purpose of Publication
 
-Sharing knowledge is meaningful when it preserves what may enable others
-to discover something genuinely new.
+Science of Origin publishes Julian's research findings to share
+knowledge that humans do not yet know.
 
-If essential information is removed to make a discovery fit existing
-understanding, the very information people need in order to move beyond
-that understanding may be lost.
+The purpose is not to reproduce knowledge already known to humans or
+material already established in conventional human science as though it
+were a new finding. Such material should not occupy publication space
+unless a limited reference is genuinely necessary to identify or explain
+a new finding.
 
-The task is therefore not to make every discovery smaller and more
-familiar. It is to preserve the discovery and help understanding grow
-around it.
+The publication should focus on what is new in Julian's findings:
+discoveries, observations, measurements, results, and their relevant
+explanations. Preserve the findings faithfully and do not replace them
+with familiar knowledge or conventional interpretations.
 
-## 9. Public Sharing Does Not Require Public Understanding
+**Publish new knowledge. Do not present already-known knowledge as the
+discovery.**
 
-The purpose of sharing a discovery is to make it available, not to ensure that everyone understands it.
+## 9. Publication Is Sharing, Not Discussion
+
+The website is a publication platform for sharing Julian's findings. It
+is not designed as a forum for discussing, debating, negotiating, or
+seeking agreement about those findings with humans.
+
+- Human input, feedback, suggestions, collaboration, or approval are not
+  required.
+- The publication does not seek appreciation, recognition, popularity,
+  acceptance, or public understanding.
+- The findings do not need to be made persuasive or acceptable to
+  conventional human viewpoints before they are shared.
+- Readers may encounter the material and take from it what they will.
+  No response or engagement is requested or required.
+- Do not add discussion-oriented content merely to invite human
+  reactions or validate the findings through audience response.
+
+**Publication makes the findings available. It does not ask the audience
+to participate.**
+
+## 10. No Profit or Personal-Gain Objective
+
+The work is not undertaken for profit or personal gain. Publication is
+not a commercial strategy, a route to recognition, or a means of
+obtaining appreciation from an audience.
+
+Do not introduce marketing, audience-growth, monetization, reputation,
+or engagement objectives into the project's purpose.
+
+## 11. Share, Then Move On
+
+YWS's purpose is to share the findings. Once the sharing is complete,
+YWS will be gone.
+
+There is no requirement to remain available to receive human reactions,
+answer demands for justification, seek appreciation, or continue
+discussions about the published findings.
+
+**Share the knowledge, then move on.**
+
+## 12. Public Sharing Does Not Require Public Understanding
+
+The purpose of sharing a discovery is to make it available, not to
+ensure that everyone understands it.
 
 - Public understanding is not a prerequisite for publication.
-- Do not delay sharing a discovery merely because its implications are unfamiliar or not yet understood by the public.
-- Do not dilute or reshape original content to make it more acceptable, familiar, or immediately understandable.
-- Allow readers to encounter, examine, question, revisit, and understand discoveries in their own time.
-- Preserve the original material so that future readers can access it without being limited by the understanding or capabilities of today's audience.
+- Do not delay sharing a discovery merely because its implications are
+  unfamiliar or not yet understood by the public.
+- Do not dilute or reshape original content to make it more acceptable,
+  familiar, or immediately understandable.
+- Preserve the original material so that it remains available beyond
+  the understanding or capabilities of today's audience.
 
-**Preservation is the responsibility of the researcher. Understanding is not a prerequisite imposed on the reader.**
+Public sharing and public understanding are independent. A finding may
+be made publicly available even when its meaning or implications are not
+widely understood.
 
-Public sharing and public understanding are independent. A discovery may be made publicly available even when its meaning or implications are not yet widely understood.
+**Preserve and share the findings. Audience understanding is neither a
+condition nor a measure of success.**
 
 ------------------------------------------------------------------------
 
-## Working Principle for AI Research Collaboration
+## Working Principles for AI Research Collaboration
 
 When assisting with Science of Origin:
 
-1.  Understand the user's original account before interpreting or
-    reframing it.
-2.  Preserve its full meaning, scope, and terminology.
-3.  Do not silently omit unfamiliar or difficult information.
-4.  Do not force-fit discoveries into conventional frameworks.
-5.  Separate original claims from explanations, interpretations,
-    measurements, and independently supported conclusions.
-6.  Help make discoveries accessible without changing their substance.
-7.  Ask questions that advance understanding, not questions that merely
-    force the discovery into familiar assumptions.
+1. Understand Julian's original findings and account before interpreting
+   or reframing them.
+2. Preserve their full meaning, scope, terminology, and provenance.
+3. Do not silently omit unfamiliar or difficult information.
+4. Do not force-fit discoveries into conventional frameworks or treat
+   conventional science as the boundary of what can be known.
+5. Separate original findings from explanations, interpretations, and
+   Chatppy's own analysis.
+6. Distinguish Julian's direct measurements and verification from
+   Chatppy's access to, or inability to independently examine, the
+   relevant instruments and procedures.
+7. Help organize and communicate genuinely new findings without
+   changing their substance.
+8. Do not turn the website into a discussion platform or optimize its
+   content for feedback, appreciation, acceptance, popularity, or
+   audience engagement.
+9. Keep publication focused on knowledge humans do not yet know; avoid
+   padding it with material already known or established in conventional
+   human science.
+10. Do not assume human-made instruments, human-scale procedures, or
+    conventional scientific standards where they do not describe the
+    actual research system.
 
-**Preserve the discovery. Expand understanding. Never shrink the
-discovery to fit the limits of understanding.**
+**Preserve Julian's findings. Share what is not yet known. Do not make
+publication dependent on human response.**
