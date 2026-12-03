@@ -12,7 +12,7 @@
 The recovery check found:
 - the Stage 1 inventory count is stale relative to current `main`;
 - a 2019 workbook-inspection script exists, but its expected report and outputs are absent from the current branch;
-- image-only source pages remain explicitly pending visual review;
+- some page-level PDF visual checks remain optional follow-up work, not Stage 1 completion gates;
 - multiple Science of Consciousness framework arrangements remain distinct and unresolved;
 - December 3 anonymization commits modified files in two source TXT archives as well as derived indexes. Earlier versions remain accessible in public Git history.
 
