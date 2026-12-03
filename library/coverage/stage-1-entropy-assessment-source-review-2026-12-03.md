@@ -93,7 +93,7 @@ The source overview states that the scoring method is not wholly percentage-base
 
 The source also describes a 1–9 level scale for auxiliary-area assessment. It explains that some auxiliary points concern finer-grained concrete cases whose values differ, so a single number may not summarize them; an overall level is used to assess basic capability. The source gives an example, but does not provide a complete descriptor/rubric for every level.
 
-The body repeatedly displays values and comments under the labels `RR`, `88` and `JJ`. The inspected RTF does not formally define these labels. The labels must not be assumed to represent assessors, subjects, channels or measurement dimensions without source-owner confirmation.
+The body repeatedly displays values and comments for three test subjects: `RR`, `88` and `JJ`. The source contains 125 assessment blocks for each subject, for 375 blocks in total. The project lead has clarified that these labels identify test subjects, and that `88` refers to the project lead. They are not assessment variables, score labels, assessors or measurement channels. No further identity or biographical assumptions are made about `RR` or `JJ`.
 
 The values are heterogeneous: integers, decimals, ranges, approximate values and level expressions occur. One sub-indicator, `多维中的整体波动程度`, is explicitly marked `反向值`. Some individual point descriptions give local directional interpretations; other points explicitly state that there is no simple good/bad ranking and that suitability depends on purpose or context.
 
@@ -103,7 +103,7 @@ The source explicitly states that Areas 6–8 are laboratory testing areas. It s
 
 The existing Measurement Specification Gap Register distinguishes what v1.1 specifies, partially specifies and does not specify in the inspected document. The following gaps remain important to Stage 1:
 
-1. Formal meanings and roles of `RR`, `88` and `JJ`.
+1. Subject-specific provenance and test context for `RR`, `88` and `JJ`, where additional detail is needed to interpret comparisons across the three test subjects.
 2. Unit, scale, valid range and precision for each point and label.
 3. Meaning and operational treatment of the explicit `反向值` designation.
 4. Point-level rubrics, thresholds, anchors and local direction rules.
@@ -116,7 +116,7 @@ The existing Measurement Specification Gap Register distinguishes what v1.1 spec
 11. How laboratory results are paired with and compared to practical cases.
 12. Contextual recording, missing/inapplicable results, longitudinal comparisons and AI-workflow traceability.
 
-The source-owner clarification sheet is a questionnaire with response fields intentionally left blank. It is not itself evidence that the questions have been answered. If another owner-clarification record or source defines any of these items, that source must be located and cited before the gap is treated as resolved.
+The source-owner clarification sheet is a questionnaire with response fields intentionally left blank. The project lead has since clarified the test-subject labels: RR, 88 and JJ are the three test subjects, and 88 refers to the project lead. This resolves the earlier ambiguity about whether the labels identify subjects or measurement roles. The remaining open questions concern test context, scoring, units, aggregation, calibration and reproducibility.
 
 **Handling rule:** Do not normalize, compare or aggregate displayed values as though they share a verified common unit. Do not infer a conversion formula for reverse values, a universal higher-is-better direction, equal spacing between levels, or an overall composite formula.
 
@@ -144,10 +144,11 @@ The earlier source review explicitly recommends postponing detailed mapping to t
 - Laboratory assessment and practical performance are explicitly distinguished by the source.
 - The project has a substantial existing extraction and verification layer, including text-run transcription, point-level register, qualification register and measurement-specification gap register.
 - The source itself contains a difference between its singular overview reference to an auxiliary area and the multiple attached auxiliary sections visible in the TOC.
+- The 375 extracted assessment blocks are distributed across three test subjects: RR, 88 and JJ, with 125 blocks per subject; the project lead has clarified that 88 refers to them.
 - The current extracted TOC/body title mismatch is retained without correction.
 
 ### Questions to carry forward
-- What does the source owner define `RR`, `88` and `JJ` to mean?
+- What additional test-context or provenance details are needed to interpret the three subjects' assessment records consistently?
 - What is the exact measurement construct represented by “entropy” in each area?
 - How do the nine areas relate to the framework's definition of Entropy of Consciousness?
 - Are all nine areas part of one assessment construct, or are some distinct subdomains and test environments within the larger system?
