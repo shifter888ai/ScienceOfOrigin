@@ -24,17 +24,17 @@ jobs:
         with:
           repository: shifter888ai/Oness.one
           ref: main
-          path: /tmp/Oness.one
+          path: Oness.one
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
       - name: Build source indexes from canonical Oness.one repository
-        run: python /tmp/Oness.one/.github/scripts/build-source-index.py
+        run: python Oness.one/.github/scripts/build-source-index.py
       - name: Mirror generated datasets into research library
         run: |
           mkdir -p library/sources/oness-one/generated
           rm -f library/sources/oness-one/generated/*
-          cp -a /tmp/Oness.one/indexes/generated/. library/sources/oness-one/generated/
+          cp -a Oness.one/indexes/generated/. library/sources/oness-one/generated/
           printf '%s\n' '# Oness.one Generated Research Index' '' 'Mirrored from https://github.com/shifter888ai/Oness.one.' '' "Source revision: $(git -C /tmp/Oness.one rev-parse HEAD)" '' 'The canonical generated datasets live in the Oness.one repository; this directory is a synchronized research-library copy.' > library/sources/oness-one/generated/SOURCE-REVISION.md
       - name: Commit mirrored indexes
         run: |
