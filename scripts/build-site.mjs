@@ -222,6 +222,12 @@ async function generateDiscoveryIndexes(pages) {
   await writeFile(path.join(outputDir, 'sitemap.xml'), xml, 'utf8');
 
   let humanSitemap = await readFile(path.join(root, 'sitemap.html'), 'utf8');
+  const livePages = new Set(pages);
+  // Remove curated sitemap list items whose local HTML targets no longer exist.
+  humanSitemap = humanSitemap.replace(/<li\b[^>]*>[\s\S]*?<\/li>/gi, item => {
+    const links = [...item.matchAll(/href=["']([^"'#?]+\.html)(?:[?#][^"']*)?["']/gi)].map(match => match[1]);
+    return links.some(target => !target.includes('/') && !livePages.has(target)) ? '' : item;
+  });
   const linked = new Set([...humanSitemap.matchAll(/href=["']([^"'#?]+\.html)(?:[?#][^"']*)?["']/gi)].map(match => match[1]));
   const unlisted = pageRecords.filter(page => !linked.has(page.url) && page.url !== 'sitemap.html');
   const additional = unlisted.length
