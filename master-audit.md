@@ -29,7 +29,7 @@
 **Purpose:** Rebuild the research framework and website structure from the complete available research base, while allowing new source material and discoveries to expand or change the framework. The current framework and site structure are working arrangements, not limits on discovery.
 
 1. **Library-to-framework discovery**
-   - Inventory and classify the complete available Library and all registered project source materials.
+   - Inventory and classify the in-scope Science of Origin Library materials. Exclude Oness.one registration/catalogue files and Oness.one source content from Stage 1.
    - Trace summaries, extracts, indexes, terminology, cases, claims, observations, measurements and analyses back to their original sources.
    - Identify existing topics, concepts, relationships, gaps, conflicts, under-examined material and possible new topics.
    - Preserve source versions, provenance, original wording and historical differences; do not silently reconcile them.

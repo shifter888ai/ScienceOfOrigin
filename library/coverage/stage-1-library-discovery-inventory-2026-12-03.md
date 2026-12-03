@@ -28,9 +28,7 @@ The complete recursive Git tree response was not truncated.
 | `library/record-index/` | 42 | Post, page, comment, terminology, media and source-record navigation indexes |
 | `library/derived/` | 3 | OCR and other derived extraction outputs |
 | `library/external-sources/` | 3 | External-source capture protocol and intake |
-| `library/sources/` | 1 | Oness.one source registration |
-| `library/sources/oness-one/` | 8 | Oness.one source and navigation catalogues |
-| `library/sources/oness-one/generated/` | 6 | Generated structural catalogues and relationship datasets |
+| `library/sources/` and its subdirectories | 15 | Oness.one registration/catalogue files; excluded from Stage 1 scope |
 
 The Library is not one homogeneous source collection. It contains original-source registrations, preservation and capture records, derived indexes, terminology inventories, measurement transcriptions, analyses and governance documents. These layers must remain distinct and linked.
 
@@ -44,18 +42,7 @@ The Library is not one homogeneous source collection. It contains original-sourc
 - The collection includes historical Awakenology articles and supporting files. It must be reviewed as a source collection, not treated as a set of independently verified claims.
 - Full semantic classification and page-to-framework mapping remain to be done.
 
-### 2.2 Oness.one historical repository
-
-- Canonical repository: https://github.com/shifter888ai/Oness.one
-- Registered pinned manifest baseline: `301402933bb35a95fb4791622870dc5e4cc2b170`.
-- Original baseline inventory: 10,902 file blobs, 11,381 tree entries and 940,031,821 bytes; current indexed revision adds five language/shared manifest files.
-- 7,261 HTML/HTM pages are structurally catalogued. The Library also contains extracted link and media relationships and unresolved local-target records.
-- Language/area counts at the registered baseline: Chinese 7,718 files; English 2,940; Japanese 211; French 10; shared images 10; repository governance/site files 13.
-- The current visible navigation includes Astral Projection, OBE, Lucid Dreaming, Aura/Chakra, Telekinesis, Theosophy, Prophecies, Bible, Koran, Aliens and other English categories; Chinese navigation includes Dadao, Xingming, Yangsheng, Kungfu, novels, Western and other categories; Japanese and French collections have their own navigation.
-- These are source navigation labels, not validated semantic classifications or findings. The selected English category catalogue is only a first-stage sample. Full page-level semantic review, passage extraction, image/media review, external-resource checking and rights/privacy review remain open.
-- The owner-provided context describes this as a historical collection created approximately 20 years ago. That is recorded as owner context, not independently verified dating of every item.
-
-### 2.3 Reddit archives
+### 2.2 Excluded source registration records\n\n- The Library contains 15 registration/catalogue files relating to Oness.one. They are counted in the structural inventory above but are explicitly **out of scope** for this Stage 1 review.\n- Do not inspect, sample, classify, map or use Oness.one content to expand the Science of Origin framework during this workstream.\n\n### 2.3 Reddit archives
 
 - `materials/reddit-english-all.txt` and `materials/reddit-english-qa.txt` are owner-confirmed complete for their defined supplied TXT archive scopes.
 - The Library contains post, comment, Q&A, author-marker, terminology-candidate and overlap/reconciliation indexes.
@@ -109,7 +96,6 @@ The 127 Library files include several substantial derived layers that must be tr
 - **Reddit / Weibo / Chinese compilation:** source-specific record indexes, overlap reconciliations, topic candidates, author markers and media locators.
 - **Yuanwushi:** crawl records, page counts, attachment discovery and recovery-candidate tracking.
 - **Awakenology:** repository snapshot, route inventories, domain discovery and source/page mapping records.
-- **Oness.one:** recursive manifests, page catalogue, link inventory, media relationships, missing-local-target catalogue and selected navigation samples.
 - **Research governance:** source register, schema, source intake/capture protocol, completeness dashboard, integrity manifests and maintenance rules.
 
 A derived index may suggest a relationship or candidate topic. It does not establish the correctness of the classification, the claim, or the relationship.
@@ -135,10 +121,8 @@ These broad groupings are provisional. Each needs source-level inspection and fi
 
 ## 5. Important scope and evidence boundaries
 
-- The repository's 127 Library files are not 127 original sources. Many are indexes, analyses, registers or governance records.
+- The repository contains 127 Library files. Of these, 15 Oness.one registration/catalogue files are excluded from Stage 1, leaving 112 in-scope Library files. The 112 in-scope files are not 112 original sources; many are indexes, analyses, registers or governance records.
 - The repository's 1,014 tracked blobs include technical website files and the physical Awakenology archive; not every file is a research claim.
-- Oness.one's 10,902-file baseline is an inventory of a separate canonical repository, not 10,902 files physically copied into the Science of Origin repository.
-- The Oness.one page and link catalogues are structural extraction. They do not establish the semantic content or validity of all pages.
 - The Yuanwushi capture has documented gaps. The seven 404 items remain unavailable/unverified.
 - Owner-confirmed completeness applies only to the specific supplied source scopes stated in the relevant records.
 - Public availability does not automatically grant republication rights. Rights, privacy, attribution and access review remain necessary.
@@ -151,7 +135,7 @@ These broad groupings are provisional. Each needs source-level inspection and fi
 - [x] Retrieve the current recursive repository tree and establish the 127-file Library inventory baseline.
 - [x] Review the current completion dashboard and initial source inventory.
 - [x] Identify the major registered source collections and their explicit completeness/limitation statements.
-- [x] Register the newly indexed Oness.one collection as a major additional source domain in this discovery baseline.
+- [x] Exclude the 15 Oness.one registration/catalogue files from Stage 1 analysis; they remain counted only in the full Library file inventory.
 - [ ] Inspect all remaining Library documents and source clusters at content level; identify source overlaps and missing provenance links.
 - [ ] Inspect the original source collections through representative and then systematic passage-level review, not only through derivative indexes.
 - [ ] Build a source-to-topic matrix linking source IDs and exact locators to concepts, cases, claims, observations, measurements, interpretations and unresolved questions.
@@ -162,6 +146,6 @@ These broad groupings are provisional. Each needs source-level inspection and fi
 
 ## 7. Next execution focus
 
-The next pass should begin with the **Oness.one semantic discovery workstream**, because it is a newly registered, multilingual collection of 7,261 HTML/HTM pages whose current inventory is mainly structural. Inspect language/category navigation beyond the small English sample, then develop reviewable content sampling and passage-level indexing that preserves original paths, language, page identity, linked media and source context. In parallel, continue mapping the existing SoC, Awakenology, Yuanwushi, Reddit, Weibo, Chinese compilation and Entropy materials to their exact source records.
+The next pass should continue with the **in-scope Science of Origin Library materials**: examine the original SoC framework uploads, Entropy assessment source and registers, Freedomality / actualization source records, Awakenology archive, Chinese compilation, Reddit, Weibo and Yuanwushi materials. Trace every derived index or analysis to its original source records and exact locators. Do not include Oness.one in this Stage 1 workstream.
 
 **Stage 1 remains open until the available Library materials have been examined sufficiently to establish a traceable source-to-framework coverage picture and to identify what remains unknown.**
