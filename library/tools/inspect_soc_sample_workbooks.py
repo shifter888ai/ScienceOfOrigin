@@ -92,6 +92,18 @@ def workbook_report(path: Path) -> dict:
                 "median": statistics.median(numeric_values),
             }
 
+        scored_rows_experiment01 = []
+        unscored_rows_experiment01 = []
+        for row_num in range(2, ws.max_row + 1):
+            label = ws.cell(row_num, 1).value
+            if label is None:
+                continue
+            entry = {"row": row_num, "label": str(label).strip()[:120]}
+            if ws.cell(row_num, 2).value is None:
+                unscored_rows_experiment01.append(entry)
+            else:
+                scored_rows_experiment01.append(entry)
+
         experiment_columns = []
         for header_cell in ws[1]:
             header = str(header_cell.value or "").strip()
@@ -110,6 +122,8 @@ def workbook_report(path: Path) -> dict:
             "freeze_panes": str(ws.freeze_panes) if ws.freeze_panes else None,
             "header_labels": header_labels,
             "first_column_labels": first_column_labels,
+            "scored_rows_experiment01": scored_rows_experiment01,
+            "unscored_rows_experiment01": unscored_rows_experiment01,
             "formula_count": len(formulas),
             "formulas": formulas,
             "experiment_columns": experiment_columns,
