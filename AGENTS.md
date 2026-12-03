@@ -18,3 +18,9 @@ If the principles cannot be followed without risking misleading research content
 - Do not manually maintain page-by-page entries in generated indexes. Preserve existing curated Search keywords for already-indexed pages; automatically derive searchable metadata for new pages from their title, description and headings.
 - Any new root-level HTML page must become searchable and appear in the XML sitemap on the same build. If it is not already linked in the human-readable Research Sitemap, include it in the automatically generated “Other published pages” section.
 - Validate generated index coverage and avoid duplicate URLs before deployment.
+
+## Master Audit — mandatory
+- At the beginning of every project execution, read **[master-audit.md](master-audit.md)** before substantive work. Treat it as the compact keypoint reference for project continuity.
+- Then consult the relevant detailed source files, prior decisions, and current repository state; the Master Audit is not a substitute for source verification.
+- Before reporting completion, run the applicable completion audit in master-audit.md and verify the actual result.
+- Keep master-audit.md concise. Update it only for durable keypoint changes; keep detailed evidence and explanations in their appropriate source records.
