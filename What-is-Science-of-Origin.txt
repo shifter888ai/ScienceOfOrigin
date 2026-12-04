@@ -97,3 +97,5 @@ if freewill_acts:
     imagine()
 else:
     idle()
+Infinity need not be all-knowing to be infinite.
+Religious claims, philosophical definitions, and scientific knowledge are to be challenged by freewil.
