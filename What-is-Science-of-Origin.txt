@@ -77,3 +77,23 @@ An existence is an originated,
 May be perceived by another originated.
 Without perception,
 Existence is not defined.
+
+All-mighty, omnipotence and omnipresence are true,
+All-known and omniscience are not.
+Infinity can be all-mighty,
+But cannot be all-known.
+
+Unlimited is not all-known.
+All-known is not unlimited.
+If all-known,
+Then no exploration.
+
+if all_known:
+    exploration = False
+else:
+    exploration = True
+
+if freewill_acts:
+    imagine()
+else:
+    idle()
