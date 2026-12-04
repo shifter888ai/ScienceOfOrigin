@@ -34,10 +34,9 @@ Divided is not.
 
 ## The Fundamental Science of Origin
 
-Science of Origin is a hybrid science, 
+Science of Origin is a hybrid science,  
 Not conventional science.
-
-Philosophy and Science is the whole.  
+Philosophy and Science is the whole.
 Divided is not.
 
 ## Spiritual and Physical Science
