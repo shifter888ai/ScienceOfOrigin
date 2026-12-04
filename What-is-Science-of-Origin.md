@@ -38,3 +38,10 @@ Science of Origin is a hybrid science, not conventional science.
 
 Philosophy and Science is the whole.  
 Divided is not.
+
+## Spiritual and Physical Science
+
+Spiritual science is Origin,  
+Physical science is originated,  
+Together is the whole truth,  
+Divided is not.
