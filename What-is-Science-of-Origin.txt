@@ -110,3 +110,8 @@ Level of interaction:
 Perception >> observation.
 Interaction >> participation.
 Participation >> alteration.
+
+Basic and fundamental:
+
+Level of wording:
+Description and definition.
