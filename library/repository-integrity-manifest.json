@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-03T14:03:11.878843+00:00",
+  "generated_utc": "2026-12-05T11:42:41.002985+00:00",
   "scope": "Tracked tree entries at selected branch tips; generated integrity report/manifest paths are excluded to avoid self-reference; not unreachable Git history or external LFS payloads.",
   "refs": [
     {
       "ref": "main",
-      "commit": "ea8bfc9bfd60924b9c90dc807168d5a42dff2c37",
-      "tracked_blobs": 1064,
-      "tracked_blob_bytes": 158668631,
+      "commit": "5240d0fb89d6b229ac8192490f74264e88643851",
+      "tracked_blobs": 1069,
+      "tracked_blob_bytes": 158707165,
       "non_blob_entries": 0,
       "lfs_pointer_blobs": 0
     },
@@ -20,8 +20,8 @@
       "lfs_pointer_blobs": 0
     }
   ],
-  "unique_git_blobs_hashed": 1729,
-  "unique_git_blob_bytes": 468635573,
+  "unique_git_blobs_hashed": 1741,
+  "unique_git_blob_bytes": 473658513,
   "files": [
     {
       "ref": "main",
@@ -82,11 +82,11 @@
       "ref": "main",
       "path": ".github/workflows/source-format-review.yml",
       "mode": "100644",
-      "git_blob_sha1": "506ebc79eac927e0c2d44b96e3a34e5cc56a2a90",
-      "bytes": 1790,
+      "git_blob_sha1": "3d15e51262cd86fb6d7053f8a4bd5265dfc49bf4",
+      "bytes": 2087,
       "object_type": "blob",
-      "git_blob_sha1_verified": "506ebc79eac927e0c2d44b96e3a34e5cc56a2a90",
-      "sha256": "fce3740128411d2805e07558a96a759b0974a9e5633c209c07696bd8467759cb",
+      "git_blob_sha1_verified": "3d15e51262cd86fb6d7053f8a4bd5265dfc49bf4",
+      "sha256": "13f010dd360b81b16c398e42e89c6438073f214f8c2dfdac2349f2605462c74f",
       "git_lfs_pointer": false
     },
     {
@@ -214,11 +214,11 @@
       "ref": "main",
       "path": "Principles.md",
       "mode": "100644",
-      "git_blob_sha1": "589aa1e6433812c4313353fc9027f82995be3e2f",
-      "bytes": 5659,
+      "git_blob_sha1": "42ca860d3b9ed77a3474c6b473e981b94429aacf",
+      "bytes": 8630,
       "object_type": "blob",
-      "git_blob_sha1_verified": "589aa1e6433812c4313353fc9027f82995be3e2f",
-      "sha256": "c15f9fd53b5b838998f6bbf269e9875e662424aad7ec434105aa8648cf150e0e",
+      "git_blob_sha1_verified": "42ca860d3b9ed77a3474c6b473e981b94429aacf",
+      "sha256": "51c0fd5ae9bf18708e9f918ef04d4249edd725455258450f5fb673314a69636a",
       "git_lfs_pointer": false
     },
     {
@@ -318,6 +318,17 @@
       "object_type": "blob",
       "git_blob_sha1_verified": "3bf7b5b07d4bd0e68617a38c3a6feb070b7f3bd2",
       "sha256": "4230aecb0fdab572a5871c442b9747e0497ebc8e81802593d2cb1083cf4d4be7",
+      "git_lfs_pointer": false
+    },
+    {
+      "ref": "main",
+      "path": "What-is-Science-of-Origin.txt",
+      "mode": "100644",
+      "git_blob_sha1": "72a9e27f2384afaf0c3e1e4e191db2a129c8b8d0",
+      "bytes": 2471,
+      "object_type": "blob",
+      "git_blob_sha1_verified": "72a9e27f2384afaf0c3e1e4e191db2a129c8b8d0",
+      "sha256": "658ade78c9f16cd5a9aa79fe9d23645c8a29f2f55a4ea6846bd434fc018cf412",
       "git_lfs_pointer": false
     },
     {
@@ -1259,11 +1270,11 @@
       "ref": "main",
       "path": "freedom-depends-on-nothing.html",
       "mode": "100644",
-      "git_blob_sha1": "3dc675ccb625526102b31908d3322d1f3bcc5be4",
-      "bytes": 6486,
+      "git_blob_sha1": "0c35e2fd8d8730d52eecb0ab1e3efca2b72e242b",
+      "bytes": 6501,
       "object_type": "blob",
-      "git_blob_sha1_verified": "3dc675ccb625526102b31908d3322d1f3bcc5be4",
-      "sha256": "4e04778f4285e8457006eb69adbeb5a638dafdd391fbd42ba9d2a62b4b91118b",
+      "git_blob_sha1_verified": "0c35e2fd8d8730d52eecb0ab1e3efca2b72e242b",
+      "sha256": "2a3d9044959be93be4d114db4cd341dc6348f5d86e1b0baf302ff1b8a1ce093e",
       "git_lfs_pointer": false
     },
     {
@@ -2357,6 +2368,17 @@
     },
     {
       "ref": "main",
+      "path": "library/coverage/stage-1-historical-soc-nine-area-bilingual-crosswalk-synthesis-2026-12-04.md",
+      "mode": "100644",
+      "git_blob_sha1": "18d97454cef9ce580301a8657e82d906a849a633",
+      "bytes": 15251,
+      "object_type": "blob",
+      "git_blob_sha1_verified": "18d97454cef9ce580301a8657e82d906a849a633",
+      "sha256": "f6e694ce3c8e949a804d32e6e16fa4a15a06b331a8328a482c9af05bbf3b816d",
+      "git_lfs_pointer": false
+    },
+    {
+      "ref": "main",
       "path": "library/coverage/stage-1-initial-soc-concept-register-and-source-comparison-2026-12-03.md",
       "mode": "100644",
       "git_blob_sha1": "bc20027a4ec859d245e9f749b4d6e9a904a83b0d",
@@ -2375,6 +2397,17 @@
       "object_type": "blob",
       "git_blob_sha1_verified": "05b34062e4f8cff67c6ea824322ff505c4b92092",
       "sha256": "59c763c760f66a3db14299a87b088fe79ba9a3eaeb51275f4965bf8c11fc5f32",
+      "git_lfs_pointer": false
+    },
+    {
+      "ref": "main",
+      "path": "library/coverage/stage-1-preincarnation-birth-memory-source-review-2026-12-03.md",
+      "mode": "100644",
+      "git_blob_sha1": "fe0268ad05b36606e7bff85779502021192d4f6f",
+      "bytes": 11354,
+      "object_type": "blob",
+      "git_blob_sha1_verified": "fe0268ad05b36606e7bff85779502021192d4f6f",
+      "sha256": "b49dd504439e8efb47ca55205f0c442afb2b3eb8df02539488ce413bb510f09a",
       "git_lfs_pointer": false
     },
     {
@@ -2573,6 +2606,17 @@
       "object_type": "blob",
       "git_blob_sha1_verified": "c542c4e7656b5e85cf0dea11878806645c556c64",
       "sha256": "9c25bd7c67a9786d7d098f72f53f5ac15404b55d8a7801e2ed53e6f513e9dcc9",
+      "git_lfs_pointer": false
+    },
+    {
+      "ref": "main",
+      "path": "library/coverage/yuanwushi-snapshot-coverage-integrity-2026-12-02.md",
+      "mode": "100644",
+      "git_blob_sha1": "d35908b1df2f9abbe97a2c81518bb4e77490859e",
+      "bytes": 5745,
+      "object_type": "blob",
+      "git_blob_sha1_verified": "d35908b1df2f9abbe97a2c81518bb4e77490859e",
+      "sha256": "56756c3525964d14484cdc9344050fb64e0561eab06a043ad5fe4227be67101b",
       "git_lfs_pointer": false
     },
     {
@@ -2777,11 +2821,11 @@
       "ref": "main",
       "path": "library/record-index/chinese-compilation-page-index.csv",
       "mode": "100644",
-      "git_blob_sha1": "cb9d2df360f55c5153df7870ac6d03e561f3ce58",
-      "bytes": 326413,
+      "git_blob_sha1": "87648ca5ff31c8a7c99d93897c553f38206d6820",
+      "bytes": 326402,
       "object_type": "blob",
-      "git_blob_sha1_verified": "cb9d2df360f55c5153df7870ac6d03e561f3ce58",
-      "sha256": "d3672cd412908840d3956c0d17541f275089bcc9a487830ddb38b9c3e2939d04",
+      "git_blob_sha1_verified": "87648ca5ff31c8a7c99d93897c553f38206d6820",
+      "sha256": "d9bcd8fd5916b04fa615e7131039f3a7100ed312df12eb0cbf121785285b732e",
       "git_lfs_pointer": false
     },
     {
@@ -2909,11 +2953,11 @@
       "ref": "main",
       "path": "library/record-index/reddit-english-all-post-index.csv",
       "mode": "100644",
-      "git_blob_sha1": "c74a7dd697f862dc32b5e8b880c95577a5573ea3",
-      "bytes": 158107,
+      "git_blob_sha1": "f51f86a246ea99889f784a4101a0cb55795c2bf5",
+      "bytes": 158097,
       "object_type": "blob",
-      "git_blob_sha1_verified": "c74a7dd697f862dc32b5e8b880c95577a5573ea3",
-      "sha256": "60bbb268b665f1897c37abd62148a04db6f4002df71bd8834fdd48c4674a1eb8",
+      "git_blob_sha1_verified": "f51f86a246ea99889f784a4101a0cb55795c2bf5",
+      "sha256": "f190d7e6e7065aea765023b644c215213ce01f386c88351f64fef4fafddd25a6",
       "git_lfs_pointer": false
     },
     {
@@ -3404,11 +3448,11 @@
       "ref": "main",
       "path": "master-audit.md",
       "mode": "100644",
-      "git_blob_sha1": "5e26b4a251c56c0ed9e07d387bf6e58299584d7c",
-      "bytes": 13806,
+      "git_blob_sha1": "ebae064e05233c3275977d4c75413fa10a44cca7",
+      "bytes": 15635,
       "object_type": "blob",
-      "git_blob_sha1_verified": "5e26b4a251c56c0ed9e07d387bf6e58299584d7c",
-      "sha256": "6ca4bfd010730e71568985fffe559817e522f8a667e04f8a12762f1374d6d68d",
+      "git_blob_sha1_verified": "ebae064e05233c3275977d4c75413fa10a44cca7",
+      "sha256": "cd0d2b859d34da78050b0f28a2d210099255b41cf7d896e83faf47885f4bf102",
       "git_lfs_pointer": false
     },
     {
@@ -10565,11 +10609,11 @@
       "ref": "main",
       "path": "materials/reddit-english-all.txt",
       "mode": "100644",
-      "git_blob_sha1": "0452d11a39654864572c0d563667765b5c96da3c",
-      "bytes": 1666537,
+      "git_blob_sha1": "01550347d133e28c234a65d94da54614d142d284",
+      "bytes": 1647895,
       "object_type": "blob",
-      "git_blob_sha1_verified": "0452d11a39654864572c0d563667765b5c96da3c",
-      "sha256": "22a567b7fe4fa39ad960b26472c9ca5887a8879610252b34d74a0ca971d5fa47",
+      "git_blob_sha1_verified": "01550347d133e28c234a65d94da54614d142d284",
+      "sha256": "830c9236bbe983abb0d22897250e4af4e2ac86f74b6a438d241e66a14c42b25c",
       "git_lfs_pointer": false
     },
     {
@@ -10675,11 +10719,11 @@
       "ref": "main",
       "path": "materials/元吾氏集录20210203.txt",
       "mode": "100644",
-      "git_blob_sha1": "051b2a12490cacf3dc96e24cb99858ececa6bff0",
-      "bytes": 2819414,
+      "git_blob_sha1": "cf275fe9bb0135f59d9716ba767d9cd5fc87e364",
+      "bytes": 2819381,
       "object_type": "blob",
-      "git_blob_sha1_verified": "051b2a12490cacf3dc96e24cb99858ececa6bff0",
-      "sha256": "b3cabe53a486eec0cc29b113cf3e12b7871c8aba5d0b135405907b5ed36011c2",
+      "git_blob_sha1_verified": "cf275fe9bb0135f59d9716ba767d9cd5fc87e364",
+      "sha256": "e69ef77b9af6a93bf1fc283a958396f6195b10ae244a8acad9d1ba0f9411776a",
       "git_lfs_pointer": false
     },
     {
@@ -11214,11 +11258,11 @@
       "ref": "main",
       "path": "search-index.json",
       "mode": "100644",
-      "git_blob_sha1": "7ee73971620a9c74874f4c54bc33dd695040ce53",
-      "bytes": 62004,
+      "git_blob_sha1": "5d403b1cfc4f3d46ce4226b4a75cf41d40b100bb",
+      "bytes": 67519,
       "object_type": "blob",
-      "git_blob_sha1_verified": "7ee73971620a9c74874f4c54bc33dd695040ce53",
-      "sha256": "7ce8eea7624411a2075e94dc2ccb4ad7ab7f82922e4e86bb49132bb0f99e52cf",
+      "git_blob_sha1_verified": "5d403b1cfc4f3d46ce4226b4a75cf41d40b100bb",
+      "sha256": "df1ac21d2bc6d61902744f11969d64d6507f15564845f8397ad3177ec963d6f9",
       "git_lfs_pointer": false
     },
     {
@@ -11483,6 +11527,17 @@
       "object_type": "blob",
       "git_blob_sha1_verified": "023b790c627bf686a870d1001b12cff278f3ff55",
       "sha256": "f40402fefad3a65b9c31733b5d72a9f32ee86492991a3a44d7618d0f6257ec44",
+      "git_lfs_pointer": false
+    },
+    {
+      "ref": "main",
+      "path": "tools/inspect_soc_sample_workbooks.py",
+      "mode": "100644",
+      "git_blob_sha1": "0f445586b637a5df0bdafc334acfb5830c276cb7",
+      "bytes": 11782,
+      "object_type": "blob",
+      "git_blob_sha1_verified": "0f445586b637a5df0bdafc334acfb5830c276cb7",
+      "sha256": "36ed219f296dd39ee6658e6d3e55e528dade389ae40ab446d72cc3485028acde",
       "git_lfs_pointer": false
     },
     {

@@ -1,6 +1,6 @@
 # Repository Integrity Audit
 
-**Generated (UTC):** 2026-12-03T14:03:11.878843+00:00
+**Generated (UTC):** 2026-12-05T11:42:41.002985+00:00
 
 ## Scope
 
@@ -12,15 +12,15 @@ Git blob SHA-1 values were independently recomputed from exact blob bytes and co
 
 | Ref | Commit | Tracked blobs | Bytes | Non-blob entries | LFS pointers |
 |---|---|---:|---:|---:|---:|
-| main | ea8bfc9bfd60924b9c90dc807168d5a42dff2c37 | 1,064 | 158,668,631 | 0 | 0 |
+| main | 5240d0fb89d6b229ac8192490f74264e88643851 | 1,069 | 158,707,165 | 0 | 0 |
 | refs/remotes/origin/automation/yuanwushi-crawl | 7d60c6163adac7b9f9444bfc2b424f69926f3bf9 | 1,995 | 447,304,803 | 0 | 0 |
 
 ## Aggregate
 
-- Unique Git blobs independently hashed: **1,729**
-- Unique blob bytes read: **468,635,573**
-- Path/ref records: **3,059**
+- Unique Git blobs independently hashed: **1,741**
+- Unique blob bytes read: **473,658,513**
+- Path/ref records: **3,064**
 - Git blob SHA-1 mismatches: **0** (the script stops on any mismatch)
-- SHA-256 values recorded: **1,729**
+- SHA-256 values recorded: **1,741**
 
 The full path-by-path manifest is repository-integrity-manifest.json. It is generated separately from the source tree so the manifest does not hash itself.
